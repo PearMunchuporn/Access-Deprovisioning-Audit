@@ -140,8 +140,8 @@ This project has 7 tables
 | EngagementID | VARCHAR(20) | NOT NULL, FK → Engagements | Assigned engagement |
 
 UNIQUE (AuditorID, EngagementID)
-
 <br>
+
 4. AuditRuns - Store the enagement running logs which has been ran by auditor
    
 | Column | Type | Constraints | Description |
