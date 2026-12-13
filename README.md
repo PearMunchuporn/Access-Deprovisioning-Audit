@@ -156,12 +156,15 @@ Suppose that we (audit firm got files from client) then every file has EngamentI
    
    <i>Required Columns </i>
 
-   - "hr_record_id" - Identify record
-   - "employee_id" - Employee Code
-   - "employee_name" - Employee Name
-   - "termination_effective_at" - The date that termination will be effective (after this day staff will be inactive)
-   - "last_working_day" - The date refers to last working day that can be same as termination and also before termination date (e.g. staff can use annual leaves until termination date and return company's assets on last working day)
    
+| Column | Description |
+|---|---|
+| `hr_record_id` | Identifies the record |
+| `employee_id` | Employee code |
+| `employee_name` | Employee name |
+| `termination_effective_at` | The date termination takes effect (after this day the staff member is inactive) |
+| `last_working_day` | The staff member's last working day. It can be the same as the termination date or before it (e.g. staff can use annual leave until the termination date and return the company's assets on the last working day) |
+ 
 
 
 **<h2>Databases Design</h2>**
