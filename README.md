@@ -125,7 +125,7 @@ flowchart TB
         NOTE["Read ticket closure notes<br/>rules decide completed systems"]
         LLM{{"Ollama LLM (optional)<br/>summary only"}}
         DEP["Deprovisioning timing<br/>Pass / Fail / Review"]
-        EVI["Evidence checks<br/>13 findings"]
+        EVI["Evidence checks, If not consistency findings will be added<br/>"]
         FIN["Final summary<br/>any finding → Pass becomes Review"]
 
         NOTE -.->|if note names systems| LLM
