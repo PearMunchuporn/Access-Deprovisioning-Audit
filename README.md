@@ -136,6 +136,27 @@ Result from LLM will be compared with the ruled-based
 7. **Audit History** - History of audit runs that displayed only auditor accessing page
 
 8. **Engagement Result** - List of engagements with audit results that display engagement belongs to auditor
+   
+
+**<h2>Files Input Meaning & Definition</h2>**
+
+There are required 4 files to run audit.
+
+Suppose that we (audit firm got files from client) then every file has EngamentId Engagement Name 
+
+
+| Row | Content |
+|---|---|
+| 1 | `EngagementId`  - wording "EngagementId"  (A1) | Engagement ID \ Client Identified Code (B1) | Client name (C1) |
+| 2 | Column headers |
+| 3+ | Data |
+
+
+1. Staff Termination Register - Record termination of staff
+   
+   <i>Required Columns </i>
+   
+
 
 
 **<h2>Databases Design</h2>**
