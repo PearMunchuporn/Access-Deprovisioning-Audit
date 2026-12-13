@@ -37,8 +37,20 @@ Result from LLM will be compared with the ruled-based
 </ul>
 
 
+**<h2>Database Design</h2>**
 
-## Database Design
+This project has 7 tables 
+
+1. Auditors table 
+
+| Column | Type | Description |
+|---|---|---|
+| AuditorID | VARCHAR(20) | Auditor Identification Code |
+| AuditorName | VARCHAR(100) | Auditor's name |
+| isActive | BOOLEAN | Active or Inactive |
+
+
+**<h2>Database Diagrams</h2>**
 
 ```mermaid
 erDiagram
@@ -105,7 +117,7 @@ erDiagram
 ```
 
 
-## Application Flow
+**<h2>Application Flow</h2>**
 
 ```mermaid
 flowchart TB
