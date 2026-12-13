@@ -126,8 +126,7 @@ flowchart TB
         LLM{{"Ollama LLM (optional)<br/>summary only"}}
         DEP["Deprovisioning timing<br/>Pass / Fail / Review"]
         EVI["Evidence checks, If not consistency findings will be added<br/>"]
-        FIN["Final summary<br/> If account deprovisioning along with policy 24 hrs and evidence is consistent will be "Pass". <br>If account is not disabled with 24 hrs "Fail"</br>
-        <br>If any findings will be "Review"</br>"]
+        FIN["Final summary<br/>Pass: disabled by end of last working day, evidence consistent<br/>Fail: not disabled by end of last working day<br/>Review: Pass with findings, or evidence unclear"]
 
         NOTE -.->|if note names systems| LLM
         NOTE --> DEP --> EVI --> FIN
