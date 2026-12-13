@@ -107,7 +107,7 @@ Result from LLM will be compared with the ruled-based
 ```
 
 
-**<h2>Frontend Pages</h2>**
+**<h2>Frontend Pages & Functions</h2>**
 
 ```
     │       ├── ├──AccountDeprovisioning.tsx // Account deprovisioning
