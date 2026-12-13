@@ -71,6 +71,7 @@ This project has 7 tables
 | EngagementID | VARCHAR(20) | NOT NULL, FK → Engagements | Assigned engagement |
 
 UNIQUE (AuditorID, EngagementID)
+
 <br>
 4. AuditRuns - Store the enagement running logs which has been ran by auditor
    
@@ -85,7 +86,9 @@ UNIQUE (AuditorID, EngagementID)
 
 
 FK (AuditorID, EngagementID) → AuditorEngagements: an auditor can only audit assigned engagements.
+
 <br>
+
 5. AuditHistory - Refers to history of engagement files which have been run and will be displayed result of audting on Audit History fronend
 
    
