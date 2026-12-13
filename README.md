@@ -36,3 +36,70 @@ Result from LLM will be compared with the ruled-based
 
 </ul>
 
+
+
+## Database Design
+
+```mermaid
+erDiagram
+    Auditors ||--o{ AuditorEngagements : "assigned to"
+    Engagements ||--o{ AuditorEngagements : "has auditors"
+    Auditors ||--o{ AuditRuns : runs
+    Engagements ||--o{ AuditRuns : "audited in"
+    AuditorEngagements ||--o{ AuditRuns : "allows (AuditorID, EngagementID)"
+    AuditRuns ||--o{ AuditHistory : logs
+    AuditRuns ||--o| AuditResults : "saves result"
+    Engagements ||--o{ AuditResults : "has results"
+    Auditors ||--o{ AuditorAccessLogs : "access logged"
+
+    Auditors {
+        varchar AuditorID PK
+        varchar AuditorName
+        boolean isActive
+    }
+
+    Engagements {
+        varchar EngagementID PK
+        varchar EngagementName
+        boolean isActive
+    }
+
+    AuditorEngagements {
+        integer AuditorEngagementID PK
+        varchar AuditorID FK "UNIQUE with EngagementID"
+        varchar EngagementID FK
+    }
+
+    AuditRuns {
+        integer AuditRunID PK
+        varchar AuditorID FK
+        varchar EngagementID FK
+        timestamptz StartedAt
+        timestamptz CompletedAt "NULL while Running"
+        varchar Status "Running | Completed | Failed"
+    }
+
+    AuditHistory {
+        integer HistoryID PK
+        integer AuditRunID FK
+        varchar EventType
+        text Description
+        timestamptz CreatedAt
+    }
+
+    AuditorAccessLogs {
+        integer AccessLogID PK
+        varchar AuditorID FK
+        varchar EventType
+        timestamptz AccessedAt
+        text Details "nullable"
+    }
+
+    AuditResults {
+        integer AuditResultID PK
+        integer AuditRunID FK, UK "one result per run"
+        varchar EngagementID FK
+        jsonb ResultJson
+        timestamptz CreatedAt
+    }
+```
