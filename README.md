@@ -160,7 +160,7 @@ This project has 7 tables
 |---|---|---|---|
 | EngagementID | VARCHAR(20) | PK | Client identification Code |
 | EngagementName | VARCHAR(200) | NOT NULL | Client name |
-| isActive | BOOLEAN | NOT NULL, default TRUE means this company still hire this firm, If inactive means company does not hire this firm anymore |
+| isActive | BOOLEAN | NOT NULL, default TRUE | This company still hire this firm, If inactive means company does not hire this firm anymore |
 <br>
 
 3. AuditorEngagements - Refers to engagement which assinged to auditor
