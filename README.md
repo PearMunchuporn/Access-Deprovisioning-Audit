@@ -37,6 +37,75 @@ Result from LLM will be compared with the ruled-based
 </ul>
 
 
+**<h2>Folder Structure</h2>**
+
+```
+└── ITGC_Audit/
+    ├── .env
+    ├── add_audit_results.sql
+    ├── create_tables.sql
+    ├── docker-compose.yaml
+    ├── README.md
+    ├── requirements.txt
+    ├── seed_data.sql
+    ├── Sample_Data/
+    ├── frontend/
+    │   ├── .env
+    │   ├── index.html
+    │   ├── README.md
+    │   └── src/
+    │       ├── App.tsx
+    │       ├── index.css
+    │       ├── main.tsx
+    │       ├── types/
+    │       │   └── audit.ts
+    │       ├── services/
+    │       │   └── auditApi.ts
+    │       ├── pages/
+    │       │   ├── AccountDeprovisioning.tsx
+    │       │   ├── AuditHistory.tsx
+    │       │   ├── Dashboard.tsx
+    │       │   ├── EmployeeAudit.tsx
+    │       │   ├── EngagementResult.tsx
+    │       │   ├── EvidenceFindings.tsx
+    │       │   ├── Reports.tsx
+    │       │   └── UploadFiles.tsx
+    │       └── components/
+    │           ├── layout/
+    │           │   ├── MainLayout.tsx
+    │           │   └── Sidebar.tsx
+    │           ├── dashboard/
+    │           │   ├── AuditCharts.tsx
+    │           │   └── SummaryCards.tsx
+    │           └── common/
+    │               ├── DataTable.tsx
+    │               └── StatusBadge.tsx
+    └── backend/
+        ├── test/
+        │   ├── conftest.py
+        │   ├── test_data_loader.py
+        │   ├── test_deprovisioning.py
+        │   ├── test_deprovisioning_edge_cases.py
+        │   ├── test_evidence_consistency.py
+        │   ├── test_evidence_findings_edge_cases.py
+        │   └── test_ticket_note_interpreter.py
+        └── src/
+            ├── api.py
+            ├── db.py
+            ├── main.py
+            ├── session_auth.py
+            └── audit_engine/
+                ├── assessment_access_disabled.py
+                ├── consolidated_audit_report.py
+                ├── data_loader.py
+                ├── evidence_consistency_checker.py
+                ├── final_summary.py
+                ├── finding_explainer.py
+                ├── LLMservice.py
+                ├── thai_time.py
+                └── ticket_note_interpreter.py
+```
+
 **<h2>Database Design</h2>**
 
 Supposed to be Auditing Firm Who audit the clients (Enagement refers to client)
