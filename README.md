@@ -115,7 +115,7 @@ flowchart TB
     OK(["Access granted<br/>see assigned engagements"])
 
     UP["Upload Files page<br/>4 files"]
-    VAL["Data validation<br/>Data Validation - required columns, Audit who belongs engagement, Active Enagement"]
+    VAL["Data validation<br/>Required columns, Audit who belongs engagement, Active Enagement"]
     UPOK(["Upload success"])
 
     RUN["Run Audit"]
