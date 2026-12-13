@@ -138,7 +138,7 @@ Result from LLM will be compared with the ruled-based
 8. **Engagement Result** - List of engagements with audit results that display engagement belongs to auditor
 
 
-**<h2>Database Design</h2>**
+**<h2>Databases Design</h2>**
 
 Supposed to be Auditing Firm Who audit the clients (Enagement refers to client)
 
