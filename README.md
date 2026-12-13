@@ -39,16 +39,87 @@ Result from LLM will be compared with the ruled-based
 
 **<h2>Database Design</h2>**
 
+Supposed to be Auditing Firm Who audit the clients (Enagement refers to client)
+
 This project has 7 tables 
 
-1. Auditors table 
+1. Auditors table - Auditor staff for our company
 
-| Column | Type | Description |
-|---|---|---|
-| AuditorID | VARCHAR(20) | Auditor Identification Code |
-| AuditorName | VARCHAR(100) | Auditor's name |
-| isActive | BOOLEAN | Active or Inactive |
+| Column | Type | Constraints | Description |
+|---|---|---|---|
+| AuditorID | VARCHAR(20) | PK | Auditor identication (Staff Code) |
+| AuditorName | VARCHAR(100) | NOT NULL | Auditor's name |
+| isActive | BOOLEAN | NOT NULL, default TRUE | Inactive auditors are denied access |
 
+<br>
+
+2. Engagement - client who hire this company to audit them
+
+| Column | Type | Constraints | Description |
+|---|---|---|---|
+| EngagementID | VARCHAR(20) | PK | Client identification Code |
+| EngagementName | VARCHAR(200) | NOT NULL | Client name |
+| isActive | BOOLEAN | NOT NULL, default TRUE means this company still hire this firm, If inactive means company does not hire this firm anymore |
+<br>
+
+3. AuditorEngagements - Refers to engagement which assinged to auditor
+   
+| Column | Type | Constraints | Description |
+|---|---|---|---|
+| AuditorEngagementID | INTEGER | PK, identity | Row ID |
+| AuditorID | VARCHAR(20) | NOT NULL, FK → Auditors | Assigned auditor |
+| EngagementID | VARCHAR(20) | NOT NULL, FK → Engagements | Assigned engagement |
+
+UNIQUE (AuditorID, EngagementID)
+<br>
+4. AuditRuns - Store the enagement running logs which has been ran by auditor
+   
+| Column | Type | Constraints | Description |
+|---|---|---|---|
+| AuditRunID | INTEGER | PK, identity | Run ID |
+| AuditorID | VARCHAR(20) | NOT NULL, FK → Auditors | Auditor who ran it |
+| EngagementID | VARCHAR(20) | NOT NULL, FK → Engagements | Which engagement has been ran |
+| StartedAt | TIMESTAMPTZ | NOT NULL, default now | Start time |
+| CompletedAt | TIMESTAMPTZ | NULL | Empty while running |
+| Status | VARCHAR(20) | NOT NULL, default 'Running' | Running \| Completed \| Failed |
+
+
+FK (AuditorID, EngagementID) → AuditorEngagements: an auditor can only audit assigned engagements.
+<br>
+5. AuditHistory - Refers to history of engagement files which have been run and will be displayed result of audting on Audit History fronend
+
+   
+| Column | Type | Constraints | Description |
+|---|---|---|---|
+| HistoryID | INTEGER | PK, identity | Row ID |
+| AuditRunID | INTEGER | NOT NULL, FK → AuditRuns | Related run |
+| EventType | VARCHAR(50) | NOT NULL | RunStarted \| RunCompleted \| RunFailed |
+| Description | TEXT | NOT NULL | Display result of auditing |
+| CreatedAt | TIMESTAMPTZ | NOT NULL, default now | When it happened |
+
+<br>
+
+6. AuditorAccessLogs - Store access and action logs of auditor who access page also action e.g. run audit, view engagement, upload files
+   
+| Column | Type | Constraints | Description |
+|---|---|---|---|
+| AccessLogID | INTEGER | PK, identity | Row ID |
+| AuditorID | VARCHAR(20) | NOT NULL, FK → Auditors | Auditor access this web app |
+| EventType | VARCHAR(50) | NOT NULL | Refer acion of auditor → ViewEngagement \| UploadValidated \| AccessDenied |
+| AccessedAt | TIMESTAMPTZ | NOT NULL, default now | When |
+| Details | TEXT | NULL | Extra information |
+
+<br>
+
+7. AuditResults - Refers to result of auditing (Pass/Fail/Review) or any findings in json format 
+   
+| Column | Type | Constraints | Description |
+|---|---|---|---|
+| AuditResultID | INTEGER | PK, identity | Row ID |
+| AuditRunID | INTEGER | NOT NULL, UNIQUE, FK → AuditRuns | One result per run |
+| EngagementID | VARCHAR(20) | NOT NULL, FK → Engagements | Engagement has been ran |
+| ResultJson | JSONB | NOT NULL | Full audit result shown in the browser |
+| CreatedAt | TIMESTAMPTZ | NOT NULL, default now | When it was saved |
 
 **<h2>Database Diagrams</h2>**
 
