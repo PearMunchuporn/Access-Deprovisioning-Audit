@@ -126,7 +126,7 @@ flowchart TB
         LLM{{"Ollama LLM (optional)<br/>summary only"}}
         DEP["Deprovisioning timing<br/>Pass / Fail / Review"]
         EVI["Evidence checks, If not consistency findings will be added<br/>"]
-        FIN["Final summary<br/>Pass: disabled by end of last working day, evidence consistent<br/>Fail: not disabled by end of last working day<br/>Review: Pass with findings, or evidence unclear"]
+        FIN["Pass / Fail / Review - with rule-base for Audit Logic"]
 
         NOTE -.->|if note names systems| LLM
         NOTE --> DEP --> EVI --> FIN
