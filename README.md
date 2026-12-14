@@ -452,7 +452,7 @@ When run audit, result will be displayed on Dashboard, Employee Audit Result, Ac
 
 When evidence is not consistency findings will be added to review information.
 
-There are 13 findings.
+There are 14 findings.
 
 
 
@@ -477,11 +477,33 @@ There are 13 findings.
  | 3. | IAM Ticket Employee Mismatch |  ```ticket_id``` in IAM Event refers to wrong employee | 
  | 4. | Ticket IAM Timestamp Mismatch | The ticket from  IT Ticket was closed ```ticket_status``` before event timestamp ```event_timestamp``` (Success & Disabled Status) |
  
+ 
+ <ins>IAM Inventory ↔ IAM Event</ins>
+
+ 3 Findings
+
+   
+ | No  | Findings  | Meaning | 
+ |----------|---|---|
+ | 1. |  Inventory Disabled Before IAM Disable | Sanpshot time in IAM Inventory ```snapshot_at```  and ```account_status``` was disabled **<i>Before</i>** IAM Event time stamp  ```event_timestamp``` | 
+ | 2. |  Inventory Disabled Without Successful IAM Disable  | IAM Eventory found this ```system``` was diabled at snapshot time   ```snapshot_at```  but in IAM Event the ```system``` status **<i>Fail</i>** or has no row for this system account | 
+ | 3. | IAM Disabled but Inventory Active  | IAM Inventory snapshot for this account status still **<i>Active</i>** but IAM Event identified this accound had been disabled | 
 
 
+ <ins>Closure note ↔ IAM event <ins>
 
+ The closure note is written by IT then check with other files (IAM Event, IAM Inventory)
+ 
 
+ 5 Findings
 
+ | No | Findings|Meaning | Related files | 
+|---|---|---|----|
+| 1. | Ticket Note IAM Mismatch | The note was written not same as IAM Event that identified which systems were disabled **<i>(e.g. All four accounts (Email, VPN, SSO, AD) disabled but in IAM Event just 2 disableds systems are found</i>**  | IAM Event & IT Ticket |
+| 2.  |  Ticket Note Completion Not Confirmed |The note mentions a system but does not confirm it is done (e.g. "not yet", "pending", "except")  |   IAM Event & IT Ticket | 
+| 3.  |  Ticket Note Requires Verification | The note says further verification is required |  IAM Event & IT Ticket & IAM Inventory | 
+| 4. | Ticket Note Insufficient Detail  |The note has not inform the system(s) was/were disabled (e.g. "Done as requested.")| 
+| 5. | Ticket Interpretation Invalid  |The note reader returned unreadable data (JSON file) - not come from uploading | 
 
 
 
