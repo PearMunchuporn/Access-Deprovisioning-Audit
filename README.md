@@ -370,9 +370,8 @@ erDiagram
 
 **<h2>Application Flow</h2>**
 
-
 ```mermaid
-%%{init: {"flowchart": {"wrappingWidth": 260}}}%%
+%%{init: {"flowchart": {"wrappingWidth": 400, "htmlLabels": true}}}%%
 flowchart TB
     FE(["Frontend<br/>React + TypeScript + Vite"])
 
@@ -380,7 +379,7 @@ flowchart TB
     OK(["Access granted<br/>see assigned engagements"])
 
     UP["Upload Files page<br/>4 files"]
-    VAL["Data validation<br/>Required columns,<br/>Audit who belongs engagement,<br/>Active Enagement"]
+    VAL["Data validation<br/>Required columns, Audit who belongs engagement, Active Enagement"]
     UPOK(["Upload success"])
 
     RUN["Run Audit"]
@@ -390,8 +389,8 @@ flowchart TB
         NOTE["Read ticket closure notes<br/>rules decide completed systems"]
         LLM{{"Ollama LLM (optional)<br/>summary only"}}
         DEP["Deprovisioning timing<br/>Pass / Fail / Review"]
-        EVI["Evidence checks,<br/>If not consistency findings<br/>will be added<br/>"]
-        FIN["Pass / Fail / Review -<br/>with rule-base for Audit Logic"]
+        EVI["Evidence checks, If not consistency findings will be added<br/>"]
+        FIN["Final summary<br/>Pass: disabled by end of last working day, evidence consistent<br/>Fail: not disabled by end of last working day<br/>Review: Pass with findings, or evidence unclear"]
 
         NOTE -.->|if note names systems| LLM
         NOTE --> DEP --> EVI --> FIN
@@ -433,7 +432,6 @@ flowchart TB
 
     style LOGIC fill:#f8fafc,stroke:#0ea5e9,stroke-width:1px,color:#0c4a6e
 ```
-
 **<h2>Audit Result Status and Audit Flag Explaination</h2>**
 
 When run audit, result will be displayed on Dashboard, Employee Audit Result, Account Deprovisioning page.
