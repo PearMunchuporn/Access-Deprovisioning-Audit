@@ -10,29 +10,29 @@ The project supposed to be auditing firm which audit client companies for ITGC
 The system evaluates account deprovisioning results as **Pass, Fail, or Review**, with flags assigned based on specific conditions. It also generates audit findings when evidence related to employee account revocation is inconsistent.
 
 The LLM will be implemented when read ticket closure note that identify system **VPN, Email, SSO (Single Sign-On), Active Directory (AD).** 
-Result from LLM will be compared with the ruled-based
+Result from LLM will be compared with the ruled-based.
 
 **<h2>Project Limitations and Disclaimer</h2>**
 
 <ul>
 
-<li>This project aim for creating profolio only not implemented on the real production</li>
+<li>This project aim for creating profolio only not implemented on the real production.</li>
 <br>
 
 <li>This project can run audit when upload specified format files with artificial data only</li>
 
 <br>
 
-<li>This project can run audit when upload specified format SQL files with artificial data</li>
+<li>This project can run audit when upload specified format SQL files with artificial data.</li>
 
 <br>
 
-<li>This project imitates access authorization by session which supposed this company has own authorization system for employees then have no registration system
+<li>This project imitates access authorization by session which supposed this company has own authorization system for employees then have no registration system.
 </li>
 
 <br>
 
-<li>Due to the project determine required columns input files then cannot be implemented the real job</li>
+<li>Due to the project determine required columns input files then cannot be implemented the real job.</li>
 
 </ul>
 
@@ -131,18 +131,18 @@ Result from LLM will be compared with the ruled-based
 
 5. **Evidence & Findings** - Display findings when inconsistency of edvidences were found.
 
-6. **Reports** - Generated reports based on the audit results (4 files)
+6. **Reports** - Generated reports based on the audit results (4 files).
 
-7. **Audit History** - History of audit runs that displayed only auditor accessing page
+7. **Audit History** - History of audit runs that displayed only auditor accessing page.
 
-8. **Engagement Result** - List of engagements with audit results that display engagement belongs to auditor
+8. **Engagement Result** - List of engagements with audit results that display engagement belongs to auditor.
    
 
 **<h2>Files Input Meaning & Definition</h2>**
 
 There are required 4 files to run audit.
 
-Suppose that we (audit firm got files from client) then every file has EngamentId Engagement Name 
+Suppose that we (audit firm got files from client) then every file has EngamentId Engagement Name .
 
 
 | Row | Content |
@@ -266,7 +266,7 @@ FK (AuditorID, EngagementID) → AuditorEngagements: an auditor can only audit a
 
 <br>
 
-5. AuditHistory - Refers to history of engagement files which have been run and will be displayed result of audting on Audit History fronend
+5. AuditHistory - Refers to history of engagement files which have been run and will be displayed result of audting on Audit History fronend.
 
    
 | Column | Type | Constraints | Description |
@@ -279,7 +279,7 @@ FK (AuditorID, EngagementID) → AuditorEngagements: an auditor can only audit a
 
 <br>
 
-6. AuditorAccessLogs - Store access and action logs of auditor who access page also action e.g. run audit, view engagement, upload files
+6. AuditorAccessLogs - Store access and action logs of auditor who access page also action e.g. run audit, view engagement, upload files.
    
 | Column | Type | Constraints | Description |
 |---|---|---|---|
@@ -291,7 +291,7 @@ FK (AuditorID, EngagementID) → AuditorEngagements: an auditor can only audit a
 
 <br>
 
-7. AuditResults - Refers to result of auditing (Pass/Fail/Review) or any findings in json format 
+7. AuditResults - Refers to result of auditing (Pass/Fail/Review) or any findings in json format.
    
 | Column | Type | Constraints | Description |
 |---|---|---|---|
@@ -431,3 +431,25 @@ flowchart TB
 
     style LOGIC fill:#f8fafc,stroke:#0ea5e9,stroke-width:1px,color:#0c4a6e
 ```
+
+
+**<h2>Audit Result Status and Audit Flag Explaination</h2>**
+
+When run audit, result will be displayed on Dashboard, Employee Audit Result, Account Deprovisioning page.
+
+
+| Status | Audit Flag | Meaning | Condition | Disabled Time | Deadline | 
+|----------|---|---|------| ------| ----- |
+| Pass ✅ |  -  | When employee's account was disabled within 24 hours of last working day for who (was) terminated at working day. | Last Working Day = Termination Day |  Last Working Day **<i>Same As</i>**  Termination Day | Last Working Day or Termination Day | 
+| Pass  ✅ | 	Disabled Before Termination | When employee's account was disabled within 24 hours of last working day but before the real termination day <i>**(e.g. This staff took annual leaves until the termination day but required to return company's asset (laptop, mobile phone) at the last working day. )**</i> | Last Working Day Before Termination Day | Last Working Day **<i>Before</i>** Deadline | Last Working Day |
+| Review ⚠️ |  Disabled Before Last Working Day  | When employee's account was disabled **<i>Before</i>** last working day | Diabled Day **<i>Before</i>** Deadline |  **<i>Before</i>** Last Working Day | Last Working Day |
+|Fail ❌ | - | When employee's account was disabled **<i>After</i>** Termination day | Disabled Day <i>**After**</i> Termination Day | **<i>After</i>** Termination Day  |Termination Day |
+|Fail ❌ | Disabled After Last Working Day | When employee's account was disabled **<i>After</i>** last working day | Disabled Day <i>**After**</i> Last Working Day | **<i>After</i>** Last Working Day | Last Working Day |
+
+
+
+
+
+
+
+
