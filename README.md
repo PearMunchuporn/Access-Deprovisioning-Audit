@@ -448,6 +448,10 @@ When run audit, result will be displayed on Dashboard, Employee Audit Result, Ac
 
 
 
+**<h2>Audit Result Findings Explaination</h2>**
+
+When evidence is not consistency findings will be added to review information.
+
 
 
 
