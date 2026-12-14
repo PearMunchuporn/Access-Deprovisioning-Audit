@@ -466,7 +466,7 @@ There are 13 findings.
  | 2. | Ticket Evidence Missing |  No ticket in IT Action Tickets for employee ```employee_id```  | 
 
 
-  <ins>IAM event ↔ ticket</ins>
+  <ins>IAM event ↔ IT Ticket</ins>
 
   4 Findings
   
@@ -475,6 +475,7 @@ There are 13 findings.
  | 1. |  IAM Event Without Ticket |  IT Ticket ```ticket_id```  not found in IAM Event | 
  | 2. |  IAM Ticket Missing | ```ticket_id```  found in IAM Event  ```event_id``` but not found in IT Ticket file  | 
  | 3. | IAM Ticket Employee Mismatch |  ```ticket_id``` in IAM Event refers to wrong employee | 
+ | 4. | Ticket IAM Timestamp Mismatch | The ticket from  IT Ticket was closed before its last IAM event happened (Success & Disabled Status) |
  
 
 
