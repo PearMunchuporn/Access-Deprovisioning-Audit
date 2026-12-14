@@ -370,7 +370,9 @@ erDiagram
 
 **<h2>Application Flow</h2>**
 
+
 ```mermaid
+%%{init: {"flowchart": {"wrappingWidth": 260}}}%%
 flowchart TB
     FE(["Frontend<br/>React + TypeScript + Vite"])
 
@@ -378,7 +380,7 @@ flowchart TB
     OK(["Access granted<br/>see assigned engagements"])
 
     UP["Upload Files page<br/>4 files"]
-    VAL["Data validation<br/>Required columns, Audit who belongs engagement, Active Enagement"]
+    VAL["Data validation<br/>Required columns,<br/>Audit who belongs engagement,<br/>Active Enagement"]
     UPOK(["Upload success"])
 
     RUN["Run Audit"]
@@ -388,8 +390,8 @@ flowchart TB
         NOTE["Read ticket closure notes<br/>rules decide completed systems"]
         LLM{{"Ollama LLM (optional)<br/>summary only"}}
         DEP["Deprovisioning timing<br/>Pass / Fail / Review"]
-        EVI["Evidence checks, If not consistency findings will be added<br/>"]
-        FIN["Pass / Fail / Review - with rule-base for Audit Logic"]
+        EVI["Evidence checks,<br/>If not consistency findings<br/>will be added<br/>"]
+        FIN["Pass / Fail / Review -<br/>with rule-base for Audit Logic"]
 
         NOTE -.->|if note names systems| LLM
         NOTE --> DEP --> EVI --> FIN
@@ -431,7 +433,6 @@ flowchart TB
 
     style LOGIC fill:#f8fafc,stroke:#0ea5e9,stroke-width:1px,color:#0c4a6e
 ```
-
 
 **<h2>Audit Result Status and Audit Flag Explaination</h2>**
 
