@@ -182,6 +182,22 @@ Suppose that we (audit firm got files from client) then every file has EngamentI
 | `closure_note` | What IT wrote about the work done (read to find which systems were disabled) |
 
 
+3. IAM Events - Refers to account  VPN, Email ,(Single Sign-On), Active Directory (AD) 
+
+<i>Required Columns </i>
+
+| Column | Description |
+|---|---|
+| `event_id` | Identifies the event |
+| `employee_id` | Employee code whose account was disabled |
+| `account_id` | Employee's account |
+| `system` | `Email`, `SSO`, `Active Directory` or `VPN` |
+| `action` | Action taken (e.g. Disable) |
+| `event_timestamp` | Date and time of the action (used to check timing) |
+| `event_status` | Status of the event `Success` or `Failed` (only Success counts) |
+| `ticket_id` | Ticket that requested the action (blank means no ticket) |
+
+
 **<h2>Databases Design</h2>**
 
 Supposed to be Auditing Firm Who audit the clients (Enagement refers to client)
