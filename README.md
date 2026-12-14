@@ -200,6 +200,8 @@ Suppose that we (audit firm got files from client) then every file has EngamentI
 
 4. Account Inventory - Refer inventory (employee's account) status of snapshot was last changed, it could be active or disabled for snapshot time
 
+<i>Required Columns </i>
+
 | Column | Description |
 |---|---|
 | `inventory_id` | Identifies the inventory row |
