@@ -452,10 +452,13 @@ When run audit, result will be displayed on Dashboard, Employee Audit Result, Ac
 
 When evidence is not consistency findings will be added to review information.
 
-| Findings  | Related Files | Meaning |
-|----------|---|---|
-| Ticket HR Record Mismatch  | Staff Termination Register & IT Ticket | ```hr_record_id``` of Staff Termination Register of this employee not match with ```hr_record_id``` IT Ticket  | 
-| IAM Event Without Ticket | IAM Event & IT Ticket | IT Ticket not found in IAM Event | 
+There are 13 findings.
+
+
+| No  | Findings  | Related Files | Meaning |
+|----------|---|---|---|
+| 1. | Ticket HR Record Mismatch  | Staff Termination Register & IT Ticket | ```hr_record_id``` of Staff Termination Register of this employee not match with ```hr_record_id``` IT Ticket  | 
+| 2. | IAM Event Without Ticket | IAM Event & IT Ticket | IT Ticket not found in IAM Event | 
 
 
 
