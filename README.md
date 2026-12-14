@@ -459,7 +459,7 @@ There are 13 findings.
 |----------|---|---|---|
 | 1. | Ticket HR Record Mismatch  | Staff Termination Register & IT Ticket | ```hr_record_id``` of Staff Termination Register of this employee not match with ```hr_record_id``` IT Ticket  | 
 | 2. | IAM Event Without Ticket | IAM Event & IT Ticket | IT Ticket not found in IAM Event | 
-
+| 3. | IAM Ticket Missing | IAM Event & IT Ticket |  ```ticket_id``` in IT Ticket for employee ```employee_id``` not match with ```ticket_id``` in IAM Event | 
 
 
 
