@@ -370,68 +370,8 @@ erDiagram
 
 **<h2>Application Flow</h2>**
 
-```mermaid
-%%{init: {"fontFamily": "Arial", "themeVariables": {"fontFamily": "Arial"}, "flowchart": {"htmlLabels": false}}}%%
-flowchart TB
-    FE(["Frontend<br/>React + TypeScript + Vite"])
+![Architecture](<IT Audit Architecture-Architecture.png>)
 
-    AUTH["Session check<br/>AuditorID → active auditor?"]
-    OK(["Access granted<br/>see assigned engagements"])
-
-    UP["Upload Files page<br/>4 files"]
-    VAL["Data validation<br/>Required columns, Audit who belongs engagement, Active Enagement"]
-    UPOK(["Upload success"])
-
-    RUN["Run Audit"]
-
-    subgraph LOGIC["Audit logic (rule-based)"]
-        direction TB
-        NOTE["Read ticket closure notes<br/>rules decide completed systems"]
-        LLM{{"Ollama LLM (optional)<br/>summary only"}}
-        DEP["Deprovisioning timing<br/>Pass / Fail / Review"]
-        EVI["Evidence checks, If not consistency findings will be added<br/>"]
-        FIN["Final summary<br/>Pass: disabled by end of last working day, evidence consistent<br/>Fail: not disabled by end of last working day<br/>Review: Pass with findings, or evidence unclear"]
-
-        NOTE -.->|if note names systems| LLM
-        NOTE --> DEP --> EVI --> FIN
-    end
-
-    DB[("PostgreSQL<br/>AuditRuns · AuditHistory · AuditResults")]
-    RES(["Audit result (JSON)<br/>Dashboard · Findings · Reports"])
-    CSV["Download CSV<br/>built in the browser"]
-
-    FE --> AUTH
-    AUTH -->|request| BE1[["FastAPI backend"]]
-    BE1 -->|response| OK
-    OK --> UP
-    UP -->|request| BE2[["FastAPI backend"]]
-    BE2 --> VAL
-    VAL -->|response| UPOK
-    UPOK --> RUN
-    RUN -->|request| BE3[["FastAPI backend"]]
-    BE3 --> LOGIC
-    LOGIC --> DB
-    DB -->|response| RES
-    RES --> CSV
-
-    classDef ui fill:#eef2ff,stroke:#6366f1,color:#312e81
-    classDef api fill:#f5f3ff,stroke:#8b5cf6,color:#4c1d95
-    classDef check fill:#fff7ed,stroke:#f59e0b,color:#78350f
-    classDef ok fill:#ecfdf5,stroke:#10b981,color:#064e3b
-    classDef rule fill:#f0f9ff,stroke:#0ea5e9,color:#0c4a6e
-    classDef ai fill:#fff1f2,stroke:#f43f5e,color:#881337,stroke-dasharray:5 4
-    classDef store fill:#f8fafc,stroke:#64748b,color:#1e293b
-
-    class FE,UP,RUN,CSV ui
-    class BE1,BE2,BE3 api
-    class AUTH,VAL check
-    class OK,UPOK ok
-    class NOTE,DEP,EVI,FIN rule
-    class LLM ai
-    class DB,RES store
-
-    style LOGIC fill:#f8fafc,stroke:#0ea5e9,stroke-width:1px,color:#0c4a6e
-```
 **<h2>Audit Result Status and Audit Flag Explaination</h2>**
 
 When run audit, result will be displayed on Dashboard, Employee Audit Result, Account Deprovisioning page.
