@@ -371,7 +371,7 @@ erDiagram
 **<h2>Application Flow</h2>**
 
 ```mermaid
-%%{init: {"flowchart": {"wrappingWidth": 400, "htmlLabels": true}}}%%
+%%{init: {"flowchart": {"htmlLabels": false}}}%%
 flowchart TB
     FE(["Frontend<br/>React + TypeScript + Vite"])
 
