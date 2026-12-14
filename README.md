@@ -164,7 +164,22 @@ Suppose that we (audit firm got files from client) then every file has EngamentI
 | `employee_name` | Employee name |
 | `termination_effective_at` | The date termination takes effect (after this day the staff member is inactive) |
 | `last_working_day` | The staff member's last working day. It can be the same as the termination date or before it (e.g. staff can use annual leave until the termination date and return the company's assets on the last working day) |
+
  
+2. IT Action Tickets - Ticket account deprovisioning is created by IT
+   
+   <i>Required Columns </i>
+
+| Column | Description |
+|---|---|
+| `ticket_id` |  Ticket identification |
+| `employee_id` | Employee code |
+| `employee_name` | Employee name |
+| `hr_record_id` | HR record the ticket refers to (must match the Staff Termination Register) |
+| `ticket_type` | Type of ticket (e.g. Employee Termination) |
+| `ticket_status` | Status of the ticket (e.g. Closed) |
+| `completed_at` | Date and time the ticket was closed |
+| `closure_note` | What IT wrote about the work done (read to find which systems were disabled) |
 
 
 **<h2>Databases Design</h2>**
