@@ -455,12 +455,31 @@ When evidence is not consistency findings will be added to review information.
 There are 13 findings.
 
 
-| No  | Findings  | Related Files | Meaning |
-|----------|---|---|---|
-| 1. | Ticket HR Record Mismatch  | Staff Termination Register & IT Ticket | ```hr_record_id``` of Staff Termination Register of this employee not match with ```hr_record_id``` IT Ticket  | 
-| 2. | IAM Event Without Ticket | IAM Event & IT Ticket | IT Ticket not found in IAM Event | 
-| 3. | IAM Ticket Missing | IAM Event & IT Ticket |  ```ticket_id``` in IT Ticket for employee ```employee_id``` not match with ```ticket_id``` in IAM Event | 
-| 4. | IAM Ticket Employee Mismatch  | IAM Event & IT Ticket |  ```ticket_id``` in IAM Event ```event_id```   of this employee ```employee_name``` it belong to another employee | 
+
+ <ins>Ticket ↔ HR register</ins>
+
+ 2 Findings
+
+ | No  | Findings  | Meaning | 
+ |----------|---|---|
+ | 1. | Ticket HR Record Mismatch  | ```hr_record_id``` of Staff Termination Register of this employee not match with ```hr_record_id``` IT Ticket  | 
+ | 2. | Ticket Evidence Missing |  No ticket in IT Action Tickets for employee ```employee_id```  | 
+
+
+  <ins>IAM event ↔ ticket</ins>
+
+  4 Findings
+  
+ | No  | Findings  | Meaning | 
+ |----------|---|---|
+ | 1. |  IAM Event Without Ticket |  IT Ticket ```ticket_id```  not found in IAM Event | 
+ | 2. |  IAM Ticket Missing | ```ticket_id```  found in IAM Event  ```event_id``` but not found in IT Ticket file  | 
+ | 3. | IAM Ticket Employee Mismatch |  ```ticket_id``` in IAM Event refers to wrong employee | 
+ 
+
+
+
+
 
 
 
