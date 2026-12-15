@@ -200,7 +200,11 @@ Suppose that we (audit firm got files from client) then every file has EngamentI
 | `ticket_status` | Status of the ticket (e.g. Closed) |
 | `completed_at` | Date and time the ticket was closed |
 | `closure_note` | What IT wrote about the work done (read to find which systems were disabled) |
-
+| `created_at`      |  Date and time the ticket was opened     |
+| `created_by_id`   |  Employee code of the IT (Service Desk) staff who opened the ticket   |
+| `created_by_name` |  Name of the IT (Service Desk) staff who opened the ticket      |
+| `closed_by_id`    |  Employee code of the IT (Service Desk) staff who closed the ticket    |
+| `closed_by_name`  |  Name of the IT (Service Desk) staff who closed the ticket      |
 
 3. IAM Events - Refers to account  VPN, Email ,(Single Sign-On), Active Directory (AD) 
 
