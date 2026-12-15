@@ -437,7 +437,7 @@ erDiagram
 
 **<h2>Application Flow</h2>**
 
-![Architecture](<IT Audit Architecture-Architecture.png>)
+
 
 **<h2>Audit Result Status and Audit Flag Explaination</h2>**
 
