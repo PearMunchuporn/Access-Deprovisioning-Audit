@@ -40,8 +40,9 @@ Result from LLM will be compared with the ruled-based.
 **<h2>Folder Structure</h2>**
 
 ```
-└── ITGC_Audit/
+└── ITCG_Audit/
     ├── .env
+    ├── .gitignore
     ├── add_audit_results.sql
     ├── create_tables.sql
     ├── docker-compose.yaml
@@ -64,6 +65,7 @@ Result from LLM will be compared with the ruled-based.
     │       ├── pages/
     │       │   ├── AccountDeprovisioning.tsx
     │       │   ├── AuditHistory.tsx
+    │       │   ├── CompanyPolicy.tsx
     │       │   ├── Dashboard.tsx
     │       │   ├── EmployeeAudit.tsx
     │       │   ├── EngagementResult.tsx
@@ -79,21 +81,26 @@ Result from LLM will be compared with the ruled-based.
     │           │   └── SummaryCards.tsx
     │           └── common/
     │               ├── DataTable.tsx
+    │               ├── DrillBar.tsx
     │               └── StatusBadge.tsx
     └── backend/
         ├── test/
         │   ├── conftest.py
+        │   ├── test_company_policies.py
         │   ├── test_data_loader.py
         │   ├── test_deprovisioning.py
         │   ├── test_deprovisioning_edge_cases.py
         │   ├── test_evidence_consistency.py
         │   ├── test_evidence_findings_edge_cases.py
+        │   ├── test_policy_deadline.py
         │   └── test_ticket_note_interpreter.py
         └── src/
             ├── api.py
             ├── db.py
             ├── main.py
             ├── session_auth.py
+            ├── images/
+            │   └── IT Addit DB.png
             └── audit_engine/
                 ├── assessment_access_disabled.py
                 ├── consolidated_audit_report.py
@@ -102,8 +109,10 @@ Result from LLM will be compared with the ruled-based.
                 ├── final_summary.py
                 ├── finding_explainer.py
                 ├── LLMservice.py
+                ├── row_lookup.py
                 ├── thai_time.py
                 └── ticket_note_interpreter.py
+
 ```
 
 
