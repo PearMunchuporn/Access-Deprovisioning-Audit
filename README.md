@@ -264,6 +264,8 @@ spefi
 | EngagementID | VARCHAR(20) | PK | Client identification Code |
 | EngagementName | VARCHAR(200) | NOT NULL | Client name |
 | isActive | BOOLEAN | NOT NULL, default TRUE | This company still hire this firm, If inactive means company does not hire this firm anymore |
+| `ManagerID`      | VARCHAR(20)  | NOT NULL, FK → Auditors         | Engagement manager, the only auditor who can edit the policy   |
+
 <br>
 
 3. AuditorEngagements - Refers to engagement which assinged to auditor
@@ -326,7 +328,25 @@ FK (AuditorID, EngagementID) → AuditorEngagements: an auditor can only audit a
 | AuditRunID | INTEGER | NOT NULL, UNIQUE, FK → AuditRuns | One result per run |
 | EngagementID | VARCHAR(20) | NOT NULL, FK → Engagements | Engagement has been ran |
 | ResultJson | JSONB | NOT NULL | Full audit result shown in the browser |
-| CreatedAt | TIMESTAMPTZ | NOT NULL, default now | When it was saved |
+| CreatedAt | TIMESTAMPTZ | NOT NULL, default now | When it was saved | 
+<br>
+
+8. EngagementPolicies - Policy about account disprivisioning of company
+
+| Column                | Type        | Constraints                         | Description                                                    |
+|-----------------------|-------------|-------------------------------------|----------------------------------------------------------------|
+| `EngagementID`        | VARCHAR(20) | PK, FK → Engagements                | Engagement Identification                                     |
+| `HrRecordDeadline`    | TIME        | NOT NULL                            | HR must record the who (were) terminated by this time on the last working day |
+| `TicketOpenHours`     | SMALLINT    | NOT NULL, 1–8                       | Hours after the HR record to open the IT ticket                |
+| `PrivilegedDeadline`  | TIME        | NOT NULL, ≤ `NormalDeadline`        | Privileged accounts must be disabled by this time                      |
+| `NormalDeadline`      | TIME        | NOT NULL                            | Normal accounts and physical access must be disabled by this time      |
+| `StaffBadgeRequired`  | BOOLEAN     | NOT NULL, default FALSE             | Check if company requirs staff badge to access the gate of the office   |
+| `FingerprintRequired` | BOOLEAN     | NOT NULL, default FALSE             | Check if fingerprint is required to access the gate of the office        |
+| `FaceScanRequired`    | BOOLEAN     | NOT NULL, default FALSE             | Check if company required a Face Scan access the gate of the office            |
+| `UpdatedBy`           | VARCHAR(20) | NOT NULL, FK → Auditors             | Manager who last saved the policy      |
+| `UpdatedAt`           | TIMESTAMPTZ | NOT NULL, default CURRENT_TIMESTAMP | When the policy was last saved    |
+
+
 
 **<h2>Database Diagrams</h2>**
 
