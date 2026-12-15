@@ -351,6 +351,7 @@ FK (AuditorID, EngagementID) → AuditorEngagements: an auditor can only audit a
 **<h2>Database Diagrams</h2>**
 
 ```mermaid
+
 erDiagram
     Auditors ||--o{ AuditorEngagements : "assigned to"
     Engagements ||--o{ AuditorEngagements : "has auditors"
@@ -361,6 +362,10 @@ erDiagram
     AuditRuns ||--o| AuditResults : "saves result"
     Engagements ||--o{ AuditResults : "has results"
     Auditors ||--o{ AuditorAccessLogs : "access logged"
+    %% * new
+    Auditors ||--o{ Engagements : "manages"
+    Engagements ||--o| EngagementPolicies : "has policy"
+    Auditors ||--o{ EngagementPolicies : "last updated by"
 
     Auditors {
         varchar AuditorID PK
@@ -372,6 +377,7 @@ erDiagram
         varchar EngagementID PK
         varchar EngagementName
         boolean isActive
+        varchar ManagerID FK "Manager for engagement who edits the policy"
     }
 
     AuditorEngagements {
@@ -412,8 +418,22 @@ erDiagram
         jsonb ResultJson
         timestamptz CreatedAt
     }
-```
 
+   
+    EngagementPolicies {
+        varchar EngagementID PK, FK "one policy per engagement"
+        time HrRecordDeadline
+        smallint TicketOpenHours
+        time PrivilegedDeadline "not later than NormalDeadline"
+        time NormalDeadline
+        boolean StaffBadgeRequired "default FALSE"
+        boolean FingerprintRequired "default FALSE"
+        boolean FaceScanRequired "default FALSE"
+        varchar UpdatedBy FK
+        timestamptz UpdatedAt
+    }
+
+```
 
 **<h2>Application Flow</h2>**
 
