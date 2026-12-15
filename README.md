@@ -172,8 +172,18 @@ Suppose that we (audit firm got files from client) then every file has EngamentI
 | `hr_record_id` | Identifies the record |
 | `employee_id` | Employee code |
 | `employee_name` | Employee name |
-| `termination_effective_at` | The date termination takes effect (after this day the staff member is inactive) |
+| `termination_effective_at` | The date termination will be effective (after this day the staff member is inactive) |
 | `last_working_day` | The staff member's last working day. It can be the same as the termination date or before it (e.g. staff can use annual leave until the termination date and return the company's assets on the last working day) |
+| `department` | Employee's department |
+| `position`  | Employee's position | 
+| `hr_submitted_at` | Timestamp of HR who register employee termination |
+| `hr_submitted_by_id`| HR's employee code |
+| `hr_submitted_by_name`| Name of HR who register employee termination |
+| `exception_approved_by_id`| Employee's code of someone who can approve when later of deprovision (after deadline) |
+| `exception_approved_by_name`| Employee's name of someone who can approve when later of deprovision (after deadline)|
+| `exception_approved_position`| Position name of someone who can approve when later of deprovision, required to be manager up |
+| `exception_approved_at`       | Date and time the late disable was approved (must be before the policy deadline)            |
+| `exception_until`             |  Latest date and time the accounts may be disabled under this approval  |
 
  
 2. IT Action Tickets - Ticket account deprovisioning is created by IT
