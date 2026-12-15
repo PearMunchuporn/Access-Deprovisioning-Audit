@@ -220,7 +220,8 @@ Suppose that we (audit firm got files from client) then every file has EngamentI
 | `event_timestamp` | Date and time of the action (used to check timing) |
 | `event_status` | Status of the event `Success` or `Failed` (only Success counts) |
 | `ticket_id` | Ticket that requested the action (blank means no ticket) |
-
+| `performed_by_id`   | Employee code of the person who did the action         |
+| `performed_by_name` | Name of employee who did the action       |
 
 4. Account Inventory - Refer inventory (employee's account) status of snapshot was last changed, it could be active or disabled for snapshot time
 
@@ -231,11 +232,13 @@ Suppose that we (audit firm got files from client) then every file has EngamentI
 | `inventory_id` | Identifies the inventory row |
 | `employee_id` |  Employee's account name |
 | `employee_name` | Employee name |
-| `system` | System of employee which used to be accessed and authorized `Email`, `SSO`, `Active Directory` or `VPN` |
+| `system` | System of employee which used to be accessed and authorized defualt by `Email`, `SSO`, `Active Directory` and `VPN` and depends on employee's job position **<i>(e.g. If work as programmer, can access `Github` and  `SQL Server ` '</i>** |
 | `account_id` |  Employee's account name  |
 | `account_status` | `Active` or `Disabled` at the time of the snapshot |
 | `last_updated_at` | Date and time the account was last changed |
 | `snapshot_at` | Date and time the inventory was exported by IT or HR |
+| `account_type`    |  Type of employee account **Normal** (normal account can be disabled by normal deadline), **Privileged** (account for specific ,required to be disabled within specific time)  |
+| `access_type`     | **Logical** (IT system granted) or **Physical** (door, specific room) |
 
 
 **<h2>Databases Design</h2>**
@@ -243,7 +246,7 @@ Suppose that we (audit firm got files from client) then every file has EngamentI
 Supposed to be Auditing Firm Who audit the clients (Enagement refers to client)
 
 This project has 7 tables 
-
+spefi
 1. Auditors table - Auditor staff for our company
 
 | Column | Type | Constraints | Description |
