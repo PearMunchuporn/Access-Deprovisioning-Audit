@@ -127,6 +127,7 @@ Result from LLM will be compared with the ruled-based.
     │       │   ├── EvidenceFindings.tsx // Evidence & Findings
     │       │   ├── Reports.tsx // Reports
     │       │   └── UploadFiles.tsx // Upload
+    │       │   ├── CompanyPolicy.tsx // company Policy
 
 ```
 
