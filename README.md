@@ -145,6 +145,7 @@ Result from LLM will be compared with the ruled-based.
 7. **Audit History** - History of audit runs that displayed only auditor accessing page.
 
 8. **Engagement Result** - List of engagements with audit results that display engagement belongs to auditor.
+9. **Company Policy** - Set company policy about deprovisioning account (every company has own policy) and only engagement's manager can set policy
    
 
 **<h2>Files Input Meaning & Definition</h2>**
