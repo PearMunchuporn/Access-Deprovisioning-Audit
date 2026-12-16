@@ -506,11 +506,11 @@ There are 14 findings.
 
  | No | Findings|Meaning | Related files | 
 |---|---|---|----|
-| 1. | Ticket Note IAM Mismatch | The note was written not same as IAM Event that identified which systems were disabled **<i>(e.g. All four accounts (Email, VPN, SSO, AD) disabled but in IAM Event just 2 disableds systems are found</i>**  | IAM Event & IT Ticket |
+| 1. | Ticket Note IAM Mismatch | The note was written not same as IAM Event that identified which systems were disabled **<i>(e.g. All four accounts (Email, VPN, SSO, AD) disabled but in IAM Event just 2 disableds systems are found ) </i>**  | IAM Event & IT Ticket |
 | 2.  |  Ticket Note Completion Not Confirmed |The note mentions a system but does not confirm it is done (e.g. "not yet", "pending", "except")  |   IAM Event & IT Ticket | 
-| 3.  |  Ticket Note Requires Verification | The note says further verification is required |  IAM Event & IT Ticket & IAM Inventory | 
-| 4. | Ticket Note Insufficient Detail  |The note has not inform the system(s) was/were disabled (e.g. "Done as requested.")| 
-| 5. | Ticket Interpretation Invalid  |The note reader returned unreadable data (JSON file) - not come from uploading | 
+| 3.  |  Ticket Note Requires Verification | The note says further verification is required |  IAM Event & IT Ticket & Account Inventory | 
+| 4. | Ticket Note Insufficient Detail  |The note has not inform the system(s) was/were disabled (e.g. "Done as requested.")|  IT Ticket |
+| 5. | Ticket Interpretation Invalid  |The note reader returned unreadable data (JSON file) - not come from uploading | IT Ticket |
 
 
 
