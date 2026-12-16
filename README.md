@@ -529,7 +529,9 @@ There are 14 findings.
 -This project cannot verify somone who are authorized to approve deprovisioning after deadline is the real who work as this position (related with granted systems of employee)
 
 <h3>4. Granted Systems</h3>
+ 
+-This system cannot verify completioness in case of IAM event records is incompleted data about granted systems for the specific employees by initial.
 
--This system cannot verify completioness in case of IAM event records is incompleted data about granted systems for the specific employees by initial 
+-This project can compare 2 file when granted systems from IAM Event not match with Account Inventory, findins **Granted System Not Found In Inventory** (e.g. this employee had Github and Database in IAM Event file but Github only be found in Account Inventory.
 
 
