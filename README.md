@@ -521,7 +521,16 @@ There are 14 findings.
 
 -This project cannot verify the real numbers of terminated employees in case of human error of hr (forget to register terminated emploees in Staff Termination Register initially).
 
+<h3>2. Approver Position</h3>
 
+-This project cannot verify someone who are authorized to approve deprovisioning after deadline is the real who work as required position.
 
+<h3>3. Jop Position</h3>
+
+-This project cannot verify somone who are authorized to approve deprovisioning after deadline is the real who work as this position (related with granted systems of employee)
+
+<h3>4. Granted Systems</h3>
+
+-This system cannot verify completioness in case of IAM event records is incompleted data about granted systems for the specific employees by initial 
 
 
