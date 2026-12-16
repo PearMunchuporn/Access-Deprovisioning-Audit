@@ -513,11 +513,10 @@ There are 14 findings.
 | 5. | Ticket Interpretation Invalid  |The note reader returned unreadable data (JSON file) - not come from uploading | IT Ticket |
 
 
-**<h2>Project Limitations<h2>**
+**<h2>Project Limitations</h2>**
+
 
 <h3>1. Completeness</h3>
-
-
 
 -This project cannot verify the real numbers of terminated employees in case of human error of hr (forget to register terminated emploees in Staff Termination Register initially).
 
