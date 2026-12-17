@@ -465,7 +465,7 @@ When run audit, result will be displayed on Dashboard, Employee Audit Result, Ac
 
 When evidence is not consistency findings will be added to review information.
 
-There are 14 findings.
+There are 31 findings.
 
 
 
@@ -510,7 +510,6 @@ There are 14 findings.
 
  The closure note is written by IT then check with other files (IAM Event, Account Inventory)
  
- 
 
 6 Findings
 
@@ -524,10 +523,29 @@ There are 14 findings.
 | 6. | Ticket Note Spelling Incorrect | A system name in the note is misspelled (e.g. "Githb"). It is read as the closest system the employee has** | IT Ticket & Account Inventory |
 
 
- **<ins>HR record and IT Ticket timing ↔ Company Policy</ins>**
+<ins>HR record and IT Ticket timing with Company Policy</ins>
 
 
+ 4 Findings
 
+ | No  | Findings  | Meaning | 
+ |----------|---|---|
+ | 1. | HR Notification Late | HR recorded the termianted employee  ```hr_submitted_at``` after the HR record deadline in Company Policy |
+ | 2. | HR Submission Time Not Found | ```hr_submitted_at``` in Staff Termination Register is blank or not a date |
+ | 3. | Ticket Opened Late | IT Ticket ```created_at``` is later than company policy is allowed |
+ | 4. | Time of Opening Ticket Not Found | IT Ticket ```created_at``` is blank or not a date |
+
+
+<ins>IAM Event with Late disable approval </ins> 
+
+ 3 Findings
+
+ | No  | Findings  | Meaning | 
+ |----------|---|---|
+ | 1. | Late Disable Approval Not Valid | The approval to disable after the deadline does not meet the rules (approver position, approved after the deadline, approved by (self) terminated employee , or missing ```exception_until```) |
+ | 2. | Late Disable Approved But Disabled On Time | Late disable was approved, but every account was disabled by its deadline |
+ | 3. | Password Not Reset Before Deadline |Late disable was approved but IAM Event has no successful password reset by the policy deadline |
+ 
 
 **<h2>Project Limitations</h2>**
 
