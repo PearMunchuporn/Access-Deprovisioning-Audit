@@ -574,6 +574,19 @@ There are 31 findings.
  | 1. | Employee Not Found Termination Register | IT Ticket or IAM Event removed access for ```employee_id``` who is not in Staff Termination Register |
 
 
+ <ins>Data Quality</ins>
+
+Problems in a row in input file. The row is still audited and the problem becomes a finding.
+
+ 4 Findings
+
+ | No  | Findings  | Meaning | 
+ |----------|---|---|
+ | 1. | Record Without ID | ID (for input) file is blank (```employee_id```, ```hr_record_id```, ```ticket_id```, ```event_id```, ```inventory_id``` or ```account_id```) |
+ | 2. | Blank or Invalid Value |Value in column file is blank or not valid (e.g. ```account_type``` not Normal or Privileged, ```last_working_day``` blank) |
+ | 3. | Last Working Day After Termination Date | ```last_working_day``` after ```termination_effective_at``` |
+ | 4. | Duplicate Record | More than one row uses the same ID |
+ 
 
 **<h2>Project Limitations</h2>**
 
