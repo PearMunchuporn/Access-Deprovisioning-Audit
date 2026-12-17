@@ -207,7 +207,7 @@ Suppose that we (audit firm got files from client) then every file has EngamentI
 | `closed_by_id`    |  Employee code of the IT (Service Desk) staff who closed the ticket    |
 | `closed_by_name`  |  Name of the IT (Service Desk) staff who closed the ticket      |
 
-3. IAM Events - Refers to account  VPN, Email ,(Single Sign-On), Active Directory (AD) 
+3. IAM Events - Refers to disprovision of granted accounts for terminated employee 
 
 <i>Required Columns </i>
 
