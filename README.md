@@ -471,9 +471,8 @@ There are 14 findings.
 
  <ins>Ticket ↔ HR register</ins>
 
- 2 Findings
 
- **3** Findings
+3 Findings
 
  | No  | Findings  | Meaning | 
  |----------|---|---|
