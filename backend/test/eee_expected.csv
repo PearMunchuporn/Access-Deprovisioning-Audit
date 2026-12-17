@@ -1,0 +1,150 @@
+employee_id,case,what_is_in_the_data,expected_status,expected_findings
+EEE00001,clean,Everything on time,Pass,
+EEE00002,hr_late,HR recorded after 18:00 of the last working day; accounts on time,Reviewed_Required,HR Notification Late
+EEE00003,ticket_late,Ticket opened more than 2 h after the HR record; accounts on time,Reviewed_Required,Ticket Opened Late
+EEE00004,self_hr,HR record submitted by the leaver,Reviewed_Required,Self Deprovisioning
+EEE00005,late_normal,A normal account disabled the next morning,Fail,
+EEE00006,late_privileged,"A privileged account disabled after 20:00, no approval",Fail,
+EEE00007,not_disabled_active,"VPN never disabled, Active at the snapshot after the deadline",Fail,
+EEE00008,iam_success_inventory_active,"IAM disable success, but the snapshot after the deadline shows Active",Fail,IAM Disabled but Inventory Active
+EEE00009,required_missing,Email (required system) not in the inventory -> Inventory record missing,Reviewed_Required,
+EEE00010,self_disable_on_time,"Leaver disabled own Active Directory, on time",Reviewed_Required,Self Deprovisioning
+EEE00011,self_disable_late,"Leaver disabled own Active Directory, late",Fail,Self Deprovisioning
+EEE00012,approved_ok,"Privileged account late, valid approval, password reset by 20:00, disabled by the approved date -> flag Late Disable Approved",Reviewed_Required,
+EEE00013,approved_no_reset,"Valid approval, but no password reset",Reviewed_Required,Password Not Reset Before Deadline
+EEE00014,reset_no_approval,"Password reset, but no approval",Fail,
+EEE00015,approval_supervisor,Approver is a Supervisor,Fail,Late Disable Approval Not Valid
+EEE00016,approval_after_deadline,Approval given after the deadline,Fail,Late Disable Approval Not Valid
+EEE00017,approved_disabled_after_until,"Valid approval + reset, but disabled after the approved date",Fail,
+EEE00018,approved_snapshot_inside_window,Still Active at a snapshot before the approved date -> flag Late Disable Approved,Reviewed_Required,
+EEE00019,approved_never_disabled,"Valid approval + reset, never disabled; Active after the approved date; the note claims disabled",Fail,"Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+EEE00020,physical_clean,Physical access removed on time,Pass,
+EEE00021,physical_missing,A required physical access (Staff Badge or Fingerprint) not in the inventory,Reviewed_Required,Physical Access Not Found
+EEE00022,physical_late,Physical access removed after 23:59,Fail,
+EEE00023,server_room_late_evening,Server Room removed 21:30-23:00 (physical deadline is 23:59),Pass,
+EEE00024,server_room_late,Server Room removed the next morning,Fail,
+EEE00025,note_spelling,Note says 'Githb',Reviewed_Required,Ticket Note Spelling Incorrect
+EEE00026,note_git_single,Note says 'Git account'; the leaver has only GitHub,Pass,
+EEE00027,note_git_ambiguous,Note says 'Git account'; the leaver has GitHub and GitLab,Reviewed_Required,Ticket Note Completion Not Confirmed
+EEE00028,note_azure_ad,"Note says 'Azure AD' -> read as Azure, not Active Directory",Pass,
+EEE00029,no_ticket,No IT ticket,Reviewed_Required,No Ticket for Terminated Employee
+EEE00030,event_without_ticket_id,A logical disable with a blank ticket_id,Reviewed_Required,IAM Event Without Ticket
+EEE00031,iam_ticket_missing,A disable under a ticket not in the file. Also Ticket Closed Before Disable: the next case logged a later disable under this person's ticket,Reviewed_Required,IAM Event Refers to Missing Ticket; Ticket Closed Before Disable
+EEE00032,iam_ticket_other_employee,A disable logged under the previous person's ticket,Reviewed_Required,IAM Event Uses Another Employee's Ticket
+EEE00033,hr_record_mismatch,Ticket points to another HR record,Reviewed_Required,Ticket Linked to Wrong HR Record ID
+EEE00034,ticket_closed_early,Ticket closed before its last disable,Reviewed_Required,Ticket Closed Before Disable
+EEE00035,inventory_disabled_before_iam,Snapshot shows Disabled before the IAM disable,Reviewed_Required,Inventory Disabled Before IAM Disable
+EEE00036,inventory_disabled_no_success,Only a Failed disable in IAM,Reviewed_Required,Inventory Disabled Without Successful IAM Disable
+EEE00037,note_not_confirmed,Note says a system is pending / not disabled yet,Reviewed_Required,Ticket Note Completion Not Confirmed
+EEE00038,note_requires_verification,Note says a system requires verification,Reviewed_Required,Ticket Note Requires Verification
+EEE00039,note_generic,Note names no system,Reviewed_Required,Ticket Note Insufficient Detail
+EEE00040,note_overclaims,Note says 'All accounts disabled' but VPN was disabled under a second ticket,Reviewed_Required,"Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+EEE00041,clean_split_tickets,"Two tickets, each note matches its own disables",Pass,
+EEE00042,early_disable,A disable before the last working day -> flag Disabled Before Last Working Day,Reviewed_Required,
+EEE00043,retry_after_failed,"A failed disable, then a successful one on time",Pass,
+EEE00044,approval_self,Late disable approved by the leaver,Fail,Late Disable Approval Not Valid
+EEE00045,approval_incomplete,Approval without exception_until,Fail,Late Disable Approval Not Valid
+EEE00046,hr_time_blank,hr_submitted_at blank (ticket-late check skipped),Reviewed_Required,HR Submission Time Not Found
+EEE00047,ticket_time_blank,Ticket created_at blank,Reviewed_Required,Time of Opening Ticket Not Found
+EEE00048,approved_unused_valid,"Valid approval, but every account disabled on time",Reviewed_Required,Late Disable Approved But Disabled On Time
+EEE00049,approved_unused_invalid,"Supervisor approval, every account disabled on time",Reviewed_Required,Late Disable Approval Not Valid; Late Disable Approved But Disabled On Time
+EEE00050,self_ticket_created,Ticket created by the leaver,Reviewed_Required,Self Deprovisioning
+EEE00051,self_ticket_closed,Ticket closed by the leaver,Reviewed_Required,Self Deprovisioning
+EEE00052,note_aliases,"Note uses AD, Outlook mailbox, Okta, GlobalProtect",Pass,
+EEE00053,blank_hr_record_id,HR record has a blank hr_record_id,Reviewed_Required,Record Without ID; Ticket Linked to Wrong HR Record ID
+EEE00054,blank_inventory_account_id_matched,Inventory account_id is blank; matched from IAM,Reviewed_Required,Record Without ID
+EEE00055,blank_ticket_employee_id,A ticket row has a blank employee_id,Reviewed_Required,IAM Event Refers to Missing Ticket; No Ticket for Terminated Employee
+EEE00056,invalid_account_type,account_type is 'Admin',Reviewed_Required,Blank or Invalid Value
+EEE00057,blank_access_type,access_type is blank,Reviewed_Required,Blank or Invalid Value
+EEE00058,blank_last_working_day,last_working_day is blank,Reviewed_Required,Blank or Invalid Value
+EEE00059,last_working_day_after_termination,last_working_day is later than the termination date,Reviewed_Required,Last Working Day After Termination Date
+EEE00060,duplicate_event_id_same_employee,Two IAM events of the leaver share one event_id,Reviewed_Required,Duplicate Record
+EEE00061,ticket_name_differs,Ticket employee_name differs by one letter from the HR record,Reviewed_Required,Employee Name from HR Differs from IT Ticket File
+EEE00062,granted_system_not_in_inventory,"Ticket note and IAM disable Linux Server, but the inventory has no Linux Server account",Fail,Granted System Not Found In Inventory
+EEE00063,rejoin_same_id_same_name,"Left, rejoined with the same ID and name, left again; both leaves on time",Pass,
+EEE00064,rejoin_same_id_new_name,"Rejoined with the same ID under a new name (Nana Ratchadamri), left again on time",Pass,
+EEE00065,rejoin_new_id_first_leave,First leave of a person who later rejoined with a new ID (EEE00066),Pass,
+EEE00066,rejoin_new_id_second_leave,"Same name as EEE00065, new ID: audited as another employee",Pass,
+EEE00067,same_name_other_person,"Another person with the same name as EEE00020, different ID",Pass,
+EEE00068,event_time_date_only,Email disable event has a date but no time,Reviewed_Required,Invalid Date or Time; Inventory Disabled Without Successful IAM Disable
+EEE00069,last_working_day_unreadable,last_working_day cannot be read,Reviewed_Required,Invalid Date or Time
+EEE00070,rejoin_second_leave_late,"Rejoined with the same ID; first leave on time, Email disabled late on the second leave",Fail,Ticket Closed Before Disable
+EEE00071,duplicate_hr_record_same_employee,The same HR record appears twice,Reviewed_Required,Duplicate Record
+EEE00072,duplicate_ticket_same_employee,The same ticket row appears twice,Reviewed_Required,Duplicate Record
+EEE00073,duplicate_event_same_employee,The same IAM event row appears twice,Reviewed_Required,Duplicate Record
+EEE00074,duplicate_inventory_same_employee,The same inventory row appears twice,Reviewed_Required,Duplicate Record
+EEE00075,duplicate_hr_record_two_employees,Two leavers share one hr_record_id,Reviewed_Required,Duplicate Record; Employee Name from HR Differs from IT Ticket File
+EEE00076,duplicate_hr_record_two_employees,Two leavers share one hr_record_id,Reviewed_Required,Duplicate Record; Ticket Linked to Wrong HR Record ID
+EEE00077,duplicate_inventory_two_employees,Two leavers' inventory rows share one inventory_id,Reviewed_Required,Duplicate Record
+EEE00078,duplicate_inventory_two_employees,Two leavers' inventory rows share one inventory_id,Reviewed_Required,Duplicate Record
+EEE00079,duplicate_event_two_employees,Two leavers' IAM events share one event_id,Reviewed_Required,Duplicate Record
+EEE00080,duplicate_event_two_employees,Two leavers' IAM events share one event_id,Reviewed_Required,Duplicate Record
+EEE00081,duplicate_ticket_two_employees,Two leavers' tickets share one ticket_id,Reviewed_Required,Duplicate Record
+EEE00082,duplicate_ticket_two_employees,Two leavers' tickets share one ticket_id,Reviewed_Required,"Duplicate Record; IAM Event Refers to Missing Ticket; Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+EEE00083,duplicate_event_id_case_and_space,Two event_ids differ only in letter case and spaces,Reviewed_Required,Duplicate Record
+EEE00084,blank_employee_id_register,The leaver's HR record has a blank employee_id,(not in summary),Employee Not Found Termination Register
+EEE00085,blank_ticket_id,The ticket has a blank ticket_id,Reviewed_Required,"IAM Event Refers to Missing Ticket; Record Without ID; Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+EEE00086,blank_ticket_hr_record_id,The ticket has a blank hr_record_id,Reviewed_Required,Record Without ID; Ticket Linked to Wrong HR Record ID
+EEE00087,blank_event_id,An IAM event has a blank event_id,Reviewed_Required,Record Without ID
+EEE00088,blank_event_employee_id,An IAM event has a blank employee_id,Reviewed_Required,"Inventory Disabled Without Successful IAM Disable; Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+EEE00089,blank_event_account_id,An IAM event has a blank account_id (matched by employee and system),Reviewed_Required,Record Without ID
+EEE00090,blank_inventory_id,An inventory row has a blank inventory_id,Reviewed_Required,Record Without ID
+EEE00091,blank_inventory_employee_id,An inventory row has a blank employee_id,Reviewed_Required,Record Without ID
+EEE00092,blank_account_id_not_matched,VPN account_id is blank in both IAM and inventory,Reviewed_Required,Inventory Disabled Without Successful IAM Disable; Record Without ID
+EEE00093,blank_staff_employee_name,employee_name is blank,Reviewed_Required,Blank or Invalid Value
+EEE00094,blank_staff_termination_effective_at,termination_effective_at is blank,Reviewed_Required,Blank or Invalid Value
+EEE00095,blank_staff_department,department is blank,Reviewed_Required,Blank or Invalid Value
+EEE00096,blank_staff_position,position is blank,Reviewed_Required,Blank or Invalid Value
+EEE00097,blank_staff_hr_submitted_by_id,hr_submitted_by_id is blank,Reviewed_Required,Blank or Invalid Value
+EEE00098,blank_staff_hr_submitted_by_name,hr_submitted_by_name is blank,Reviewed_Required,Blank or Invalid Value
+EEE00099,blank_it_employee_name,employee_name is blank,Reviewed_Required,Blank or Invalid Value
+EEE00100,blank_it_ticket_type,ticket_type is blank,Reviewed_Required,Blank or Invalid Value
+EEE00101,blank_it_ticket_status,ticket_status is blank,Reviewed_Required,Blank or Invalid Value
+EEE00102,blank_it_completed_at,completed_at is blank,Reviewed_Required,Blank or Invalid Value
+EEE00103,blank_it_created_by_id,created_by_id is blank,Reviewed_Required,Blank or Invalid Value
+EEE00104,blank_it_created_by_name,created_by_name is blank,Reviewed_Required,Blank or Invalid Value
+EEE00105,blank_it_closed_by_id,closed_by_id is blank,Reviewed_Required,Blank or Invalid Value
+EEE00106,blank_it_closed_by_name,closed_by_name is blank,Reviewed_Required,Blank or Invalid Value
+EEE00107,blank_iam_system,system is blank,Reviewed_Required,"Blank or Invalid Value; Inventory Disabled Without Successful IAM Disable; Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+EEE00108,blank_iam_action,action is blank,Reviewed_Required,"Blank or Invalid Value; Inventory Disabled Without Successful IAM Disable; Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+EEE00109,blank_iam_event_timestamp,event_timestamp is blank,Reviewed_Required,Blank or Invalid Value; Inventory Disabled Without Successful IAM Disable
+EEE00110,blank_iam_event_status,event_status is blank,Reviewed_Required,"Blank or Invalid Value; Inventory Disabled Without Successful IAM Disable; Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+EEE00111,blank_iam_performed_by_id,performed_by_id is blank,Reviewed_Required,Blank or Invalid Value
+EEE00112,blank_iam_performed_by_name,performed_by_name is blank,Reviewed_Required,Blank or Invalid Value
+EEE00113,blank_account_employee_name,employee_name is blank,Reviewed_Required,Blank or Invalid Value
+EEE00114,blank_account_system,system is blank,Reviewed_Required,Blank or Invalid Value; Inventory Disabled Without Successful IAM Disable
+EEE00115,blank_account_account_status,account_status is blank,Reviewed_Required,Blank or Invalid Value
+EEE00116,blank_account_last_updated_at,last_updated_at is blank,Reviewed_Required,Blank or Invalid Value
+EEE00117,blank_account_snapshot_at,snapshot_at is blank,Reviewed_Required,Blank or Invalid Value
+EEE00118,blank_account_account_type,account_type is blank,Reviewed_Required,Blank or Invalid Value
+EEE00119,invalid_access_type,access_type is 'Remote',Reviewed_Required,Blank or Invalid Value
+EEE00120,unreadable_termination_effective_at_garbage,termination_effective_at is garbage,Reviewed_Required,Invalid Date or Time
+EEE00121,unreadable_hr_submitted_at_date_only,hr_submitted_at is date only,Reviewed_Required,HR Submission Time Not Found; Invalid Date or Time
+EEE00122,unreadable_exception_approved_at_garbage,exception_approved_at is garbage,Fail,Invalid Date or Time; Late Disable Approval Not Valid
+EEE00123,unreadable_exception_until_date_only,exception_until is date only,Fail,Invalid Date or Time; Late Disable Approval Not Valid
+EEE00124,unreadable_created_at_date_only,created_at is date only,Reviewed_Required,Invalid Date or Time; Time of Opening Ticket Not Found
+EEE00125,unreadable_completed_at_garbage,completed_at is garbage,Reviewed_Required,Invalid Date or Time
+EEE00126,unreadable_event_timestamp_impossible,event_timestamp is impossible,Reviewed_Required,Invalid Date or Time; Inventory Disabled Without Successful IAM Disable
+EEE00127,unreadable_last_updated_at_garbage,last_updated_at is garbage,Reviewed_Required,Invalid Date or Time
+EEE00128,unreadable_snapshot_at_date_only,snapshot_at is date only,Reviewed_Required,Invalid Date or Time
+EEE00129,unreadable_event_timestamp_impossible_time,event_timestamp has the hour 25,Reviewed_Required,Invalid Date or Time; Inventory Disabled Without Successful IAM Disable
+EEE00130,day_month_order_conflict,"The register uses 14/04/2026 and 04/14/2026, so 01/02/2026 cannot be read (only in AAA, BBB, CCC)",Pass,
+EEE00131,self_password_reset,The leaver reset their own AD password,Reviewed_Required,Self Deprovisioning
+EEE00132,physical_badge_missing,Staff Badge is required by policy but the leaver has no badge record,Reviewed_Required,Physical Access Not Found
+EEE00133,not_in_register_ticket_only,Only a ticket exists for someone not in the register,(not in summary),"Employee Not Found Termination Register; Inventory Disabled Without Successful IAM Disable; Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+EEE00134,not_in_register_iam_only,Only IAM events exist for someone not in the register,(not in summary),Employee Not Found Termination Register; IAM Event Refers to Missing Ticket
+EEE00135,password_reset_without_ticket,A password reset has no ticket_id,Reviewed_Required,IAM Event Without Ticket
+EEE00136,granted_system_iam_only,"IAM disabled GitHub, but GitHub is not in the inventory or the note",Fail,Granted System Not Found In Inventory
+EEE00137,granted_system_note_only,"The note says GitHub was disabled, but GitHub is not in the inventory or IAM",Fail,Granted System Not Found In Inventory
+EEE00138,ticket_name_completely_different,The ticket names a completely different person,Reviewed_Required,Employee Name from HR Differs from IT Ticket File
+EEE00151,two_accounts_same_system,"Two Active Directory accounts (normal and admin), both disabled on time",Pass,
+EEE00152,snapshot_before_last_working_day,The inventory was exported the day before the last working day (all Active),Reviewed_Required,
+EEE00153,disable_failed_only,VPN disable failed and was never retried; inventory Active,Fail,"Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+EEE00154,client_words,"IAM says Deactivated / SUCCESS, inventory says Suspended",Pass,
+EEE00155,system_name_short_in_iam,IAM writes 'AD' while the inventory writes 'Active Directory',Pass,
+EEE00156,disable_on_other_account,IAM disabled a different VPN account from the one in the inventory,Reviewed_Required,Inventory Disabled Without Successful IAM Disable
+EEE00157,year_end_utc,"Last working day 31 Dec; Email disabled 23:59:59 Thai (16:59:59Z), SSO at 00:00 1 Jan Thai (17:00Z)",Fail,
+EEE00161,not_in_register,"Ticket and IAM disables, but not in the Termination Register",(not in summary),Employee Not Found Termination Register
+IAM Events row 768,blank_event_employee_id_row,An IAM event row with a blank employee_id cannot be linked to anyone,(not in summary),Record Without ID
+IT Tickets row 58,blank_ticket_employee_id_row,A ticket row with a blank employee_id cannot be linked to anyone,(not in summary),Record Without ID
+Staff Termination Register row 90,blank_employee_id_register_row,An HR record with a blank employee_id cannot be linked to anyone,(not in summary),Record Without ID

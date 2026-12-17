@@ -1,0 +1,1286 @@
+﻿EngagementId,ENG005,"EEE Example Co,. Ltd"
+event_id,employee_id,account_id,system,action,event_timestamp,event_status,ticket_id,performed_by_id,performed_by_name
+IAM-EEE-000430,EEE00056,y.khaelai,SAP,Disable,01/07/2026 3:50:00 PM,Success,IT-EEE-2026-00057,EEE90011,Samrong Laksi
+IAM-EEE-000429,EEE00056,y.khaelai,VPN,Disable,01/07/2026 5:05:00 PM,Success,IT-EEE-2026-00057,EEE90005,Bangson Ratchayothin
+IAM-EEE-000428,EEE00056,y.khaelai@eee.com,SSO,Disable,01/07/2026 5:55:00 PM,Success,IT-EEE-2026-00057,EEE90007,Samyot Saphankhwai
+IAM-EEE-000426,EEE00056,EEE00056,Active Directory,Disable,01/07/2026 6:10:00 PM,Success,IT-EEE-2026-00057,EEE90007,Samyot Saphankhwai
+IAM-EEE-000427,EEE00056,y.khaelai@eee.com,Email,Disable,01/07/2026 7:10:00 PM,Success,IT-EEE-2026-00057,EEE90005,Bangson Ratchayothin
+IAM-EEE-000432,EEE00056,BADGE-04056,Staff Badge,Disable,01/07/2026 7:45:00 PM,Success,,EEE90016,Paknam Hualamphong
+IAM-EEE-000433,EEE00056,FP-EEE00056,Fingerprint,Disable,01/07/2026 10:15:00 PM,Success,,EEE90016,Paknam Hualamphong
+IAM-EEE-000431,EEE00056,BNK-EEE00056,Banking Portal,Disable,01/07/2026 10:30:00 PM,Success,IT-EEE-2026-00057,EEE90012,Samyan Bangkhunnon
+IAM-EEE-000045,EEE00007,EEE00007,Active Directory,Disable,01/14/2026 2:05:00 PM,Success,IT-EEE-2026-00007,EEE90007,Samyot Saphankhwai
+IAM-EEE-000046,EEE00007,h.huaikhwang@eee.com,Email,Disable,01/14/2026 4:25:00 PM,Success,IT-EEE-2026-00007,EEE90006,Ari Khaelai
+IAM-EEE-000047,EEE00007,h.huaikhwang@eee.com,SSO,Disable,01/14/2026 5:55:00 PM,Success,IT-EEE-2026-00007,EEE90007,Samyot Saphankhwai
+IAM-EEE-000049,EEE00007,FP-EEE00007,Fingerprint,Disable,01/14/2026 7:45:00 PM,Success,,EEE90016,Paknam Hualamphong
+IAM-EEE-000048,EEE00007,BADGE-04007,Staff Badge,Disable,01/14/2026 10:25:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000420,EEE00055,EEE00055,Active Directory,Disable,01/16/2026 5:05:00 PM,Success,IT-EEE-2026-00056,EEE90006,Ari Khaelai
+IAM-EEE-000421,EEE00055,p.senanikhom@eee.com,Email,Disable,01/16/2026 5:10:00 PM,Success,IT-EEE-2026-00056,EEE90007,Samyot Saphankhwai
+IAM-EEE-000423,EEE00055,p.senanikhom,VPN,Disable,01/16/2026 5:55:00 PM,Success,IT-EEE-2026-00056,EEE90006,Ari Khaelai
+IAM-EEE-000422,EEE00055,p.senanikhom@eee.com,SSO,Disable,01/16/2026 7:05:00 PM,Success,IT-EEE-2026-00056,EEE90006,Ari Khaelai
+IAM-EEE-000425,EEE00055,FP-EEE00055,Fingerprint,Disable,01/16/2026 9:30:00 PM,Success,,EEE90016,Paknam Hualamphong
+IAM-EEE-000424,EEE00055,BADGE-04055,Staff Badge,Disable,01/16/2026 9:35:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000249,EEE00031,p.chatuchak@eee.com,SSO,Disable,01/19/2026 3:00:00 PM,Success,IT-EEE-2026-00030,EEE90005,Bangson Ratchayothin
+IAM-EEE-000248,EEE00031,p.chatuchak@eee.com,Email,Disable,01/19/2026 6:05:00 PM,Success,IT-EEE-2026-00030,EEE90007,Samyot Saphankhwai
+IAM-EEE-000247,EEE00031,EEE00031,Active Directory,Disable,01/19/2026 6:10:00 PM,Success,IT-EEE-2026-90031,EEE90006,Ari Khaelai
+IAM-EEE-000250,EEE00031,p.chatuchak,VPN,Disable,01/19/2026 6:35:00 PM,Success,IT-EEE-2026-00030,EEE90006,Ari Khaelai
+IAM-EEE-000252,EEE00031,FP-EEE00031,Fingerprint,Disable,01/19/2026 7:35:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000251,EEE00031,BADGE-04031,Staff Badge,Disable,01/19/2026 9:15:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000169,EEE00022,EEE00022,Active Directory,Disable,01/20/2026 2:30:00 PM,Success,IT-EEE-2026-00022,EEE90007,Samyot Saphankhwai
+IAM-EEE-000171,EEE00022,p.ratchaprarop@eee.com,SSO,Disable,01/20/2026 4:15:00 PM,Success,IT-EEE-2026-00022,EEE90005,Bangson Ratchayothin
+IAM-EEE-000173,EEE00022,p.ratchaprarop,SAP,Disable,01/20/2026 7:00:00 PM,Success,IT-EEE-2026-00022,EEE90011,Samrong Laksi
+IAM-EEE-000172,EEE00022,p.ratchaprarop,VPN,Disable,01/20/2026 7:40:00 PM,Success,IT-EEE-2026-00022,EEE90006,Ari Khaelai
+IAM-EEE-000170,EEE00022,p.ratchaprarop@eee.com,Email,Disable,01/20/2026 8:20:00 PM,Success,IT-EEE-2026-00022,EEE90007,Samyot Saphankhwai
+IAM-EEE-000174,EEE00022,BADGE-04022,Staff Badge,Disable,01/20/2026 10:15:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000175,EEE00022,FP-EEE00022,Fingerprint,Disable,01/21/2026 12:40:00 AM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000373,EEE00048,m.kamphaengphet,SAP,Disable,01/22/2026 1:55:00 PM,Success,IT-EEE-2026-00049,EEE90011,Samrong Laksi
+IAM-EEE-000372,EEE00048,m.kamphaengphet,VPN,Disable,01/22/2026 3:15:00 PM,Success,IT-EEE-2026-00049,EEE90007,Samyot Saphankhwai
+IAM-EEE-000374,EEE00048,BNK-EEE00048,Banking Portal,Disable,01/22/2026 4:45:00 PM,Success,IT-EEE-2026-00049,EEE90012,Samyan Bangkhunnon
+IAM-EEE-000371,EEE00048,m.kamphaengphet@eee.com,SSO,Disable,01/22/2026 6:00:00 PM,Success,IT-EEE-2026-00049,EEE90006,Ari Khaelai
+IAM-EEE-000370,EEE00048,m.kamphaengphet@eee.com,Email,Disable,01/22/2026 6:05:00 PM,Success,IT-EEE-2026-00049,EEE90007,Samyot Saphankhwai
+IAM-EEE-000369,EEE00048,EEE00048,Active Directory,Disable,01/22/2026 7:45:00 PM,Success,IT-EEE-2026-00049,EEE90005,Bangson Ratchayothin
+IAM-EEE-000375,EEE00048,BADGE-04048,Staff Badge,Disable,01/22/2026 8:25:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000376,EEE00048,FP-EEE00048,Fingerprint,Disable,01/22/2026 9:20:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000146,EEE00018,l.bangbua,Jira,Disable,01/26/2026 1:00:00 PM,Success,IT-EEE-2026-00018,EEE90005,Bangson Ratchayothin
+IAM-EEE-000215,EEE00027,u.kasetsart@eee.com,SSO,Disable,01/26/2026 1:20:00 PM,Success,IT-EEE-2026-00027,EEE90005,Bangson Ratchayothin
+IAM-EEE-000213,EEE00027,EEE00027,Active Directory,Disable,01/26/2026 1:25:00 PM,Success,IT-EEE-2026-00027,EEE90006,Ari Khaelai
+IAM-EEE-000216,EEE00027,u.kasetsart,VPN,Disable,01/26/2026 1:25:00 PM,Success,IT-EEE-2026-00027,EEE90007,Samyot Saphankhwai
+IAM-EEE-000219,EEE00027,u.kasetsart,SQL Server,Disable,01/26/2026 1:45:00 PM,Success,IT-EEE-2026-00027,EEE90009,Samyot Phraeksa
+IAM-EEE-000220,EEE00027,u.kasetsart,Jira,Disable,01/26/2026 2:25:00 PM,Success,IT-EEE-2026-00027,EEE90005,Bangson Ratchayothin
+IAM-EEE-000139,EEE00018,l.bangbua@eee.com,Email,Disable,01/26/2026 2:35:00 PM,Success,IT-EEE-2026-00018,EEE90005,Bangson Ratchayothin
+IAM-EEE-000145,EEE00018,l.bangbua,SQL Server,Disable,01/26/2026 2:45:00 PM,Success,IT-EEE-2026-00018,EEE90009,Samyot Phraeksa
+IAM-EEE-000138,EEE00018,EEE00018,Active Directory,Disable,01/26/2026 2:50:00 PM,Success,IT-EEE-2026-00018,EEE90006,Ari Khaelai
+IAM-EEE-000218,EEE00027,u.kasetsart@eee.com,Azure,Disable,01/26/2026 2:50:00 PM,Success,IT-EEE-2026-00027,EEE90005,Bangson Ratchayothin
+IAM-EEE-000143,EEE00018,l.bangbua@eee.com,Azure,Password Reset,01/26/2026 3:25:00 PM,Success,IT-EEE-2026-00018,EEE90006,Ari Khaelai
+IAM-EEE-000217,EEE00027,u-kasetsart,GitHub,Disable,01/26/2026 4:00:00 PM,Success,IT-EEE-2026-00027,EEE90008,Taopoon Itsaraphap
+IAM-EEE-000142,EEE00018,l-bangbua,GitHub,Disable,01/26/2026 4:40:00 PM,Success,IT-EEE-2026-00018,EEE90008,Taopoon Itsaraphap
+IAM-EEE-000148,EEE00018,FP-EEE00018,Fingerprint,Disable,01/26/2026 5:55:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000147,EEE00018,BADGE-04018,Staff Badge,Disable,01/26/2026 6:10:00 PM,Success,,EEE90016,Paknam Hualamphong
+IAM-EEE-000221,EEE00027,u-kasetsart,GitLab,Disable,01/26/2026 7:00:00 PM,Success,IT-EEE-2026-00027,EEE90008,Taopoon Itsaraphap
+IAM-EEE-000214,EEE00027,u.kasetsart@eee.com,Email,Disable,01/26/2026 7:30:00 PM,Success,IT-EEE-2026-00027,EEE90005,Bangson Ratchayothin
+IAM-EEE-000141,EEE00018,l.bangbua,VPN,Disable,01/26/2026 7:35:00 PM,Success,IT-EEE-2026-00018,EEE90005,Bangson Ratchayothin
+IAM-EEE-000140,EEE00018,l.bangbua@eee.com,SSO,Disable,01/26/2026 7:55:00 PM,Success,IT-EEE-2026-00018,EEE90005,Bangson Ratchayothin
+IAM-EEE-000222,EEE00027,BADGE-04027,Staff Badge,Disable,01/26/2026 10:05:00 PM,Success,,EEE90016,Paknam Hualamphong
+IAM-EEE-000223,EEE00027,FP-EEE00027,Fingerprint,Disable,01/26/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000144,EEE00018,l.bangbua@eee.com,Azure,Disable,01/28/2026 9:10:00 AM,Success,IT-EEE-2026-00018,EEE90006,Ari Khaelai
+IAM-EEE-000185,EEE00024,b.ratchayothin@eee.com,Email,Disable,01/28/2026 5:00:00 PM,Success,IT-EEE-2026-00024,EEE90006,Ari Khaelai
+IAM-EEE-000184,EEE00024,EEE00024,Active Directory,Disable,01/28/2026 5:10:00 PM,Success,IT-EEE-2026-00024,EEE90005,Bangson Ratchayothin
+IAM-EEE-000187,EEE00024,b.ratchayothin,VPN,Disable,01/28/2026 5:20:00 PM,Success,IT-EEE-2026-00024,EEE90007,Samyot Saphankhwai
+IAM-EEE-000189,EEE00024,b.ratchayothin,Linux Server,Disable,01/28/2026 5:20:00 PM,Success,IT-EEE-2026-00024,EEE90007,Samyot Saphankhwai
+IAM-EEE-000186,EEE00024,b.ratchayothin@eee.com,SSO,Disable,01/28/2026 5:50:00 PM,Success,IT-EEE-2026-00024,EEE90005,Bangson Ratchayothin
+IAM-EEE-000188,EEE00024,b.ratchayothin@eee.com,Azure,Disable,01/28/2026 6:55:00 PM,Success,IT-EEE-2026-00024,EEE90007,Samyot Saphankhwai
+IAM-EEE-000192,EEE00024,FP-EEE00024,Fingerprint,Disable,01/28/2026 9:15:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000191,EEE00024,BADGE-04024,Staff Badge,Disable,01/28/2026 9:35:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000190,EEE00024,SR-EEE00024,Server Room,Disable,01/29/2026 8:25:00 AM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000104,EEE00014,s.bangwa,Workday,Disable,02/02/2026 2:15:00 PM,Success,IT-EEE-2026-00014,EEE90013,Chitlom Chatuchak
+IAM-EEE-000105,EEE00014,s.bangwa,Payroll,Password Reset,02/02/2026 2:35:00 PM,Success,IT-EEE-2026-00014,EEE90013,Chitlom Chatuchak
+IAM-EEE-000102,EEE00014,s.bangwa@eee.com,SSO,Disable,02/02/2026 4:30:00 PM,Success,IT-EEE-2026-00014,EEE90007,Samyot Saphankhwai
+IAM-EEE-000100,EEE00014,EEE00014,Active Directory,Disable,02/02/2026 4:55:00 PM,Success,IT-EEE-2026-00014,EEE90007,Samyot Saphankhwai
+IAM-EEE-000103,EEE00014,s.bangwa,VPN,Disable,02/02/2026 6:00:00 PM,Success,IT-EEE-2026-00014,EEE90006,Ari Khaelai
+IAM-EEE-000108,EEE00014,FP-EEE00014,Fingerprint,Disable,02/02/2026 6:20:00 PM,Success,,EEE90016,Paknam Hualamphong
+IAM-EEE-000101,EEE00014,s.bangwa@eee.com,Email,Disable,02/02/2026 6:35:00 PM,Success,IT-EEE-2026-00014,EEE90007,Samyot Saphankhwai
+IAM-EEE-000107,EEE00014,BADGE-04014,Staff Badge,Disable,02/02/2026 9:00:00 PM,Success,,EEE90016,Paknam Hualamphong
+IAM-EEE-000287,EEE00037,EEE00037,Active Directory,Disable,02/03/2026 1:20:00 PM,Success,IT-EEE-2026-00036,EEE90007,Samyot Saphankhwai
+IAM-EEE-000291,EEE00037,s.bangphai,Workday,Disable,02/03/2026 3:20:00 PM,Success,IT-EEE-2026-00036,EEE90013,Chitlom Chatuchak
+IAM-EEE-000289,EEE00037,s.bangphai@eee.com,SSO,Disable,02/03/2026 3:30:00 PM,Success,IT-EEE-2026-00036,EEE90006,Ari Khaelai
+IAM-EEE-000288,EEE00037,s.bangphai@eee.com,Email,Disable,02/03/2026 3:50:00 PM,Success,IT-EEE-2026-00036,EEE90006,Ari Khaelai
+IAM-EEE-000290,EEE00037,s.bangphai,VPN,Disable,02/03/2026 7:25:00 PM,Success,IT-EEE-2026-00036,EEE90005,Bangson Ratchayothin
+IAM-EEE-000292,EEE00037,BADGE-04037,Staff Badge,Disable,02/03/2026 8:30:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000293,EEE00037,FP-EEE00037,Fingerprint,Disable,02/03/2026 10:20:00 PM,Success,,EEE90016,Paknam Hualamphong
+IAM-EEE-000106,EEE00014,s.bangwa,Payroll,Disable,02/04/2026 9:00:00 AM,Success,IT-EEE-2026-00014,EEE90013,Chitlom Chatuchak
+IAM-EEE-000094,EEE00013,s.sukhumvit@eee.com,SSO,Disable,02/06/2026 1:55:00 PM,Success,IT-EEE-2026-00013,EEE90005,Bangson Ratchayothin
+IAM-EEE-000093,EEE00013,s.sukhumvit@eee.com,Email,Disable,02/06/2026 5:40:00 PM,Success,IT-EEE-2026-00013,EEE90005,Bangson Ratchayothin
+IAM-EEE-000095,EEE00013,s.sukhumvit,VPN,Disable,02/06/2026 6:00:00 PM,Success,IT-EEE-2026-00013,EEE90006,Ari Khaelai
+IAM-EEE-000098,EEE00013,BADGE-04013,Staff Badge,Disable,02/06/2026 6:15:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000096,EEE00013,s.sukhumvit,SAP,Disable,02/06/2026 8:25:00 PM,Success,IT-EEE-2026-00013,EEE90011,Samrong Laksi
+IAM-EEE-000099,EEE00013,FP-EEE00013,Fingerprint,Disable,02/06/2026 8:30:00 PM,Success,,EEE90016,Paknam Hualamphong
+IAM-EEE-000092,EEE00013,EEE00013,Active Directory,Disable,02/06/2026 8:45:00 PM,Success,IT-EEE-2026-00013,EEE90007,Samyot Saphankhwai
+IAM-EEE-000097,EEE00013,BNK-EEE00013,Banking Portal,Disable,02/08/2026 9:35:00 AM,Success,IT-EEE-2026-00013,EEE90012,Samyan Bangkhunnon
+IAM-EEE-000031,EEE00005,y.changerawan@eee.com,Email,Disable,02/12/2026 1:45:00 PM,Success,IT-EEE-2026-00005,EEE90006,Ari Khaelai
+IAM-EEE-000033,EEE00005,y.changerawan,VPN,Disable,02/12/2026 1:45:00 PM,Success,IT-EEE-2026-00005,EEE90007,Samyot Saphankhwai
+IAM-EEE-000034,EEE00005,y.changerawan,Salesforce,Disable,02/12/2026 7:40:00 PM,Success,IT-EEE-2026-00005,EEE90014,Lakmuang Chatuchak
+IAM-EEE-000035,EEE00005,BADGE-04005,Staff Badge,Disable,02/12/2026 8:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000030,EEE00005,EEE00005,Active Directory,Disable,02/12/2026 8:45:00 PM,Success,IT-EEE-2026-00005,EEE90005,Bangson Ratchayothin
+IAM-EEE-000036,EEE00005,FP-EEE00005,Fingerprint,Disable,02/12/2026 9:50:00 PM,Success,,EEE90016,Paknam Hualamphong
+IAM-EEE-000032,EEE00005,y.changerawan@eee.com,SSO,Disable,02/13/2026 10:40:00 AM,Success,IT-EEE-2026-00005,EEE90005,Bangson Ratchayothin
+IAM-EEE-000339,EEE00044,e.bangpho,Workday,Disable,02/23/2026 1:40:00 PM,Success,IT-EEE-2026-00045,EEE90013,Chitlom Chatuchak
+IAM-EEE-000340,EEE00044,e.bangpho,Payroll,Password Reset,02/23/2026 2:10:00 PM,Success,IT-EEE-2026-00045,EEE90013,Chitlom Chatuchak
+IAM-EEE-000058,EEE00009,s.sirindhorn@eee.com,SSO,Disable,02/23/2026 3:00:00 PM,Success,IT-EEE-2026-00009,EEE90007,Samyot Saphankhwai
+IAM-EEE-000335,EEE00044,EEE00044,Active Directory,Disable,02/23/2026 3:10:00 PM,Success,IT-EEE-2026-00045,EEE90005,Bangson Ratchayothin
+IAM-EEE-000338,EEE00044,e.bangpho,VPN,Disable,02/23/2026 3:45:00 PM,Success,IT-EEE-2026-00045,EEE90006,Ari Khaelai
+IAM-EEE-000059,EEE00009,s.sirindhorn,VPN,Disable,02/23/2026 3:50:00 PM,Success,IT-EEE-2026-00009,EEE90005,Bangson Ratchayothin
+IAM-EEE-000057,EEE00009,EEE00009,Active Directory,Disable,02/23/2026 4:00:00 PM,Success,IT-EEE-2026-00009,EEE90007,Samyot Saphankhwai
+IAM-EEE-000337,EEE00044,e.bangpho@eee.com,SSO,Disable,02/23/2026 4:00:00 PM,Success,IT-EEE-2026-00045,EEE90005,Bangson Ratchayothin
+IAM-EEE-000309,EEE00040,l.huaikhwang@eee.com,SSO,Disable,02/23/2026 4:10:00 PM,Success,IT-EEE-2026-00039,EEE90007,Samyot Saphankhwai
+IAM-EEE-000311,EEE00040,l.huaikhwang,SAP,Disable,02/23/2026 5:15:00 PM,Success,IT-EEE-2026-00039,EEE90011,Samrong Laksi
+IAM-EEE-000062,EEE00009,FP-EEE00009,Fingerprint,Disable,02/23/2026 5:35:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000312,EEE00040,BADGE-04040,Staff Badge,Disable,02/23/2026 5:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000310,EEE00040,l.huaikhwang,VPN,Disable,02/23/2026 5:55:00 PM,Success,IT-EEE-2026-00040,EEE90007,Samyot Saphankhwai
+IAM-EEE-000342,EEE00044,BADGE-04044,Staff Badge,Disable,02/23/2026 6:05:00 PM,Success,,EEE90016,Paknam Hualamphong
+IAM-EEE-000313,EEE00040,FP-EEE00040,Fingerprint,Disable,02/23/2026 6:15:00 PM,Success,,EEE90016,Paknam Hualamphong
+IAM-EEE-000061,EEE00009,BADGE-04009,Staff Badge,Disable,02/23/2026 6:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000307,EEE00040,EEE00040,Active Directory,Disable,02/23/2026 7:30:00 PM,Success,IT-EEE-2026-00039,EEE90005,Bangson Ratchayothin
+IAM-EEE-000343,EEE00044,FP-EEE00044,Fingerprint,Disable,02/23/2026 8:30:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000336,EEE00044,e.bangpho@eee.com,Email,Disable,02/23/2026 9:05:00 PM,Success,IT-EEE-2026-00045,EEE90006,Ari Khaelai
+IAM-EEE-000308,EEE00040,l.huaikhwang@eee.com,Email,Disable,02/23/2026 9:15:00 PM,Success,IT-EEE-2026-00039,EEE90005,Bangson Ratchayothin
+IAM-EEE-000060,EEE00009,s.sirindhorn,Salesforce,Disable,02/23/2026 9:30:00 PM,Success,IT-EEE-2026-00009,EEE90014,Lakmuang Chatuchak
+IAM-EEE-000341,EEE00044,e.bangpho,Payroll,Disable,02/25/2026 9:45:00 AM,Success,IT-EEE-2026-00045,EEE90013,Chitlom Chatuchak
+IAM-EEE-000344,EEE00045,EEE00045,Active Directory,Disable,03/09/2026 2:25:00 PM,Success,IT-EEE-2026-00046,EEE90006,Ari Khaelai
+IAM-EEE-000345,EEE00045,l.bangchak@eee.com,Email,Disable,03/09/2026 2:40:00 PM,Success,IT-EEE-2026-00046,EEE90007,Samyot Saphankhwai
+IAM-EEE-000348,EEE00045,l-bangchak,GitHub,Password Reset,03/09/2026 3:35:00 PM,Success,IT-EEE-2026-00046,EEE90008,Taopoon Itsaraphap
+IAM-EEE-000346,EEE00045,l.bangchak@eee.com,SSO,Disable,03/09/2026 5:25:00 PM,Success,IT-EEE-2026-00046,EEE90005,Bangson Ratchayothin
+IAM-EEE-000351,EEE00045,l.bangchak,SQL Server,Disable,03/09/2026 5:40:00 PM,Success,IT-EEE-2026-00046,EEE90009,Samyot Phraeksa
+IAM-EEE-000347,EEE00045,l.bangchak,VPN,Disable,03/09/2026 5:50:00 PM,Success,IT-EEE-2026-00046,EEE90007,Samyot Saphankhwai
+IAM-EEE-000354,EEE00045,FP-EEE00045,Fingerprint,Disable,03/09/2026 6:00:00 PM,Success,,EEE90016,Paknam Hualamphong
+IAM-EEE-000350,EEE00045,l.bangchak@eee.com,Azure,Disable,03/09/2026 7:00:00 PM,Success,IT-EEE-2026-00046,EEE90005,Bangson Ratchayothin
+IAM-EEE-000353,EEE00045,BADGE-04045,Staff Badge,Disable,03/09/2026 7:00:00 PM,Success,,EEE90016,Paknam Hualamphong
+IAM-EEE-000352,EEE00045,l.bangchak,Jira,Disable,03/09/2026 8:30:00 PM,Success,IT-EEE-2026-00046,EEE90006,Ari Khaelai
+IAM-EEE-000349,EEE00045,l-bangchak,GitHub,Disable,03/11/2026 10:45:00 AM,Success,IT-EEE-2026-00046,EEE90008,Taopoon Itsaraphap
+IAM-EEE-000438,EEE00057,p.phraeksa,Salesforce,Disable,03/19/2026 4:40:00 PM,Success,IT-EEE-2026-00058,EEE90014,Lakmuang Chatuchak
+IAM-EEE-000437,EEE00057,p.phraeksa,VPN,Disable,03/19/2026 6:30:00 PM,Success,IT-EEE-2026-00058,EEE90006,Ari Khaelai
+IAM-EEE-000439,EEE00057,BADGE-04057,Staff Badge,Disable,03/19/2026 7:35:00 PM,Success,,EEE90016,Paknam Hualamphong
+IAM-EEE-000434,EEE00057,EEE00057,Active Directory,Disable,03/19/2026 8:40:00 PM,Success,IT-EEE-2026-00058,EEE90006,Ari Khaelai
+IAM-EEE-000435,EEE00057,p.phraeksa@eee.com,Email,Disable,03/19/2026 8:50:00 PM,Success,IT-EEE-2026-00058,EEE90007,Samyot Saphankhwai
+IAM-EEE-000436,EEE00057,p.phraeksa@eee.com,SSO,Disable,03/19/2026 9:15:00 PM,Success,IT-EEE-2026-00058,EEE90006,Ari Khaelai
+IAM-EEE-000440,EEE00057,FP-EEE00057,Fingerprint,Disable,03/19/2026 10:10:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000178,EEE00023,h.phonimit@eee.com,SSO,Disable,03/25/2026 1:15:00 PM,Success,IT-EEE-2026-00023,EEE90007,Samyot Saphankhwai
+IAM-EEE-000177,EEE00023,h.phonimit@eee.com,Email,Disable,03/25/2026 1:55:00 PM,Success,IT-EEE-2026-00023,EEE90005,Bangson Ratchayothin
+IAM-EEE-000176,EEE00023,EEE00023,Active Directory,Disable,03/25/2026 2:05:00 PM,Success,IT-EEE-2026-00023,EEE90006,Ari Khaelai
+IAM-EEE-000179,EEE00023,h.phonimit,VPN,Disable,03/25/2026 4:00:00 PM,Success,IT-EEE-2026-00023,EEE90007,Samyot Saphankhwai
+IAM-EEE-000180,EEE00023,h.phonimit,SQL Server,Disable,03/25/2026 5:35:00 PM,Success,IT-EEE-2026-00023,EEE90009,Samyot Phraeksa
+IAM-EEE-000183,EEE00023,FP-EEE00023,Fingerprint,Disable,03/25/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000182,EEE00023,BADGE-04023,Staff Badge,Disable,03/25/2026 9:25:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000181,EEE00023,SR-EEE00023,Server Room,Disable,03/25/2026 9:30:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000052,EEE00008,s.saphanmai@eee.com,SSO,Disable,03/30/2026 2:15:00 PM,Success,IT-EEE-2026-00008,EEE90006,Ari Khaelai
+IAM-EEE-000051,EEE00008,s.saphanmai@eee.com,Email,Disable,03/30/2026 3:10:00 PM,Success,IT-EEE-2026-00008,EEE90006,Ari Khaelai
+IAM-EEE-000053,EEE00008,s.saphanmai,VPN,Disable,03/30/2026 3:10:00 PM,Success,IT-EEE-2026-00008,EEE90005,Bangson Ratchayothin
+IAM-EEE-000054,EEE00008,s.saphanmai,Workday,Disable,03/30/2026 6:25:00 PM,Success,IT-EEE-2026-00008,EEE90013,Chitlom Chatuchak
+IAM-EEE-000056,EEE00008,FP-EEE00008,Fingerprint,Disable,03/30/2026 6:45:00 PM,Success,,EEE90016,Paknam Hualamphong
+IAM-EEE-000050,EEE00008,EEE00008,Active Directory,Disable,03/30/2026 7:30:00 PM,Success,IT-EEE-2026-00008,EEE90006,Ari Khaelai
+IAM-EEE-000055,EEE00008,BADGE-04008,Staff Badge,Disable,03/30/2026 10:10:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000040,EEE00006,b.muangthong,VPN,Disable,04/03/2026 1:20:00 PM,Success,IT-EEE-2026-00006,EEE90007,Samyot Saphankhwai
+IAM-EEE-000039,EEE00006,b.muangthong@eee.com,SSO,Disable,04/03/2026 6:20:00 PM,Success,IT-EEE-2026-00006,EEE90006,Ari Khaelai
+IAM-EEE-000043,EEE00006,BADGE-04006,Staff Badge,Disable,04/03/2026 6:25:00 PM,Success,,EEE90016,Paknam Hualamphong
+IAM-EEE-000037,EEE00006,EEE00006,Active Directory,Disable,04/03/2026 6:30:00 PM,Success,IT-EEE-2026-00006,EEE90006,Ari Khaelai
+IAM-EEE-000044,EEE00006,FP-EEE00006,Fingerprint,Disable,04/03/2026 7:10:00 PM,Success,,EEE90016,Paknam Hualamphong
+IAM-EEE-000038,EEE00006,b.muangthong@eee.com,Email,Disable,04/03/2026 7:55:00 PM,Success,IT-EEE-2026-00006,EEE90005,Bangson Ratchayothin
+IAM-EEE-000041,EEE00006,b.muangthong,SAP,Disable,04/03/2026 8:20:00 PM,Success,IT-EEE-2026-00006,EEE90011,Samrong Laksi
+IAM-EEE-000042,EEE00006,BNK-EEE00006,Banking Portal,Disable,04/03/2026 10:00:00 PM,Success,IT-EEE-2026-00006,EEE90012,Samyan Bangkhunnon
+IAM-EEE-000414,EEE00054,m.phraeksa@eee.com,Email,Disable,04/13/2026 4:20:00 PM,Success,IT-EEE-2026-00055,EEE90005,Bangson Ratchayothin
+IAM-EEE-000413,EEE00054,EEE00054,Active Directory,Disable,04/13/2026 4:55:00 PM,Success,IT-EEE-2026-00055,EEE90007,Samyot Saphankhwai
+IAM-EEE-000416,EEE00054,m.phraeksa,VPN,Disable,04/13/2026 4:55:00 PM,Success,IT-EEE-2026-00055,EEE90007,Samyot Saphankhwai
+IAM-EEE-000418,EEE00054,BADGE-04054,Staff Badge,Disable,04/13/2026 5:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000415,EEE00054,m.phraeksa@eee.com,SSO,Disable,04/13/2026 7:10:00 PM,Success,IT-EEE-2026-00055,EEE90006,Ari Khaelai
+IAM-EEE-000417,EEE00054,m.phraeksa,Workday,Disable,04/13/2026 8:35:00 PM,Success,IT-EEE-2026-00055,EEE90013,Chitlom Chatuchak
+IAM-EEE-000419,EEE00054,FP-EEE00054,Fingerprint,Disable,04/13/2026 9:50:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001,EEE00001,EEE00001,Active Directory,Disable,04/14/2026 1:20:00 PM,Success,IT-EEE-2026-00001,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003,EEE00001,y.bangphlu@eee.com,SSO,Disable,04/14/2026 2:45:00 PM,Success,IT-EEE-2026-00001,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002,EEE00001,y.bangphlu@eee.com,Email,Disable,04/14/2026 2:50:00 PM,Success,IT-EEE-2026-00001,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006,EEE00001,y.bangphlu,Linux Server,Disable,04/14/2026 3:00:00 PM,Success,IT-EEE-2026-00001,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004,EEE00001,y.bangphlu,VPN,Disable,04/14/2026 3:15:00 PM,Success,IT-EEE-2026-00001,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005,EEE00001,y.bangphlu@eee.com,Azure,Disable,04/14/2026 3:25:00 PM,Success,IT-EEE-2026-00001,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009,EEE00001,FP-EEE00001,Fingerprint,Disable,04/14/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008,EEE00001,BADGE-04001,Staff Badge,Disable,04/14/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007,EEE00001,SR-EEE00001,Server Room,Disable,04/14/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000111,EEE00015,b.saphanmai@eee.com,SSO,Disable,04/27/2026 1:50:00 PM,Success,IT-EEE-2026-00015,EEE90006,Ari Khaelai
+IAM-EEE-000114,EEE00015,b.saphanmai@eee.com,Azure,Password Reset,04/27/2026 3:15:00 PM,Success,IT-EEE-2026-00015,EEE90007,Samyot Saphankhwai
+IAM-EEE-000117,EEE00015,b.saphanmai,Jira,Disable,04/27/2026 3:25:00 PM,Success,IT-EEE-2026-00015,EEE90005,Bangson Ratchayothin
+IAM-EEE-000113,EEE00015,b-saphanmai,GitHub,Disable,04/27/2026 4:35:00 PM,Success,IT-EEE-2026-00015,EEE90008,Taopoon Itsaraphap
+IAM-EEE-000109,EEE00015,EEE00015,Active Directory,Disable,04/27/2026 5:10:00 PM,Success,IT-EEE-2026-00015,EEE90007,Samyot Saphankhwai
+IAM-EEE-000116,EEE00015,b.saphanmai,SQL Server,Disable,04/27/2026 6:00:00 PM,Success,IT-EEE-2026-00015,EEE90009,Samyot Phraeksa
+IAM-EEE-000110,EEE00015,b.saphanmai@eee.com,Email,Disable,04/27/2026 6:10:00 PM,Success,IT-EEE-2026-00015,EEE90006,Ari Khaelai
+IAM-EEE-000112,EEE00015,b.saphanmai,VPN,Disable,04/27/2026 6:40:00 PM,Success,IT-EEE-2026-00015,EEE90007,Samyot Saphankhwai
+IAM-EEE-000118,EEE00015,BADGE-04015,Staff Badge,Disable,04/27/2026 7:55:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000119,EEE00015,FP-EEE00015,Fingerprint,Disable,04/27/2026 8:40:00 PM,Success,,EEE90016,Paknam Hualamphong
+IAM-EEE-000115,EEE00015,b.saphanmai@eee.com,Azure,Disable,04/29/2026 11:00:00 AM,Success,IT-EEE-2026-00015,EEE90007,Samyot Saphankhwai
+IAM-EEE-000261,EEE00033,t.srinagarindra@eee.com,Email,Disable,05/08/2026 2:10:00 PM,Success,IT-EEE-2026-00032,EEE90006,Ari Khaelai
+IAM-EEE-000263,EEE00033,t.srinagarindra,VPN,Disable,05/08/2026 2:15:00 PM,Success,IT-EEE-2026-00032,EEE90005,Bangson Ratchayothin
+IAM-EEE-000264,EEE00033,t.srinagarindra,Workday,Disable,05/08/2026 3:10:00 PM,Success,IT-EEE-2026-00032,EEE90013,Chitlom Chatuchak
+IAM-EEE-000262,EEE00033,t.srinagarindra@eee.com,SSO,Disable,05/08/2026 4:25:00 PM,Success,IT-EEE-2026-00032,EEE90006,Ari Khaelai
+IAM-EEE-000265,EEE00033,BADGE-04033,Staff Badge,Disable,05/08/2026 6:00:00 PM,Success,,EEE90016,Paknam Hualamphong
+IAM-EEE-000266,EEE00033,FP-EEE00033,Fingerprint,Disable,05/08/2026 6:20:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000260,EEE00033,EEE00033,Active Directory,Disable,05/08/2026 7:40:00 PM,Success,IT-EEE-2026-00032,EEE90006,Ari Khaelai
+IAM-EEE-000462,EEE00161,s.phonimit@eee.com,Email,Disable,05/13/2026 1:05:00 PM,Success,IT-EEE-2026-00062,EEE90006,Ari Khaelai
+IAM-EEE-000463,EEE00161,s.phonimit@eee.com,SSO,Disable,05/13/2026 1:05:00 PM,Success,IT-EEE-2026-00062,EEE90006,Ari Khaelai
+IAM-EEE-000464,EEE00161,s.phonimit@eee.com,VPN,Disable,05/13/2026 1:30:00 PM,Success,IT-EEE-2026-00062,EEE90006,Ari Khaelai
+IAM-EEE-000461,EEE00161,EEE00161,Active Directory,Disable,05/13/2026 2:00:00 PM,Success,IT-EEE-2026-00062,EEE90006,Ari Khaelai
+IAM-EEE-000153,EEE00019,w.bangkhae,SAP,Disable,05/14/2026 3:05:00 PM,Success,IT-EEE-2026-00019,EEE90011,Samrong Laksi
+IAM-EEE-000152,EEE00019,w.bangkhae,VPN,Disable,05/14/2026 3:30:00 PM,Success,IT-EEE-2026-00019,EEE90006,Ari Khaelai
+IAM-EEE-000154,EEE00019,BNK-EEE00019,Banking Portal,Password Reset,05/14/2026 3:45:00 PM,Success,IT-EEE-2026-00019,EEE90012,Samyan Bangkhunnon
+IAM-EEE-000151,EEE00019,w.bangkhae@eee.com,SSO,Disable,05/14/2026 3:50:00 PM,Success,IT-EEE-2026-00019,EEE90006,Ari Khaelai
+IAM-EEE-000150,EEE00019,w.bangkhae@eee.com,Email,Disable,05/14/2026 4:25:00 PM,Success,IT-EEE-2026-00019,EEE90006,Ari Khaelai
+IAM-EEE-000155,EEE00019,BADGE-04019,Staff Badge,Disable,05/14/2026 6:05:00 PM,Success,,EEE90016,Paknam Hualamphong
+IAM-EEE-000156,EEE00019,FP-EEE00019,Fingerprint,Disable,05/14/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000149,EEE00019,EEE00019,Active Directory,Disable,05/14/2026 8:05:00 PM,Success,IT-EEE-2026-00019,EEE90006,Ari Khaelai
+IAM-EEE-000230,EEE00028,k.ratchayothin,SQL Server,Disable,05/19/2026 1:50:00 PM,Success,IT-EEE-2026-00028,EEE90009,Samyot Phraeksa
+IAM-EEE-000227,EEE00028,k.ratchayothin,VPN,Disable,05/19/2026 2:00:00 PM,Success,IT-EEE-2026-00028,EEE90006,Ari Khaelai
+IAM-EEE-000224,EEE00028,EEE00028,Active Directory,Disable,05/19/2026 3:10:00 PM,Success,IT-EEE-2026-00028,EEE90006,Ari Khaelai
+IAM-EEE-000229,EEE00028,k.ratchayothin@eee.com,Azure,Disable,05/19/2026 3:25:00 PM,Success,IT-EEE-2026-00028,EEE90005,Bangson Ratchayothin
+IAM-EEE-000226,EEE00028,k.ratchayothin@eee.com,SSO,Disable,05/19/2026 3:50:00 PM,Success,IT-EEE-2026-00028,EEE90006,Ari Khaelai
+IAM-EEE-000228,EEE00028,k-ratchayothin,GitHub,Disable,05/19/2026 3:55:00 PM,Success,IT-EEE-2026-00028,EEE90008,Taopoon Itsaraphap
+IAM-EEE-000225,EEE00028,k.ratchayothin@eee.com,Email,Disable,05/19/2026 6:00:00 PM,Success,IT-EEE-2026-00028,EEE90005,Bangson Ratchayothin
+IAM-EEE-000232,EEE00028,BADGE-04028,Staff Badge,Disable,05/19/2026 7:20:00 PM,Success,,EEE90016,Paknam Hualamphong
+IAM-EEE-000231,EEE00028,k.ratchayothin,Jira,Disable,05/19/2026 8:15:00 PM,Success,IT-EEE-2026-00028,EEE90005,Bangson Ratchayothin
+IAM-EEE-000233,EEE00028,FP-EEE00028,Fingerprint,Disable,05/19/2026 8:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000304,EEE00039,p.wongsawang,VPN,Disable,05/22/2026 1:45:00 PM,Success,IT-EEE-2026-00038,EEE90005,Bangson Ratchayothin
+IAM-EEE-000303,EEE00039,p.wongsawang@eee.com,SSO,Disable,05/22/2026 2:15:00 PM,Success,IT-EEE-2026-00038,EEE90005,Bangson Ratchayothin
+IAM-EEE-000302,EEE00039,p.wongsawang@eee.com,Email,Disable,05/22/2026 2:35:00 PM,Success,IT-EEE-2026-00038,EEE90005,Bangson Ratchayothin
+IAM-EEE-000305,EEE00039,BADGE-04039,Staff Badge,Disable,05/22/2026 6:55:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000301,EEE00039,EEE00039,Active Directory,Disable,05/22/2026 7:30:00 PM,Success,IT-EEE-2026-00038,EEE90007,Samyot Saphankhwai
+IAM-EEE-000306,EEE00039,FP-EEE00039,Fingerprint,Disable,05/22/2026 8:35:00 PM,Success,,EEE90016,Paknam Hualamphong
+IAM-EEE-000066,EEE00010,f.kamphaengphet,VPN,Disable,05/25/2026 1:10:00 PM,Success,IT-EEE-2026-00010,EEE90007,Samyot Saphankhwai
+IAM-EEE-000064,EEE00010,f.kamphaengphet@eee.com,Email,Disable,05/25/2026 1:45:00 PM,Success,IT-EEE-2026-00010,EEE90007,Samyot Saphankhwai
+IAM-EEE-000068,EEE00010,f.kamphaengphet,Linux Server,Disable,05/25/2026 5:05:00 PM,Success,IT-EEE-2026-00010,EEE90007,Samyot Saphankhwai
+IAM-EEE-000069,EEE00010,SR-EEE00010,Server Room,Disable,05/25/2026 5:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000070,EEE00010,BADGE-04010,Staff Badge,Disable,05/25/2026 6:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000065,EEE00010,f.kamphaengphet@eee.com,SSO,Disable,05/25/2026 6:10:00 PM,Success,IT-EEE-2026-00010,EEE90005,Bangson Ratchayothin
+IAM-EEE-000063,EEE00010,EEE00010,Active Directory,Disable,05/25/2026 6:45:00 PM,Success,IT-EEE-2026-00010,EEE00010,Faichai Kamphaengphet
+IAM-EEE-000067,EEE00010,f.kamphaengphet@eee.com,Azure,Disable,05/25/2026 7:15:00 PM,Success,IT-EEE-2026-00010,EEE90007,Samyot Saphankhwai
+IAM-EEE-000071,EEE00010,FP-EEE00010,Fingerprint,Disable,05/25/2026 8:45:00 PM,Success,,EEE90016,Paknam Hualamphong
+IAM-EEE-000238,EEE00029,w.bangkhunnon,Salesforce,Disable,05/26/2026 1:30:00 PM,Success,,EEE90014,Lakmuang Chatuchak
+IAM-EEE-000235,EEE00029,w.bangkhunnon@eee.com,Email,Disable,05/26/2026 1:45:00 PM,Success,,EEE90006,Ari Khaelai
+IAM-EEE-000234,EEE00029,EEE00029,Active Directory,Disable,05/26/2026 5:15:00 PM,Success,,EEE90005,Bangson Ratchayothin
+IAM-EEE-000240,EEE00029,FP-EEE00029,Fingerprint,Disable,05/26/2026 6:10:00 PM,Success,,EEE90016,Paknam Hualamphong
+IAM-EEE-000237,EEE00029,w.bangkhunnon,VPN,Disable,05/26/2026 7:20:00 PM,Success,,EEE90006,Ari Khaelai
+IAM-EEE-000236,EEE00029,w.bangkhunnon@eee.com,SSO,Disable,05/26/2026 7:30:00 PM,Success,,EEE90006,Ari Khaelai
+IAM-EEE-000239,EEE00029,BADGE-04029,Staff Badge,Disable,05/26/2026 9:00:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000131,EEE00017,p.khaelai@eee.com,SSO,Disable,05/28/2026 1:20:00 PM,Success,IT-EEE-2026-00017,EEE90007,Samyot Saphankhwai
+IAM-EEE-000133,EEE00017,p.khaelai,Workday,Disable,05/28/2026 1:35:00 PM,Success,IT-EEE-2026-00017,EEE90013,Chitlom Chatuchak
+IAM-EEE-000134,EEE00017,p.khaelai,Payroll,Password Reset,05/28/2026 2:15:00 PM,Success,IT-EEE-2026-00017,EEE90013,Chitlom Chatuchak
+IAM-EEE-000130,EEE00017,p.khaelai@eee.com,Email,Disable,05/28/2026 2:55:00 PM,Success,IT-EEE-2026-00017,EEE90005,Bangson Ratchayothin
+IAM-EEE-000129,EEE00017,EEE00017,Active Directory,Disable,05/28/2026 5:40:00 PM,Success,IT-EEE-2026-00017,EEE90005,Bangson Ratchayothin
+IAM-EEE-000137,EEE00017,FP-EEE00017,Fingerprint,Disable,05/28/2026 9:15:00 PM,Success,,EEE90016,Paknam Hualamphong
+IAM-EEE-000132,EEE00017,p.khaelai,VPN,Disable,05/28/2026 9:25:00 PM,Success,IT-EEE-2026-00017,EEE90006,Ari Khaelai
+IAM-EEE-000136,EEE00017,BADGE-04017,Staff Badge,Disable,05/28/2026 10:30:00 PM,Success,,EEE90016,Paknam Hualamphong
+IAM-EEE-000135,EEE00017,p.khaelai,Payroll,Disable,05/31/2026 9:25:00 AM,Success,IT-EEE-2026-00017,EEE90013,Chitlom Chatuchak
+IAM-EEE-000282,EEE00036,c.bangphlu@eee.com,Email,Disable,06/01/2026 3:10:00 PM,Success,IT-EEE-2026-00035,EEE90006,Ari Khaelai
+IAM-EEE-000281,EEE00036,EEE00036,Active Directory,Disable,06/01/2026 3:25:00 PM,Failed,IT-EEE-2026-00035,EEE90007,Samyot Saphankhwai
+IAM-EEE-000256,EEE00032,i.bangkhunnon,VPN,Disable,06/01/2026 4:30:00 PM,Success,IT-EEE-2026-00031,EEE90007,Samyot Saphankhwai
+IAM-EEE-000283,EEE00036,c.bangphlu@eee.com,SSO,Disable,06/01/2026 4:45:00 PM,Success,IT-EEE-2026-00035,EEE90007,Samyot Saphankhwai
+IAM-EEE-000286,EEE00036,FP-EEE00036,Fingerprint,Disable,06/01/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000255,EEE00032,i.bangkhunnon@eee.com,SSO,Disable,06/01/2026 6:15:00 PM,Success,IT-EEE-2026-00031,EEE90005,Bangson Ratchayothin
+IAM-EEE-000259,EEE00032,FP-EEE00032,Fingerprint,Disable,06/01/2026 6:15:00 PM,Success,,EEE90016,Paknam Hualamphong
+IAM-EEE-000253,EEE00032,EEE00032,Active Directory,Disable,06/01/2026 6:40:00 PM,Success,IT-EEE-2026-00030,EEE90007,Samyot Saphankhwai
+IAM-EEE-000285,EEE00036,BADGE-04036,Staff Badge,Disable,06/01/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000284,EEE00036,c.bangphlu,VPN,Disable,06/01/2026 7:35:00 PM,Success,IT-EEE-2026-00035,EEE90007,Samyot Saphankhwai
+IAM-EEE-000258,EEE00032,BADGE-04032,Staff Badge,Disable,06/01/2026 7:55:00 PM,Success,,EEE90016,Paknam Hualamphong
+IAM-EEE-000257,EEE00032,i.bangkhunnon,Salesforce,Disable,06/01/2026 8:50:00 PM,Success,IT-EEE-2026-00031,EEE90014,Lakmuang Chatuchak
+IAM-EEE-000254,EEE00032,i.bangkhunnon@eee.com,Email,Disable,06/01/2026 9:25:00 PM,Success,IT-EEE-2026-00031,EEE90007,Samyot Saphankhwai
+IAM-EEE-000244,EEE00030,b.watmangkon,VPN,Disable,06/10/2026 1:50:00 PM,Success,IT-EEE-2026-00029,EEE90006,Ari Khaelai
+IAM-EEE-000242,EEE00030,b.watmangkon@eee.com,Email,Disable,06/10/2026 2:25:00 PM,Success,IT-EEE-2026-00029,EEE90007,Samyot Saphankhwai
+IAM-EEE-000243,EEE00030,b.watmangkon@eee.com,SSO,Disable,06/10/2026 5:20:00 PM,Success,,EEE90006,Ari Khaelai
+IAM-EEE-000246,EEE00030,FP-EEE00030,Fingerprint,Disable,06/10/2026 8:50:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000241,EEE00030,EEE00030,Active Directory,Disable,06/10/2026 9:00:00 PM,Success,IT-EEE-2026-00029,EEE90005,Bangson Ratchayothin
+IAM-EEE-000245,EEE00030,BADGE-04030,Staff Badge,Disable,06/10/2026 9:40:00 PM,Success,,EEE90016,Paknam Hualamphong
+IAM-EEE-000450,EEE00059,r.ratchaprarop@eee.com,SSO,Disable,06/17/2026 3:50:00 PM,Success,IT-EEE-2026-00060,EEE90006,Ari Khaelai
+IAM-EEE-000448,EEE00059,EEE00059,Active Directory,Disable,06/17/2026 5:35:00 PM,Success,IT-EEE-2026-00060,EEE90007,Samyot Saphankhwai
+IAM-EEE-000451,EEE00059,r.ratchaprarop,VPN,Disable,06/17/2026 5:35:00 PM,Success,IT-EEE-2026-00060,EEE90006,Ari Khaelai
+IAM-EEE-000452,EEE00059,BADGE-04059,Staff Badge,Disable,06/17/2026 5:45:00 PM,Success,,EEE90016,Paknam Hualamphong
+IAM-EEE-000449,EEE00059,r.ratchaprarop@eee.com,Email,Disable,06/17/2026 5:50:00 PM,Success,IT-EEE-2026-00060,EEE90007,Samyot Saphankhwai
+IAM-EEE-000453,EEE00059,FP-EEE00059,Fingerprint,Disable,06/17/2026 6:30:00 PM,Success,,EEE90016,Paknam Hualamphong
+IAM-EEE-000318,EEE00041,l.bangchak,Salesforce,Disable,06/19/2026 4:15:00 PM,Success,IT-EEE-2026-00041,EEE90014,Lakmuang Chatuchak
+IAM-EEE-000315,EEE00041,l.bangchak@eee.com,Email,Disable,06/19/2026 4:25:00 PM,Success,IT-EEE-2026-00041,EEE90007,Samyot Saphankhwai
+IAM-EEE-000316,EEE00041,l.bangchak@eee.com,SSO,Disable,06/19/2026 4:45:00 PM,Success,IT-EEE-2026-00041,EEE90006,Ari Khaelai
+IAM-EEE-000320,EEE00041,FP-EEE00041,Fingerprint,Disable,06/19/2026 6:40:00 PM,Success,,EEE90016,Paknam Hualamphong
+IAM-EEE-000319,EEE00041,BADGE-04041,Staff Badge,Disable,06/19/2026 7:05:00 PM,Success,,EEE90016,Paknam Hualamphong
+IAM-EEE-000314,EEE00041,EEE00041,Active Directory,Disable,06/19/2026 8:30:00 PM,Success,IT-EEE-2026-00041,EEE90006,Ari Khaelai
+IAM-EEE-000317,EEE00041,l.bangchak,VPN,Disable,06/19/2026 9:15:00 PM,Success,IT-EEE-2026-00042,EEE90005,Bangson Ratchayothin
+IAM-EEE-000203,EEE00026,EEE00026,Active Directory,Disable,06/22/2026 1:05:00 PM,Success,IT-EEE-2026-00026,EEE90007,Samyot Saphankhwai
+IAM-EEE-000204,EEE00026,t.watmangkon@eee.com,Email,Disable,06/22/2026 1:55:00 PM,Success,IT-EEE-2026-00026,EEE90007,Samyot Saphankhwai
+IAM-EEE-000208,EEE00026,t.watmangkon@eee.com,Azure,Disable,06/22/2026 3:00:00 PM,Success,IT-EEE-2026-00026,EEE90007,Samyot Saphankhwai
+IAM-EEE-000209,EEE00026,t.watmangkon,SQL Server,Disable,06/22/2026 4:15:00 PM,Success,IT-EEE-2026-00026,EEE90010,Sanamchai Phasicharoen
+IAM-EEE-000207,EEE00026,t-watmangkon,GitHub,Disable,06/22/2026 5:15:00 PM,Success,IT-EEE-2026-00026,EEE90008,Taopoon Itsaraphap
+IAM-EEE-000212,EEE00026,FP-EEE00026,Fingerprint,Disable,06/22/2026 5:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000205,EEE00026,t.watmangkon@eee.com,SSO,Disable,06/22/2026 6:50:00 PM,Success,IT-EEE-2026-00026,EEE90006,Ari Khaelai
+IAM-EEE-000211,EEE00026,BADGE-04026,Staff Badge,Disable,06/22/2026 7:55:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000210,EEE00026,t.watmangkon,Jira,Disable,06/22/2026 8:15:00 PM,Success,IT-EEE-2026-00026,EEE90006,Ari Khaelai
+IAM-EEE-000206,EEE00026,t.watmangkon,VPN,Disable,06/22/2026 8:25:00 PM,Success,IT-EEE-2026-00026,EEE90005,Bangson Ratchayothin
+IAM-EEE-000160,EEE00020,c.puchao,VPN,Disable,06/29/2026 1:15:00 PM,Success,IT-EEE-2026-00020,EEE90006,Ari Khaelai
+IAM-EEE-000157,EEE00020,EEE00020,Active Directory,Disable,06/29/2026 2:20:00 PM,Success,IT-EEE-2026-00020,EEE90005,Bangson Ratchayothin
+IAM-EEE-000159,EEE00020,c.puchao@eee.com,SSO,Disable,06/29/2026 5:35:00 PM,Success,IT-EEE-2026-00020,EEE90005,Bangson Ratchayothin
+IAM-EEE-000162,EEE00020,FP-EEE00020,Fingerprint,Disable,06/29/2026 5:55:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000158,EEE00020,c.puchao@eee.com,Email,Disable,06/29/2026 7:40:00 PM,Success,IT-EEE-2026-00020,EEE90007,Samyot Saphankhwai
+IAM-EEE-000161,EEE00020,BADGE-04020,Staff Badge,Disable,06/29/2026 9:35:00 PM,Success,,EEE90016,Paknam Hualamphong
+IAM-EEE-000358,EEE00046,l.bangkhunnon,VPN,Disable,07/03/2026 4:25:00 PM,Success,IT-EEE-2026-00047,EEE90006,Ari Khaelai
+IAM-EEE-000357,EEE00046,l.bangkhunnon@eee.com,SSO,Disable,07/03/2026 4:55:00 PM,Success,IT-EEE-2026-00047,EEE90007,Samyot Saphankhwai
+IAM-EEE-000355,EEE00046,EEE00046,Active Directory,Disable,07/03/2026 5:55:00 PM,Success,IT-EEE-2026-00047,EEE90007,Samyot Saphankhwai
+IAM-EEE-000361,EEE00046,FP-EEE00046,Fingerprint,Disable,07/03/2026 5:55:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000360,EEE00046,BADGE-04046,Staff Badge,Disable,07/03/2026 6:05:00 PM,Success,,EEE90016,Paknam Hualamphong
+IAM-EEE-000359,EEE00046,l.bangkhunnon,Salesforce,Disable,07/03/2026 6:15:00 PM,Success,IT-EEE-2026-00047,EEE90014,Lakmuang Chatuchak
+IAM-EEE-000356,EEE00046,l.bangkhunnon@eee.com,Email,Disable,07/03/2026 9:15:00 PM,Success,IT-EEE-2026-00047,EEE90005,Bangson Ratchayothin
+IAM-EEE-000454,EEE00060,EEE00060,Active Directory,Disable,07/09/2026 3:40:00 PM,Success,IT-EEE-2026-00061,EEE90007,Samyot Saphankhwai
+IAM-EEE-000456,EEE00060,p.yaekpakkret@eee.com,SSO,Disable,07/09/2026 4:15:00 PM,Success,IT-EEE-2026-00061,EEE90005,Bangson Ratchayothin
+IAM-EEE-000457,EEE00060,p.yaekpakkret,VPN,Disable,07/09/2026 6:30:00 PM,Success,IT-EEE-2026-00061,EEE90005,Bangson Ratchayothin
+IAM-EEE-000458,EEE00060,p.yaekpakkret,Salesforce,Disable,07/09/2026 7:35:00 PM,Success,IT-EEE-2026-00061,EEE90014,Lakmuang Chatuchak
+IAM-EEE-000460,EEE00060,FP-EEE00060,Fingerprint,Disable,07/09/2026 7:35:00 PM,Success,,EEE90016,Paknam Hualamphong
+IAM-EEE-000454,EEE00060,p.yaekpakkret@eee.com,Email,Disable,07/09/2026 8:20:00 PM,Success,IT-EEE-2026-00061,EEE90007,Samyot Saphankhwai
+IAM-EEE-000459,EEE00060,BADGE-04060,Staff Badge,Disable,07/09/2026 8:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000386,EEE00050,EEE00050,Active Directory,Disable,07/24/2026 3:50:00 PM,Success,IT-EEE-2026-00051,EEE90006,Ari Khaelai
+IAM-EEE-000390,EEE00050,w.ratchayothin,Jira,Disable,07/24/2026 4:05:00 PM,Success,IT-EEE-2026-00051,EEE90005,Bangson Ratchayothin
+IAM-EEE-000388,EEE00050,w.ratchayothin@eee.com,SSO,Disable,07/24/2026 6:05:00 PM,Success,IT-EEE-2026-00051,EEE90006,Ari Khaelai
+IAM-EEE-000387,EEE00050,w.ratchayothin@eee.com,Email,Disable,07/24/2026 6:25:00 PM,Success,IT-EEE-2026-00051,EEE90006,Ari Khaelai
+IAM-EEE-000389,EEE00050,w.ratchayothin,VPN,Disable,07/24/2026 9:15:00 PM,Success,IT-EEE-2026-00051,EEE90006,Ari Khaelai
+IAM-EEE-000391,EEE00050,BADGE-04050,Staff Badge,Disable,07/24/2026 9:35:00 PM,Success,,EEE90016,Paknam Hualamphong
+IAM-EEE-000392,EEE00050,FP-EEE00050,Fingerprint,Disable,07/24/2026 9:35:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000016,EEE00002,FP-EEE00002,Fingerprint,Disable,07/28/2026 7:20:00 PM,Success,,EEE90016,Paknam Hualamphong
+IAM-EEE-000015,EEE00002,BADGE-04002,Staff Badge,Disable,07/28/2026 7:40:00 PM,Success,,EEE90016,Paknam Hualamphong
+IAM-EEE-000012,EEE00002,t.kasetsart@eee.com,SSO,Disable,07/28/2026 10:20:00 PM,Success,IT-EEE-2026-00002,EEE90007,Samyot Saphankhwai
+IAM-EEE-000013,EEE00002,t.kasetsart,VPN,Disable,07/28/2026 10:20:00 PM,Success,IT-EEE-2026-00002,EEE90006,Ari Khaelai
+IAM-EEE-000010,EEE00002,EEE00002,Active Directory,Disable,07/28/2026 10:45:00 PM,Success,IT-EEE-2026-00002,EEE90005,Bangson Ratchayothin
+IAM-EEE-000011,EEE00002,t.kasetsart@eee.com,Email,Disable,07/28/2026 10:55:00 PM,Success,IT-EEE-2026-00002,EEE90005,Bangson Ratchayothin
+IAM-EEE-000014,EEE00002,t.kasetsart,Salesforce,Disable,07/28/2026 11:10:00 PM,Success,IT-EEE-2026-00002,EEE90014,Lakmuang Chatuchak
+IAM-EEE-000397,EEE00051,u.kamphaengphet,Jira,Disable,07/29/2026 3:25:00 PM,Success,IT-EEE-2026-00052,EEE90005,Bangson Ratchayothin
+IAM-EEE-000396,EEE00051,u.kamphaengphet,VPN,Disable,07/29/2026 5:05:00 PM,Success,IT-EEE-2026-00052,EEE90007,Samyot Saphankhwai
+IAM-EEE-000164,EEE00021,f.laksi@eee.com,Email,Disable,07/29/2026 5:25:00 PM,Success,IT-EEE-2026-00021,EEE90007,Samyot Saphankhwai
+IAM-EEE-000165,EEE00021,f.laksi@eee.com,SSO,Disable,07/29/2026 5:30:00 PM,Success,IT-EEE-2026-00021,EEE90007,Samyot Saphankhwai
+IAM-EEE-000393,EEE00051,EEE00051,Active Directory,Disable,07/29/2026 5:35:00 PM,Success,IT-EEE-2026-00052,EEE90006,Ari Khaelai
+IAM-EEE-000398,EEE00051,BADGE-04051,Staff Badge,Disable,07/29/2026 6:35:00 PM,Success,,EEE90016,Paknam Hualamphong
+IAM-EEE-000166,EEE00021,f.laksi,VPN,Disable,07/29/2026 7:05:00 PM,Success,IT-EEE-2026-00021,EEE90006,Ari Khaelai
+IAM-EEE-000168,EEE00021,FP-EEE00021,Fingerprint,Disable,07/29/2026 7:20:00 PM,Success,,EEE90016,Paknam Hualamphong
+IAM-EEE-000167,EEE00021,f.laksi,Salesforce,Disable,07/29/2026 7:55:00 PM,Success,IT-EEE-2026-00021,EEE90014,Lakmuang Chatuchak
+IAM-EEE-000399,EEE00051,FP-EEE00051,Fingerprint,Disable,07/29/2026 8:10:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000163,EEE00021,EEE00021,Active Directory,Disable,07/29/2026 8:15:00 PM,Success,IT-EEE-2026-00021,EEE90006,Ari Khaelai
+IAM-EEE-000395,EEE00051,u.kamphaengphet@eee.com,SSO,Disable,07/29/2026 8:25:00 PM,Success,IT-EEE-2026-00052,EEE90006,Ari Khaelai
+IAM-EEE-000394,EEE00051,u.kamphaengphet@eee.com,Email,Disable,07/29/2026 9:10:00 PM,Success,IT-EEE-2026-00052,EEE90007,Samyot Saphankhwai
+IAM-EEE-000322,EEE00042,n.phetkasem@eee.com,Email,Disable,08/02/2026 4:30:00 PM,Success,IT-EEE-2026-00043,EEE90005,Bangson Ratchayothin
+IAM-EEE-000325,EEE00042,n.phetkasem,Workday,Disable,08/03/2026 1:45:00 PM,Success,IT-EEE-2026-00043,EEE90013,Chitlom Chatuchak
+IAM-EEE-000321,EEE00042,EEE00042,Active Directory,Disable,08/03/2026 5:50:00 PM,Success,IT-EEE-2026-00043,EEE90006,Ari Khaelai
+IAM-EEE-000326,EEE00042,BADGE-04042,Staff Badge,Disable,08/03/2026 8:00:00 PM,Success,,EEE90016,Paknam Hualamphong
+IAM-EEE-000324,EEE00042,n.phetkasem,VPN,Disable,08/03/2026 9:05:00 PM,Success,IT-EEE-2026-00043,EEE90006,Ari Khaelai
+IAM-EEE-000327,EEE00042,FP-EEE00042,Fingerprint,Disable,08/03/2026 9:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000323,EEE00042,n.phetkasem@eee.com,SSO,Disable,08/03/2026 9:10:00 PM,Success,IT-EEE-2026-00043,EEE90005,Bangson Ratchayothin
+IAM-EEE-000125,EEE00016,BNK-EEE00016,Banking Portal,Password Reset,08/10/2026 3:55:00 PM,Success,IT-EEE-2026-00016,EEE90012,Samyan Bangkhunnon
+IAM-EEE-000122,EEE00016,s.bangphai@eee.com,SSO,Disable,08/10/2026 5:25:00 PM,Success,IT-EEE-2026-00016,EEE90005,Bangson Ratchayothin
+IAM-EEE-000120,EEE00016,EEE00016,Active Directory,Disable,08/10/2026 6:25:00 PM,Success,IT-EEE-2026-00016,EEE90005,Bangson Ratchayothin
+IAM-EEE-000124,EEE00016,s.bangphai,SAP,Disable,08/10/2026 6:25:00 PM,Success,IT-EEE-2026-00016,EEE90011,Samrong Laksi
+IAM-EEE-000123,EEE00016,s.bangphai,VPN,Disable,08/10/2026 7:40:00 PM,Success,IT-EEE-2026-00016,EEE90005,Bangson Ratchayothin
+IAM-EEE-000121,EEE00016,s.bangphai@eee.com,Email,Disable,08/10/2026 8:30:00 PM,Success,IT-EEE-2026-00016,EEE90007,Samyot Saphankhwai
+IAM-EEE-000128,EEE00016,FP-EEE00016,Fingerprint,Disable,08/10/2026 9:15:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000127,EEE00016,BADGE-04016,Staff Badge,Disable,08/10/2026 9:20:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000126,EEE00016,BNK-EEE00016,Banking Portal,Disable,08/12/2026 9:50:00 AM,Success,IT-EEE-2026-00016,EEE90012,Samyan Bangkhunnon
+IAM-EEE-000019,EEE00003,b.khlongtoei@eee.com,SSO,Disable,08/19/2026 4:05:00 PM,Success,IT-EEE-2026-00003,EEE90005,Bangson Ratchayothin
+IAM-EEE-000022,EEE00003,FP-EEE00003,Fingerprint,Disable,08/19/2026 5:45:00 PM,Success,,EEE90016,Paknam Hualamphong
+IAM-EEE-000021,EEE00003,BADGE-04003,Staff Badge,Disable,08/19/2026 6:55:00 PM,Success,,EEE90016,Paknam Hualamphong
+IAM-EEE-000018,EEE00003,b.khlongtoei@eee.com,Email,Disable,08/19/2026 7:00:00 PM,Success,IT-EEE-2026-00003,EEE90007,Samyot Saphankhwai
+IAM-EEE-000020,EEE00003,b.khlongtoei,VPN,Disable,08/19/2026 7:30:00 PM,Success,IT-EEE-2026-00003,EEE90006,Ari Khaelai
+IAM-EEE-000017,EEE00003,EEE00003,Active Directory,Disable,08/19/2026 8:15:00 PM,Success,IT-EEE-2026-00003,EEE90005,Bangson Ratchayothin
+IAM-EEE-000380,EEE00049,l.phasicharoen,VPN,Disable,08/20/2026 3:00:00 PM,Success,IT-EEE-2026-00050,EEE90006,Ari Khaelai
+IAM-EEE-000379,EEE00049,l.phasicharoen@eee.com,SSO,Disable,08/20/2026 3:05:00 PM,Success,IT-EEE-2026-00050,EEE90007,Samyot Saphankhwai
+IAM-EEE-000382,EEE00049,BNK-EEE00049,Banking Portal,Disable,08/20/2026 4:50:00 PM,Success,IT-EEE-2026-00050,EEE90012,Samyan Bangkhunnon
+IAM-EEE-000381,EEE00049,l.phasicharoen,SAP,Disable,08/20/2026 5:55:00 PM,Success,IT-EEE-2026-00050,EEE90011,Samrong Laksi
+IAM-EEE-000383,EEE00049,FV-EEE00049,Finance Vault,Disable,08/20/2026 6:30:00 PM,Success,,EEE90016,Paknam Hualamphong
+IAM-EEE-000377,EEE00049,EEE00049,Active Directory,Disable,08/20/2026 7:55:00 PM,Success,IT-EEE-2026-00050,EEE90005,Bangson Ratchayothin
+IAM-EEE-000385,EEE00049,FP-EEE00049,Fingerprint,Disable,08/20/2026 8:15:00 PM,Success,,EEE90016,Paknam Hualamphong
+IAM-EEE-000384,EEE00049,BADGE-04049,Staff Badge,Disable,08/20/2026 8:25:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000378,EEE00049,l.phasicharoen@eee.com,Email,Disable,08/20/2026 8:40:00 PM,Success,IT-EEE-2026-00050,EEE90006,Ari Khaelai
+IAM-EEE-000402,EEE00052,k.saphantaksin@eee.com,SSO,Disable,09/04/2026 1:00:00 PM,Success,IT-EEE-2026-00053,EEE90007,Samyot Saphankhwai
+IAM-EEE-000401,EEE00052,k.saphantaksin@eee.com,Email,Disable,09/04/2026 3:35:00 PM,Success,IT-EEE-2026-00053,EEE90006,Ari Khaelai
+IAM-EEE-000400,EEE00052,EEE00052,Active Directory,Disable,09/04/2026 4:55:00 PM,Success,IT-EEE-2026-00053,EEE90005,Bangson Ratchayothin
+IAM-EEE-000404,EEE00052,BADGE-04052,Staff Badge,Disable,09/04/2026 7:55:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000403,EEE00052,k.saphantaksin,VPN,Disable,09/04/2026 8:00:00 PM,Success,IT-EEE-2026-00053,EEE90006,Ari Khaelai
+IAM-EEE-000405,EEE00052,FP-EEE00052,Fingerprint,Disable,09/04/2026 10:05:00 PM,Success,,EEE90016,Paknam Hualamphong
+IAM-EEE-000278,EEE00035,b.chongnonsi,Salesforce,Disable,10/05/2026 1:30:00 PM,Success,IT-EEE-2026-00034,EEE90014,Lakmuang Chatuchak
+IAM-EEE-000276,EEE00035,b.chongnonsi@eee.com,SSO,Disable,10/05/2026 1:45:00 PM,Success,IT-EEE-2026-00034,EEE90007,Samyot Saphankhwai
+IAM-EEE-000275,EEE00035,b.chongnonsi@eee.com,Email,Disable,10/05/2026 3:05:00 PM,Success,IT-EEE-2026-00034,EEE90005,Bangson Ratchayothin
+IAM-EEE-000279,EEE00035,BADGE-04035,Staff Badge,Disable,10/05/2026 5:40:00 PM,Success,,EEE90016,Paknam Hualamphong
+IAM-EEE-000280,EEE00035,FP-EEE00035,Fingerprint,Disable,10/05/2026 6:05:00 PM,Success,,EEE90016,Paknam Hualamphong
+IAM-EEE-000277,EEE00035,b.chongnonsi,VPN,Disable,10/05/2026 7:15:00 PM,Success,IT-EEE-2026-00034,EEE90007,Samyot Saphankhwai
+IAM-EEE-000274,EEE00035,EEE00035,Active Directory,Disable,10/05/2026 8:05:00 PM,Success,IT-EEE-2026-00034,EEE90006,Ari Khaelai
+IAM-EEE-000445,EEE00058,s.khaelai,Workday,Disable,10/12/2026 4:00:00 PM,Success,IT-EEE-2026-00059,EEE90013,Chitlom Chatuchak
+IAM-EEE-000442,EEE00058,s.khaelai@eee.com,Email,Disable,10/12/2026 4:35:00 PM,Success,IT-EEE-2026-00059,EEE90007,Samyot Saphankhwai
+IAM-EEE-000444,EEE00058,s.khaelai,VPN,Disable,10/12/2026 5:05:00 PM,Success,IT-EEE-2026-00059,EEE90005,Bangson Ratchayothin
+IAM-EEE-000441,EEE00058,EEE00058,Active Directory,Disable,10/12/2026 5:40:00 PM,Success,IT-EEE-2026-00059,EEE90005,Bangson Ratchayothin
+IAM-EEE-000446,EEE00058,BADGE-04058,Staff Badge,Disable,10/12/2026 7:30:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000443,EEE00058,s.khaelai@eee.com,SSO,Disable,10/12/2026 9:15:00 PM,Success,IT-EEE-2026-00059,EEE90006,Ari Khaelai
+IAM-EEE-000447,EEE00058,FP-EEE00058,Fingerprint,Disable,10/12/2026 10:20:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000027,EEE00004,b.bangsue,Workday,Disable,10/19/2026 3:40:00 PM,Success,IT-EEE-2026-00004,EEE90013,Chitlom Chatuchak
+IAM-EEE-000026,EEE00004,b.bangsue,VPN,Disable,10/19/2026 4:05:00 PM,Success,IT-EEE-2026-00004,EEE90005,Bangson Ratchayothin
+IAM-EEE-000023,EEE00004,EEE00004,Active Directory,Disable,10/19/2026 5:15:00 PM,Success,IT-EEE-2026-00004,EEE90006,Ari Khaelai
+IAM-EEE-000029,EEE00004,FP-EEE00004,Fingerprint,Disable,10/19/2026 5:40:00 PM,Success,,EEE90016,Paknam Hualamphong
+IAM-EEE-000024,EEE00004,b.bangsue@eee.com,Email,Disable,10/19/2026 6:25:00 PM,Success,IT-EEE-2026-00004,EEE90006,Ari Khaelai
+IAM-EEE-000025,EEE00004,b.bangsue@eee.com,SSO,Disable,10/19/2026 7:45:00 PM,Success,IT-EEE-2026-00004,EEE90006,Ari Khaelai
+IAM-EEE-000028,EEE00004,BADGE-04004,Staff Badge,Disable,10/19/2026 10:30:00 PM,Success,,EEE90016,Paknam Hualamphong
+IAM-EEE-000329,EEE00043,s.ratchadaphisek@eee.com,Email,Disable,10/23/2026 12:20:00 PM,Failed,IT-EEE-2026-00044,EEE90006,Ari Khaelai
+IAM-EEE-000081,EEE00012,EEE00012,Active Directory,Disable,10/23/2026 1:15:00 PM,Success,IT-EEE-2026-00012,EEE90005,Bangson Ratchayothin
+IAM-EEE-000328,EEE00043,EEE00043,Active Directory,Disable,10/23/2026 1:25:00 PM,Success,IT-EEE-2026-00044,EEE90005,Bangson Ratchayothin
+IAM-EEE-000083,EEE00012,p.bangbua@eee.com,SSO,Disable,10/23/2026 2:00:00 PM,Success,IT-EEE-2026-00012,EEE90007,Samyot Saphankhwai
+IAM-EEE-000330,EEE00043,s.ratchadaphisek@eee.com,Email,Disable,10/23/2026 2:20:00 PM,Success,IT-EEE-2026-00044,EEE90006,Ari Khaelai
+IAM-EEE-000085,EEE00012,p-bangbua,GitHub,Password Reset,10/23/2026 3:15:00 PM,Success,IT-EEE-2026-00012,EEE90008,Taopoon Itsaraphap
+IAM-EEE-000084,EEE00012,p.bangbua,VPN,Disable,10/23/2026 3:55:00 PM,Success,IT-EEE-2026-00012,EEE90007,Samyot Saphankhwai
+IAM-EEE-000087,EEE00012,p.bangbua@eee.com,Azure,Disable,10/23/2026 4:25:00 PM,Success,IT-EEE-2026-00012,EEE90006,Ari Khaelai
+IAM-EEE-000331,EEE00043,s.ratchadaphisek@eee.com,SSO,Disable,10/23/2026 4:25:00 PM,Success,IT-EEE-2026-00044,EEE90005,Bangson Ratchayothin
+IAM-EEE-000090,EEE00012,BADGE-04012,Staff Badge,Disable,10/23/2026 5:30:00 PM,Success,,EEE90016,Paknam Hualamphong
+IAM-EEE-000332,EEE00043,s.ratchadaphisek,VPN,Disable,10/23/2026 5:45:00 PM,Success,IT-EEE-2026-00044,EEE90005,Bangson Ratchayothin
+IAM-EEE-000088,EEE00012,p.bangbua,SQL Server,Disable,10/23/2026 6:15:00 PM,Success,IT-EEE-2026-00012,EEE90009,Samyot Phraeksa
+IAM-EEE-000089,EEE00012,p.bangbua,Jira,Disable,10/23/2026 6:20:00 PM,Success,IT-EEE-2026-00012,EEE90005,Bangson Ratchayothin
+IAM-EEE-000333,EEE00043,BADGE-04043,Staff Badge,Disable,10/23/2026 6:40:00 PM,Success,,EEE90016,Paknam Hualamphong
+IAM-EEE-000091,EEE00012,FP-EEE00012,Fingerprint,Disable,10/23/2026 7:00:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000082,EEE00012,p.bangbua@eee.com,Email,Disable,10/23/2026 8:25:00 PM,Success,IT-EEE-2026-00012,EEE90007,Samyot Saphankhwai
+IAM-EEE-000334,EEE00043,FP-EEE00043,Fingerprint,Disable,10/23/2026 9:55:00 PM,Success,,EEE90016,Paknam Hualamphong
+IAM-EEE-000086,EEE00012,p-bangbua,GitHub,Disable,10/25/2026 10:50:00 AM,Success,IT-EEE-2026-00012,EEE90008,Taopoon Itsaraphap
+IAM-EEE-000362,EEE00047,EEE00047,Active Directory,Disable,10/26/2026 1:05:00 PM,Success,IT-EEE-2026-00048,EEE90005,Bangson Ratchayothin
+IAM-EEE-000364,EEE00047,s.ratchaprarop@eee.com,SSO,Disable,10/26/2026 6:15:00 PM,Success,IT-EEE-2026-00048,EEE90005,Bangson Ratchayothin
+IAM-EEE-000363,EEE00047,s.ratchaprarop@eee.com,Email,Disable,10/26/2026 6:30:00 PM,Success,IT-EEE-2026-00048,EEE90005,Bangson Ratchayothin
+IAM-EEE-000365,EEE00047,s.ratchaprarop,VPN,Disable,10/26/2026 6:45:00 PM,Success,IT-EEE-2026-00048,EEE90005,Bangson Ratchayothin
+IAM-EEE-000367,EEE00047,BADGE-04047,Staff Badge,Disable,10/26/2026 7:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000366,EEE00047,s.ratchaprarop,Workday,Disable,10/26/2026 7:45:00 PM,Success,IT-EEE-2026-00048,EEE90013,Chitlom Chatuchak
+IAM-EEE-000368,EEE00047,FP-EEE00047,Fingerprint,Disable,10/26/2026 10:10:00 PM,Success,,EEE90016,Paknam Hualamphong
+IAM-EEE-000298,EEE00038,i.bangphlu,Salesforce,Disable,10/30/2026 3:55:00 PM,Success,IT-EEE-2026-00037,EEE90014,Lakmuang Chatuchak
+IAM-EEE-000296,EEE00038,i.bangphlu@eee.com,SSO,Disable,10/30/2026 4:20:00 PM,Success,IT-EEE-2026-00037,EEE90005,Bangson Ratchayothin
+IAM-EEE-000294,EEE00038,EEE00038,Active Directory,Disable,10/30/2026 4:40:00 PM,Success,IT-EEE-2026-00037,EEE90005,Bangson Ratchayothin
+IAM-EEE-000295,EEE00038,i.bangphlu@eee.com,Email,Disable,10/30/2026 6:30:00 PM,Success,IT-EEE-2026-00037,EEE90005,Bangson Ratchayothin
+IAM-EEE-000299,EEE00038,BADGE-04038,Staff Badge,Disable,10/30/2026 6:55:00 PM,Success,,EEE90016,Paknam Hualamphong
+IAM-EEE-000297,EEE00038,i.bangphlu,VPN,Disable,10/30/2026 7:50:00 PM,Success,IT-EEE-2026-00037,EEE90007,Samyot Saphankhwai
+IAM-EEE-000300,EEE00038,FP-EEE00038,Fingerprint,Disable,10/30/2026 10:25:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000407,EEE00053,s.phahonyothin@eee.com,Email,Disable,11/03/2026 3:40:00 PM,Success,IT-EEE-2026-00054,EEE90007,Samyot Saphankhwai
+IAM-EEE-000406,EEE00053,EEE00053,Active Directory,Disable,11/03/2026 6:10:00 PM,Success,IT-EEE-2026-00054,EEE90006,Ari Khaelai
+IAM-EEE-000411,EEE00053,BADGE-04053,Staff Badge,Disable,11/03/2026 6:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000409,EEE00053,s.phahonyothin,VPN,Disable,11/03/2026 8:00:00 PM,Success,IT-EEE-2026-00054,EEE90006,Ari Khaelai
+IAM-EEE-000410,EEE00053,s.phahonyothin,Salesforce,Disable,11/03/2026 8:00:00 PM,Success,IT-EEE-2026-00054,EEE90014,Lakmuang Chatuchak
+IAM-EEE-000412,EEE00053,FP-EEE00053,Fingerprint,Disable,11/03/2026 8:10:00 PM,Success,,EEE90016,Paknam Hualamphong
+IAM-EEE-000408,EEE00053,s.phahonyothin@eee.com,SSO,Disable,11/03/2026 8:25:00 PM,Success,IT-EEE-2026-00054,EEE90006,Ari Khaelai
+IAM-EEE-000198,EEE00025,w.kasetsart@eee.com,Azure,Disable,11/06/2026 4:40:00 PM,Success,IT-EEE-2026-00025,EEE90007,Samyot Saphankhwai
+IAM-EEE-000200,EEE00025,w.kasetsart,Jira,Disable,11/06/2026 5:20:00 PM,Success,IT-EEE-2026-00025,EEE90005,Bangson Ratchayothin
+IAM-EEE-000193,EEE00025,EEE00025,Active Directory,Disable,11/06/2026 5:40:00 PM,Success,IT-EEE-2026-00025,EEE90006,Ari Khaelai
+IAM-EEE-000196,EEE00025,w.kasetsart,VPN,Disable,11/06/2026 5:45:00 PM,Success,IT-EEE-2026-00025,EEE90007,Samyot Saphankhwai
+IAM-EEE-000201,EEE00025,BADGE-04025,Staff Badge,Disable,11/06/2026 6:25:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000202,EEE00025,FP-EEE00025,Fingerprint,Disable,11/06/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000199,EEE00025,w.kasetsart,SQL Server,Disable,11/06/2026 6:45:00 PM,Success,IT-EEE-2026-00025,EEE90010,Sanamchai Phasicharoen
+IAM-EEE-000197,EEE00025,w-kasetsart,GitHub,Disable,11/06/2026 7:05:00 PM,Success,IT-EEE-2026-00025,EEE90008,Taopoon Itsaraphap
+IAM-EEE-000194,EEE00025,w.kasetsart@eee.com,Email,Disable,11/06/2026 7:10:00 PM,Success,IT-EEE-2026-00025,EEE90007,Samyot Saphankhwai
+IAM-EEE-000195,EEE00025,w.kasetsart@eee.com,SSO,Disable,11/06/2026 9:30:00 PM,Success,IT-EEE-2026-00025,EEE90006,Ari Khaelai
+IAM-EEE-000271,EEE00034,s.bangwa,SAP,Disable,11/10/2026 3:25:00 PM,Success,IT-EEE-2026-00033,EEE90011,Samrong Laksi
+IAM-EEE-000270,EEE00034,s.bangwa,VPN,Disable,11/10/2026 4:20:00 PM,Success,IT-EEE-2026-00033,EEE90007,Samyot Saphankhwai
+IAM-EEE-000267,EEE00034,EEE00034,Active Directory,Disable,11/10/2026 4:55:00 PM,Success,IT-EEE-2026-00033,EEE90006,Ari Khaelai
+IAM-EEE-000268,EEE00034,s.bangwa@eee.com,Email,Disable,11/10/2026 6:05:00 PM,Success,IT-EEE-2026-00033,EEE90007,Samyot Saphankhwai
+IAM-EEE-000269,EEE00034,s.bangwa@eee.com,SSO,Disable,11/10/2026 6:25:00 PM,Success,IT-EEE-2026-00033,EEE90005,Bangson Ratchayothin
+IAM-EEE-000273,EEE00034,FP-EEE00034,Fingerprint,Disable,11/10/2026 6:45:00 PM,Success,,EEE90016,Paknam Hualamphong
+IAM-EEE-000272,EEE00034,BADGE-04034,Staff Badge,Disable,11/10/2026 10:30:00 PM,Success,,EEE90016,Paknam Hualamphong
+IAM-EEE-000073,EEE00011,p.watmangkon@eee.com,Email,Disable,11/20/2026 1:50:00 PM,Success,IT-EEE-2026-00011,EEE90006,Ari Khaelai
+IAM-EEE-000076,EEE00011,p.watmangkon@eee.com,Azure,Disable,11/20/2026 2:35:00 PM,Success,IT-EEE-2026-00011,EEE90007,Samyot Saphankhwai
+IAM-EEE-000077,EEE00011,p.watmangkon,Linux Server,Disable,11/20/2026 2:35:00 PM,Success,IT-EEE-2026-00011,EEE90005,Bangson Ratchayothin
+IAM-EEE-000074,EEE00011,p.watmangkon@eee.com,SSO,Disable,11/20/2026 4:20:00 PM,Success,IT-EEE-2026-00011,EEE90006,Ari Khaelai
+IAM-EEE-000075,EEE00011,p.watmangkon,VPN,Disable,11/20/2026 5:45:00 PM,Success,IT-EEE-2026-00011,EEE90007,Samyot Saphankhwai
+IAM-EEE-000079,EEE00011,BADGE-04011,Staff Badge,Disable,11/20/2026 6:10:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000080,EEE00011,FP-EEE00011,Fingerprint,Disable,11/20/2026 6:25:00 PM,Success,,EEE90016,Paknam Hualamphong
+IAM-EEE-000078,EEE00011,SR-EEE00011,Server Room,Disable,11/20/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000072,EEE00011,EEE00011,Active Directory,Disable,11/21/2026 9:40:00 AM,Success,IT-EEE-2026-00011,EEE00011,Phloenchit Watmangkon
+IAM-EEE-000001-C61,EEE00061,EEE00001.c61,Active Directory,Disable,04/14/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C61,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C61,EEE00061,y.bangphlu@eee.com.c61,SSO,Disable,04/14/2026 2:45:00 PM,Success,IT-EEE-2026-00001-C61,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C61,EEE00061,y.bangphlu@eee.com.c61,Email,Disable,04/14/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C61,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C61,EEE00061,y.bangphlu.c61,Linux Server,Disable,04/14/2026 3:00:00 PM,Success,IT-EEE-2026-00001-C61,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C61,EEE00061,y.bangphlu.c61,VPN,Disable,04/14/2026 3:15:00 PM,Success,IT-EEE-2026-00001-C61,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C61,EEE00061,y.bangphlu@eee.com.c61,Azure,Disable,04/14/2026 3:25:00 PM,Success,IT-EEE-2026-00001-C61,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C61,EEE00061,FP-EEE00001.c61,Fingerprint,Disable,04/14/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C61,EEE00061,BADGE-04001.c61,Staff Badge,Disable,04/14/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C61,EEE00061,SR-EEE00001.c61,Server Room,Disable,04/14/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001-C62,EEE00062,EEE00001.c62,Active Directory,Disable,04/14/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C62,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C62,EEE00062,y.bangphlu@eee.com.c62,SSO,Disable,04/14/2026 2:45:00 PM,Success,IT-EEE-2026-00001-C62,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C62,EEE00062,y.bangphlu@eee.com.c62,Email,Disable,04/14/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C62,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C62,EEE00062,y.bangphlu.c62,Linux Server,Disable,04/14/2026 3:00:00 PM,Success,IT-EEE-2026-00001-C62,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C62,EEE00062,y.bangphlu.c62,VPN,Disable,04/14/2026 3:15:00 PM,Success,IT-EEE-2026-00001-C62,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C62,EEE00062,y.bangphlu@eee.com.c62,Azure,Disable,04/14/2026 3:25:00 PM,Success,IT-EEE-2026-00001-C62,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C62,EEE00062,FP-EEE00001.c62,Fingerprint,Disable,04/14/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C62,EEE00062,BADGE-04001.c62,Staff Badge,Disable,04/14/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C62,EEE00062,SR-EEE00001.c62,Server Room,Disable,04/14/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001-C63,EEE00063,EEE00001.c63,Active Directory,Disable,04/14/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C63,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C63,EEE00063,y.bangphlu@eee.com.c63,SSO,Disable,04/14/2026 2:45:00 PM,Success,IT-EEE-2026-00001-C63,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C63,EEE00063,y.bangphlu@eee.com.c63,Email,Disable,04/14/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C63,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C63,EEE00063,y.bangphlu.c63,Linux Server,Disable,04/14/2026 3:00:00 PM,Success,IT-EEE-2026-00001-C63,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C63,EEE00063,y.bangphlu.c63,VPN,Disable,04/14/2026 3:15:00 PM,Success,IT-EEE-2026-00001-C63,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C63,EEE00063,y.bangphlu@eee.com.c63,Azure,Disable,04/14/2026 3:25:00 PM,Success,IT-EEE-2026-00001-C63,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C63,EEE00063,FP-EEE00001.c63,Fingerprint,Disable,04/14/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C63,EEE00063,BADGE-04001.c63,Staff Badge,Disable,04/14/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C63,EEE00063,SR-EEE00001.c63,Server Room,Disable,04/14/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001-C63-R,EEE00063,EEE00001.c63,Active Directory,Disable,10/06/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C63-R,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C63-R,EEE00063,y.bangphlu@eee.com.c63,SSO,Disable,10/06/2026 2:45:00 PM,Success,IT-EEE-2026-00001-C63-R,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C63-R,EEE00063,y.bangphlu@eee.com.c63,Email,Disable,10/06/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C63-R,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C63-R,EEE00063,y.bangphlu.c63,Linux Server,Disable,10/06/2026 3:00:00 PM,Success,IT-EEE-2026-00001-C63-R,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C63-R,EEE00063,y.bangphlu.c63,VPN,Disable,10/06/2026 3:15:00 PM,Success,IT-EEE-2026-00001-C63-R,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C63-R,EEE00063,y.bangphlu@eee.com.c63,Azure,Disable,10/06/2026 3:25:00 PM,Success,IT-EEE-2026-00001-C63-R,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C63-R,EEE00063,FP-EEE00001.c63,Fingerprint,Disable,10/06/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C63-R,EEE00063,BADGE-04001.c63,Staff Badge,Disable,10/06/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C63-R,EEE00063,SR-EEE00001.c63,Server Room,Disable,10/06/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001-C63-ER,EEE00063,EEE00001.c63,Active Directory,Enable,07/10/2026 1:20:00 PM,Success,,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C63-ER,EEE00063,y.bangphlu@eee.com.c63,SSO,Enable,07/10/2026 2:45:00 PM,Success,,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C63-ER,EEE00063,y.bangphlu@eee.com.c63,Email,Enable,07/10/2026 2:50:00 PM,Success,,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C63-ER,EEE00063,y.bangphlu.c63,Linux Server,Enable,07/10/2026 3:00:00 PM,Success,,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C63-ER,EEE00063,y.bangphlu.c63,VPN,Enable,07/10/2026 3:15:00 PM,Success,,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C63-ER,EEE00063,y.bangphlu@eee.com.c63,Azure,Enable,07/10/2026 3:25:00 PM,Success,,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C63-ER,EEE00063,FP-EEE00001.c63,Fingerprint,Enable,07/10/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C63-ER,EEE00063,BADGE-04001.c63,Staff Badge,Enable,07/10/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C63-ER,EEE00063,SR-EEE00001.c63,Server Room,Enable,07/10/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001-C64,EEE00064,EEE00001.c64,Active Directory,Disable,04/14/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C64,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C64,EEE00064,y.bangphlu@eee.com.c64,SSO,Disable,04/14/2026 2:45:00 PM,Success,IT-EEE-2026-00001-C64,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C64,EEE00064,y.bangphlu@eee.com.c64,Email,Disable,04/14/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C64,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C64,EEE00064,y.bangphlu.c64,Linux Server,Disable,04/14/2026 3:00:00 PM,Success,IT-EEE-2026-00001-C64,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C64,EEE00064,y.bangphlu.c64,VPN,Disable,04/14/2026 3:15:00 PM,Success,IT-EEE-2026-00001-C64,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C64,EEE00064,y.bangphlu@eee.com.c64,Azure,Disable,04/14/2026 3:25:00 PM,Success,IT-EEE-2026-00001-C64,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C64,EEE00064,FP-EEE00001.c64,Fingerprint,Disable,04/14/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C64,EEE00064,BADGE-04001.c64,Staff Badge,Disable,04/14/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C64,EEE00064,SR-EEE00001.c64,Server Room,Disable,04/14/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001-C64-R,EEE00064,EEE00001.c64,Active Directory,Disable,09/22/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C64-R,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C64-R,EEE00064,y.bangphlu@eee.com.c64,SSO,Disable,09/22/2026 2:45:00 PM,Success,IT-EEE-2026-00001-C64-R,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C64-R,EEE00064,y.bangphlu@eee.com.c64,Email,Disable,09/22/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C64-R,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C64-R,EEE00064,y.bangphlu.c64,Linux Server,Disable,09/22/2026 3:00:00 PM,Success,IT-EEE-2026-00001-C64-R,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C64-R,EEE00064,y.bangphlu.c64,VPN,Disable,09/22/2026 3:15:00 PM,Success,IT-EEE-2026-00001-C64-R,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C64-R,EEE00064,y.bangphlu@eee.com.c64,Azure,Disable,09/22/2026 3:25:00 PM,Success,IT-EEE-2026-00001-C64-R,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C64-R,EEE00064,FP-EEE00001.c64,Fingerprint,Disable,09/22/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C64-R,EEE00064,BADGE-04001.c64,Staff Badge,Disable,09/22/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C64-R,EEE00064,SR-EEE00001.c64,Server Room,Disable,09/22/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001-C64-ER,EEE00064,EEE00001.c64,Active Directory,Enable,07/03/2026 1:20:00 PM,Success,,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C64-ER,EEE00064,y.bangphlu@eee.com.c64,SSO,Enable,07/03/2026 2:45:00 PM,Success,,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C64-ER,EEE00064,y.bangphlu@eee.com.c64,Email,Enable,07/03/2026 2:50:00 PM,Success,,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C64-ER,EEE00064,y.bangphlu.c64,Linux Server,Enable,07/03/2026 3:00:00 PM,Success,,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C64-ER,EEE00064,y.bangphlu.c64,VPN,Enable,07/03/2026 3:15:00 PM,Success,,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C64-ER,EEE00064,y.bangphlu@eee.com.c64,Azure,Enable,07/03/2026 3:25:00 PM,Success,,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C64-ER,EEE00064,FP-EEE00001.c64,Fingerprint,Enable,07/03/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C64-ER,EEE00064,BADGE-04001.c64,Staff Badge,Enable,07/03/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C64-ER,EEE00064,SR-EEE00001.c64,Server Room,Enable,07/03/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001-C65,EEE00065,EEE00001.c65,Active Directory,Disable,04/14/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C65,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C65,EEE00065,y.bangphlu@eee.com.c65,SSO,Disable,04/14/2026 2:45:00 PM,Success,IT-EEE-2026-00001-C65,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C65,EEE00065,y.bangphlu@eee.com.c65,Email,Disable,04/14/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C65,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C65,EEE00065,y.bangphlu.c65,Linux Server,Disable,04/14/2026 3:00:00 PM,Success,IT-EEE-2026-00001-C65,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C65,EEE00065,y.bangphlu.c65,VPN,Disable,04/14/2026 3:15:00 PM,Success,IT-EEE-2026-00001-C65,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C65,EEE00065,y.bangphlu@eee.com.c65,Azure,Disable,04/14/2026 3:25:00 PM,Success,IT-EEE-2026-00001-C65,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C65,EEE00065,FP-EEE00001.c65,Fingerprint,Disable,04/14/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C65,EEE00065,BADGE-04001.c65,Staff Badge,Disable,04/14/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C65,EEE00065,SR-EEE00001.c65,Server Room,Disable,04/14/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001-C65-R,EEE00066,EEE00001.c65,Active Directory,Disable,09/08/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C65-R,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C65-R,EEE00066,y.bangphlu@eee.com.c65,SSO,Disable,09/08/2026 2:45:00 PM,Success,IT-EEE-2026-00001-C65-R,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C65-R,EEE00066,y.bangphlu@eee.com.c65,Email,Disable,09/08/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C65-R,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C65-R,EEE00066,y.bangphlu.c65,Linux Server,Disable,09/08/2026 3:00:00 PM,Success,IT-EEE-2026-00001-C65-R,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C65-R,EEE00066,y.bangphlu.c65,VPN,Disable,09/08/2026 3:15:00 PM,Success,IT-EEE-2026-00001-C65-R,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C65-R,EEE00066,y.bangphlu@eee.com.c65,Azure,Disable,09/08/2026 3:25:00 PM,Success,IT-EEE-2026-00001-C65-R,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C65-R,EEE00066,FP-EEE00001.c65,Fingerprint,Disable,09/08/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C65-R,EEE00066,BADGE-04001.c65,Staff Badge,Disable,09/08/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C65-R,EEE00066,SR-EEE00001.c65,Server Room,Disable,09/08/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001-C67,EEE00067,EEE00001.c67,Active Directory,Disable,04/14/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C67,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C67,EEE00067,y.bangphlu@eee.com.c67,SSO,Disable,04/14/2026 2:45:00 PM,Success,IT-EEE-2026-00001-C67,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C67,EEE00067,y.bangphlu@eee.com.c67,Email,Disable,04/14/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C67,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C67,EEE00067,y.bangphlu.c67,Linux Server,Disable,04/14/2026 3:00:00 PM,Success,IT-EEE-2026-00001-C67,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C67,EEE00067,y.bangphlu.c67,VPN,Disable,04/14/2026 3:15:00 PM,Success,IT-EEE-2026-00001-C67,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C67,EEE00067,y.bangphlu@eee.com.c67,Azure,Disable,04/14/2026 3:25:00 PM,Success,IT-EEE-2026-00001-C67,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C67,EEE00067,FP-EEE00001.c67,Fingerprint,Disable,04/14/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C67,EEE00067,BADGE-04001.c67,Staff Badge,Disable,04/14/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C67,EEE00067,SR-EEE00001.c67,Server Room,Disable,04/14/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000230-C68,EEE00068,k.ratchayothin,SQL Server,Disable,05/19/2026 1:50:00 PM,Success,IT-EEE-2026-00028-C68,EEE90009,Samyot Phraeksa
+IAM-EEE-000227-C68,EEE00068,k.ratchayothin,VPN,Disable,05/19/2026 2:00:00 PM,Success,IT-EEE-2026-00028-C68,EEE90006,Ari Khaelai
+IAM-EEE-000224-C68,EEE00068,EEE00028,Active Directory,Disable,05/19/2026 3:10:00 PM,Success,IT-EEE-2026-00028-C68,EEE90006,Ari Khaelai
+IAM-EEE-000229-C68,EEE00068,k.ratchayothin@eee.com,Azure,Disable,05/19/2026 3:25:00 PM,Success,IT-EEE-2026-00028-C68,EEE90005,Bangson Ratchayothin
+IAM-EEE-000226-C68,EEE00068,k.ratchayothin@eee.com,SSO,Disable,05/19/2026 3:50:00 PM,Success,IT-EEE-2026-00028-C68,EEE90006,Ari Khaelai
+IAM-EEE-000228-C68,EEE00068,k-ratchayothin,GitHub,Disable,05/19/2026 3:55:00 PM,Success,IT-EEE-2026-00028-C68,EEE90008,Taopoon Itsaraphap
+IAM-EEE-000225-C68,EEE00068,k.ratchayothin@eee.com,Email,Disable,19-May-2026,Success,IT-EEE-2026-00028-C68,EEE90005,Bangson Ratchayothin
+IAM-EEE-000232-C68,EEE00068,BADGE-04028,Staff Badge,Disable,05/19/2026 7:20:00 PM,Success,,EEE90016,Paknam Hualamphong
+IAM-EEE-000231-C68,EEE00068,k.ratchayothin,Jira,Disable,05/19/2026 8:15:00 PM,Success,IT-EEE-2026-00028-C68,EEE90005,Bangson Ratchayothin
+IAM-EEE-000233-C68,EEE00068,FP-EEE00028,Fingerprint,Disable,05/19/2026 8:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000230-C69,EEE00069,k.ratchayothin,SQL Server,Disable,05/19/2026 1:50:00 PM,Success,IT-EEE-2026-00028-C69,EEE90009,Samyot Phraeksa
+IAM-EEE-000227-C69,EEE00069,k.ratchayothin,VPN,Disable,05/19/2026 2:00:00 PM,Success,IT-EEE-2026-00028-C69,EEE90006,Ari Khaelai
+IAM-EEE-000224-C69,EEE00069,EEE00028,Active Directory,Disable,05/19/2026 3:10:00 PM,Success,IT-EEE-2026-00028-C69,EEE90006,Ari Khaelai
+IAM-EEE-000229-C69,EEE00069,k.ratchayothin@eee.com,Azure,Disable,05/19/2026 3:25:00 PM,Success,IT-EEE-2026-00028-C69,EEE90005,Bangson Ratchayothin
+IAM-EEE-000226-C69,EEE00069,k.ratchayothin@eee.com,SSO,Disable,05/19/2026 3:50:00 PM,Success,IT-EEE-2026-00028-C69,EEE90006,Ari Khaelai
+IAM-EEE-000228-C69,EEE00069,k-ratchayothin,GitHub,Disable,05/19/2026 3:55:00 PM,Success,IT-EEE-2026-00028-C69,EEE90008,Taopoon Itsaraphap
+IAM-EEE-000225-C69,EEE00069,k.ratchayothin@eee.com,Email,Disable,05/19/2026 6:00:00 PM,Success,IT-EEE-2026-00028-C69,EEE90005,Bangson Ratchayothin
+IAM-EEE-000232-C69,EEE00069,BADGE-04028,Staff Badge,Disable,05/19/2026 7:20:00 PM,Success,,EEE90016,Paknam Hualamphong
+IAM-EEE-000231-C69,EEE00069,k.ratchayothin,Jira,Disable,05/19/2026 8:15:00 PM,Success,IT-EEE-2026-00028-C69,EEE90005,Bangson Ratchayothin
+IAM-EEE-000233-C69,EEE00069,FP-EEE00028,Fingerprint,Disable,05/19/2026 8:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001-C70,EEE00070,EEE00001.c70,Active Directory,Disable,04/14/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C70,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C70,EEE00070,y.bangphlu@eee.com.c70,SSO,Disable,04/14/2026 2:45:00 PM,Success,IT-EEE-2026-00001-C70,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C70,EEE00070,y.bangphlu@eee.com.c70,Email,Disable,04/14/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C70,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C70,EEE00070,y.bangphlu.c70,Linux Server,Disable,04/14/2026 3:00:00 PM,Success,IT-EEE-2026-00001-C70,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C70,EEE00070,y.bangphlu.c70,VPN,Disable,04/14/2026 3:15:00 PM,Success,IT-EEE-2026-00001-C70,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C70,EEE00070,y.bangphlu@eee.com.c70,Azure,Disable,04/14/2026 3:25:00 PM,Success,IT-EEE-2026-00001-C70,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C70,EEE00070,FP-EEE00001.c70,Fingerprint,Disable,04/14/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C70,EEE00070,BADGE-04001.c70,Staff Badge,Disable,04/14/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C70,EEE00070,SR-EEE00001.c70,Server Room,Disable,04/14/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001-C70-R,EEE00070,EEE00001.c70,Active Directory,Disable,08/25/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C70-R,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C70-R,EEE00070,y.bangphlu@eee.com.c70,SSO,Disable,08/25/2026 2:45:00 PM,Success,IT-EEE-2026-00001-C70-R,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C70-R,EEE00070,y.bangphlu@eee.com.c70,Email,Disable,08/27/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C70-R,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C70-R,EEE00070,y.bangphlu.c70,Linux Server,Disable,08/25/2026 3:00:00 PM,Success,IT-EEE-2026-00001-C70-R,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C70-R,EEE00070,y.bangphlu.c70,VPN,Disable,08/25/2026 3:15:00 PM,Success,IT-EEE-2026-00001-C70-R,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C70-R,EEE00070,y.bangphlu@eee.com.c70,Azure,Disable,08/25/2026 3:25:00 PM,Success,IT-EEE-2026-00001-C70-R,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C70-R,EEE00070,FP-EEE00001.c70,Fingerprint,Disable,08/25/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C70-R,EEE00070,BADGE-04001.c70,Staff Badge,Disable,08/25/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C70-R,EEE00070,SR-EEE00001.c70,Server Room,Disable,08/25/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001-C70-ER,EEE00070,EEE00001.c70,Active Directory,Enable,06/19/2026 1:20:00 PM,Success,,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C70-ER,EEE00070,y.bangphlu@eee.com.c70,SSO,Enable,06/19/2026 2:45:00 PM,Success,,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C70-ER,EEE00070,y.bangphlu@eee.com.c70,Email,Enable,06/19/2026 2:50:00 PM,Success,,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C70-ER,EEE00070,y.bangphlu.c70,Linux Server,Enable,06/19/2026 3:00:00 PM,Success,,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C70-ER,EEE00070,y.bangphlu.c70,VPN,Enable,06/19/2026 3:15:00 PM,Success,,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C70-ER,EEE00070,y.bangphlu@eee.com.c70,Azure,Enable,06/19/2026 3:25:00 PM,Success,,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C70-ER,EEE00070,FP-EEE00001.c70,Fingerprint,Enable,06/19/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C70-ER,EEE00070,BADGE-04001.c70,Staff Badge,Enable,06/19/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C70-ER,EEE00070,SR-EEE00001.c70,Server Room,Enable,06/19/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001-C71,EEE00071,EEE00001.c71,Active Directory,Disable,04/14/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C71,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C71,EEE00071,y.bangphlu@eee.com.c71,SSO,Disable,04/14/2026 2:45:00 PM,Success,IT-EEE-2026-00001-C71,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C71,EEE00071,y.bangphlu@eee.com.c71,Email,Disable,04/14/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C71,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C71,EEE00071,y.bangphlu.c71,Linux Server,Disable,04/14/2026 3:00:00 PM,Success,IT-EEE-2026-00001-C71,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C71,EEE00071,y.bangphlu.c71,VPN,Disable,04/14/2026 3:15:00 PM,Success,IT-EEE-2026-00001-C71,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C71,EEE00071,y.bangphlu@eee.com.c71,Azure,Disable,04/14/2026 3:25:00 PM,Success,IT-EEE-2026-00001-C71,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C71,EEE00071,FP-EEE00001.c71,Fingerprint,Disable,04/14/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C71,EEE00071,BADGE-04001.c71,Staff Badge,Disable,04/14/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C71,EEE00071,SR-EEE00001.c71,Server Room,Disable,04/14/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001-C72,EEE00072,EEE00001.c72,Active Directory,Disable,04/14/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C72,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C72,EEE00072,y.bangphlu@eee.com.c72,SSO,Disable,04/14/2026 2:45:00 PM,Success,IT-EEE-2026-00001-C72,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C72,EEE00072,y.bangphlu@eee.com.c72,Email,Disable,04/14/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C72,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C72,EEE00072,y.bangphlu.c72,Linux Server,Disable,04/14/2026 3:00:00 PM,Success,IT-EEE-2026-00001-C72,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C72,EEE00072,y.bangphlu.c72,VPN,Disable,04/14/2026 3:15:00 PM,Success,IT-EEE-2026-00001-C72,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C72,EEE00072,y.bangphlu@eee.com.c72,Azure,Disable,04/14/2026 3:25:00 PM,Success,IT-EEE-2026-00001-C72,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C72,EEE00072,FP-EEE00001.c72,Fingerprint,Disable,04/14/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C72,EEE00072,BADGE-04001.c72,Staff Badge,Disable,04/14/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C72,EEE00072,SR-EEE00001.c72,Server Room,Disable,04/14/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001-C73,EEE00073,EEE00001.c73,Active Directory,Disable,04/14/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C73,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C73,EEE00073,y.bangphlu@eee.com.c73,SSO,Disable,04/14/2026 2:45:00 PM,Success,IT-EEE-2026-00001-C73,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C73,EEE00073,y.bangphlu@eee.com.c73,Email,Disable,04/14/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C73,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C73,EEE00073,y.bangphlu.c73,Linux Server,Disable,04/14/2026 3:00:00 PM,Success,IT-EEE-2026-00001-C73,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C73,EEE00073,y.bangphlu.c73,VPN,Disable,04/14/2026 3:15:00 PM,Success,IT-EEE-2026-00001-C73,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C73,EEE00073,y.bangphlu@eee.com.c73,Azure,Disable,04/14/2026 3:25:00 PM,Success,IT-EEE-2026-00001-C73,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C73,EEE00073,FP-EEE00001.c73,Fingerprint,Disable,04/14/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C73,EEE00073,BADGE-04001.c73,Staff Badge,Disable,04/14/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C73,EEE00073,SR-EEE00001.c73,Server Room,Disable,04/14/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000002-C73,EEE00073,y.bangphlu@eee.com.c73,Email,Disable,04/14/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C73,EEE90007,Samyot Saphankhwai
+IAM-EEE-000001-C74,EEE00074,EEE00001.c74,Active Directory,Disable,04/14/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C74,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C74,EEE00074,y.bangphlu@eee.com.c74,SSO,Disable,04/14/2026 2:45:00 PM,Success,IT-EEE-2026-00001-C74,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C74,EEE00074,y.bangphlu@eee.com.c74,Email,Disable,04/14/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C74,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C74,EEE00074,y.bangphlu.c74,Linux Server,Disable,04/14/2026 3:00:00 PM,Success,IT-EEE-2026-00001-C74,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C74,EEE00074,y.bangphlu.c74,VPN,Disable,04/14/2026 3:15:00 PM,Success,IT-EEE-2026-00001-C74,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C74,EEE00074,y.bangphlu@eee.com.c74,Azure,Disable,04/14/2026 3:25:00 PM,Success,IT-EEE-2026-00001-C74,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C74,EEE00074,FP-EEE00001.c74,Fingerprint,Disable,04/14/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C74,EEE00074,BADGE-04001.c74,Staff Badge,Disable,04/14/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C74,EEE00074,SR-EEE00001.c74,Server Room,Disable,04/14/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001-C75,EEE00075,EEE00001.c75,Active Directory,Disable,04/14/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C75,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C75,EEE00075,y.bangphlu@eee.com.c75,SSO,Disable,04/14/2026 2:45:00 PM,Success,IT-EEE-2026-00001-C75,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C75,EEE00075,y.bangphlu@eee.com.c75,Email,Disable,04/14/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C75,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C75,EEE00075,y.bangphlu.c75,Linux Server,Disable,04/14/2026 3:00:00 PM,Success,IT-EEE-2026-00001-C75,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C75,EEE00075,y.bangphlu.c75,VPN,Disable,04/14/2026 3:15:00 PM,Success,IT-EEE-2026-00001-C75,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C75,EEE00075,y.bangphlu@eee.com.c75,Azure,Disable,04/14/2026 3:25:00 PM,Success,IT-EEE-2026-00001-C75,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C75,EEE00075,FP-EEE00001.c75,Fingerprint,Disable,04/14/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C75,EEE00075,BADGE-04001.c75,Staff Badge,Disable,04/14/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C75,EEE00075,SR-EEE00001.c75,Server Room,Disable,04/14/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001-C76,EEE00076,EEE00001.c76,Active Directory,Disable,04/14/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C76,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C76,EEE00076,y.bangphlu@eee.com.c76,SSO,Disable,04/14/2026 2:45:00 PM,Success,IT-EEE-2026-00001-C76,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C76,EEE00076,y.bangphlu@eee.com.c76,Email,Disable,04/14/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C76,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C76,EEE00076,y.bangphlu.c76,Linux Server,Disable,04/14/2026 3:00:00 PM,Success,IT-EEE-2026-00001-C76,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C76,EEE00076,y.bangphlu.c76,VPN,Disable,04/14/2026 3:15:00 PM,Success,IT-EEE-2026-00001-C76,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C76,EEE00076,y.bangphlu@eee.com.c76,Azure,Disable,04/14/2026 3:25:00 PM,Success,IT-EEE-2026-00001-C76,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C76,EEE00076,FP-EEE00001.c76,Fingerprint,Disable,04/14/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C76,EEE00076,BADGE-04001.c76,Staff Badge,Disable,04/14/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C76,EEE00076,SR-EEE00001.c76,Server Room,Disable,04/14/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001-C77,EEE00077,EEE00001.c77,Active Directory,Disable,04/14/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C77,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C77,EEE00077,y.bangphlu@eee.com.c77,SSO,Disable,04/14/2026 2:45:00 PM,Success,IT-EEE-2026-00001-C77,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C77,EEE00077,y.bangphlu@eee.com.c77,Email,Disable,04/14/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C77,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C77,EEE00077,y.bangphlu.c77,Linux Server,Disable,04/14/2026 3:00:00 PM,Success,IT-EEE-2026-00001-C77,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C77,EEE00077,y.bangphlu.c77,VPN,Disable,04/14/2026 3:15:00 PM,Success,IT-EEE-2026-00001-C77,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C77,EEE00077,y.bangphlu@eee.com.c77,Azure,Disable,04/14/2026 3:25:00 PM,Success,IT-EEE-2026-00001-C77,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C77,EEE00077,FP-EEE00001.c77,Fingerprint,Disable,04/14/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C77,EEE00077,BADGE-04001.c77,Staff Badge,Disable,04/14/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C77,EEE00077,SR-EEE00001.c77,Server Room,Disable,04/14/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001-C78,EEE00078,EEE00001.c78,Active Directory,Disable,04/14/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C78,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C78,EEE00078,y.bangphlu@eee.com.c78,SSO,Disable,04/14/2026 2:45:00 PM,Success,IT-EEE-2026-00001-C78,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C78,EEE00078,y.bangphlu@eee.com.c78,Email,Disable,04/14/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C78,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C78,EEE00078,y.bangphlu.c78,Linux Server,Disable,04/14/2026 3:00:00 PM,Success,IT-EEE-2026-00001-C78,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C78,EEE00078,y.bangphlu.c78,VPN,Disable,04/14/2026 3:15:00 PM,Success,IT-EEE-2026-00001-C78,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C78,EEE00078,y.bangphlu@eee.com.c78,Azure,Disable,04/14/2026 3:25:00 PM,Success,IT-EEE-2026-00001-C78,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C78,EEE00078,FP-EEE00001.c78,Fingerprint,Disable,04/14/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C78,EEE00078,BADGE-04001.c78,Staff Badge,Disable,04/14/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C78,EEE00078,SR-EEE00001.c78,Server Room,Disable,04/14/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001-C79,EEE00079,EEE00001.c79,Active Directory,Disable,04/14/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C79,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C79,EEE00079,y.bangphlu@eee.com.c79,SSO,Disable,04/14/2026 2:45:00 PM,Success,IT-EEE-2026-00001-C79,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C79,EEE00079,y.bangphlu@eee.com.c79,Email,Disable,04/14/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C79,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C79,EEE00079,y.bangphlu.c79,Linux Server,Disable,04/14/2026 3:00:00 PM,Success,IT-EEE-2026-00001-C79,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C79,EEE00079,y.bangphlu.c79,VPN,Disable,04/14/2026 3:15:00 PM,Success,IT-EEE-2026-00001-C79,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C79,EEE00079,y.bangphlu@eee.com.c79,Azure,Disable,04/14/2026 3:25:00 PM,Success,IT-EEE-2026-00001-C79,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C79,EEE00079,FP-EEE00001.c79,Fingerprint,Disable,04/14/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C79,EEE00079,BADGE-04001.c79,Staff Badge,Disable,04/14/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C79,EEE00079,SR-EEE00001.c79,Server Room,Disable,04/14/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001-C80,EEE00080,EEE00001.c80,Active Directory,Disable,04/14/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C80,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C79,EEE00080,y.bangphlu@eee.com.c80,SSO,Disable,04/14/2026 2:45:00 PM,Success,IT-EEE-2026-00001-C80,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C80,EEE00080,y.bangphlu@eee.com.c80,Email,Disable,04/14/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C80,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C80,EEE00080,y.bangphlu.c80,Linux Server,Disable,04/14/2026 3:00:00 PM,Success,IT-EEE-2026-00001-C80,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C80,EEE00080,y.bangphlu.c80,VPN,Disable,04/14/2026 3:15:00 PM,Success,IT-EEE-2026-00001-C80,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C80,EEE00080,y.bangphlu@eee.com.c80,Azure,Disable,04/14/2026 3:25:00 PM,Success,IT-EEE-2026-00001-C80,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C80,EEE00080,FP-EEE00001.c80,Fingerprint,Disable,04/14/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C80,EEE00080,BADGE-04001.c80,Staff Badge,Disable,04/14/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C80,EEE00080,SR-EEE00001.c80,Server Room,Disable,04/14/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001-C81,EEE00081,EEE00001.c81,Active Directory,Disable,04/14/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C81,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C81,EEE00081,y.bangphlu@eee.com.c81,SSO,Disable,04/14/2026 2:45:00 PM,Success,IT-EEE-2026-00001-C81,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C81,EEE00081,y.bangphlu@eee.com.c81,Email,Disable,04/14/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C81,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C81,EEE00081,y.bangphlu.c81,Linux Server,Disable,04/14/2026 3:00:00 PM,Success,IT-EEE-2026-00001-C81,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C81,EEE00081,y.bangphlu.c81,VPN,Disable,04/14/2026 3:15:00 PM,Success,IT-EEE-2026-00001-C81,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C81,EEE00081,y.bangphlu@eee.com.c81,Azure,Disable,04/14/2026 3:25:00 PM,Success,IT-EEE-2026-00001-C81,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C81,EEE00081,FP-EEE00001.c81,Fingerprint,Disable,04/14/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C81,EEE00081,BADGE-04001.c81,Staff Badge,Disable,04/14/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C81,EEE00081,SR-EEE00001.c81,Server Room,Disable,04/14/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001-C82,EEE00082,EEE00001.c82,Active Directory,Disable,04/14/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C82,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C82,EEE00082,y.bangphlu@eee.com.c82,SSO,Disable,04/14/2026 2:45:00 PM,Success,IT-EEE-2026-00001-C82,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C82,EEE00082,y.bangphlu@eee.com.c82,Email,Disable,04/14/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C82,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C82,EEE00082,y.bangphlu.c82,Linux Server,Disable,04/14/2026 3:00:00 PM,Success,IT-EEE-2026-00001-C82,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C82,EEE00082,y.bangphlu.c82,VPN,Disable,04/14/2026 3:15:00 PM,Success,IT-EEE-2026-00001-C82,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C82,EEE00082,y.bangphlu@eee.com.c82,Azure,Disable,04/14/2026 3:25:00 PM,Success,IT-EEE-2026-00001-C82,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C82,EEE00082,FP-EEE00001.c82,Fingerprint,Disable,04/14/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C82,EEE00082,BADGE-04001.c82,Staff Badge,Disable,04/14/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C82,EEE00082,SR-EEE00001.c82,Server Room,Disable,04/14/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001-C83,EEE00083,EEE00001.c83,Active Directory,Disable,04/14/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C83,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C83,EEE00083,y.bangphlu@eee.com.c83,SSO,Disable,04/14/2026 2:45:00 PM,Success,IT-EEE-2026-00001-C83,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C83,EEE00083,y.bangphlu@eee.com.c83,Email,Disable,04/14/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C83,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C83,EEE00083,y.bangphlu.c83,Linux Server,Disable,04/14/2026 3:00:00 PM,Success,IT-EEE-2026-00001-C83,EEE90005,Bangson Ratchayothin
+ iam-eee-000002-c83 ,EEE00083,y.bangphlu.c83,VPN,Disable,04/14/2026 3:15:00 PM,Success,IT-EEE-2026-00001-C83,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C83,EEE00083,y.bangphlu@eee.com.c83,Azure,Disable,04/14/2026 3:25:00 PM,Success,IT-EEE-2026-00001-C83,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C83,EEE00083,FP-EEE00001.c83,Fingerprint,Disable,04/14/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C83,EEE00083,BADGE-04001.c83,Staff Badge,Disable,04/14/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C83,EEE00083,SR-EEE00001.c83,Server Room,Disable,04/14/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001-C84,EEE00084,EEE00001.c84,Active Directory,Disable,04/14/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C84,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C84,EEE00084,y.bangphlu@eee.com.c84,SSO,Disable,04/14/2026 2:45:00 PM,Success,IT-EEE-2026-00001-C84,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C84,EEE00084,y.bangphlu@eee.com.c84,Email,Disable,04/14/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C84,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C84,EEE00084,y.bangphlu.c84,Linux Server,Disable,04/14/2026 3:00:00 PM,Success,IT-EEE-2026-00001-C84,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C84,EEE00084,y.bangphlu.c84,VPN,Disable,04/14/2026 3:15:00 PM,Success,IT-EEE-2026-00001-C84,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C84,EEE00084,y.bangphlu@eee.com.c84,Azure,Disable,04/14/2026 3:25:00 PM,Success,IT-EEE-2026-00001-C84,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C84,EEE00084,FP-EEE00001.c84,Fingerprint,Disable,04/14/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C84,EEE00084,BADGE-04001.c84,Staff Badge,Disable,04/14/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C84,EEE00084,SR-EEE00001.c84,Server Room,Disable,04/14/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001-C85,EEE00085,EEE00001.c85,Active Directory,Disable,04/14/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C85,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C85,EEE00085,y.bangphlu@eee.com.c85,SSO,Disable,04/14/2026 2:45:00 PM,Success,IT-EEE-2026-00001-C85,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C85,EEE00085,y.bangphlu@eee.com.c85,Email,Disable,04/14/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C85,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C85,EEE00085,y.bangphlu.c85,Linux Server,Disable,04/14/2026 3:00:00 PM,Success,IT-EEE-2026-00001-C85,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C85,EEE00085,y.bangphlu.c85,VPN,Disable,04/14/2026 3:15:00 PM,Success,IT-EEE-2026-00001-C85,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C85,EEE00085,y.bangphlu@eee.com.c85,Azure,Disable,04/14/2026 3:25:00 PM,Success,IT-EEE-2026-00001-C85,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C85,EEE00085,FP-EEE00001.c85,Fingerprint,Disable,04/14/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C85,EEE00085,BADGE-04001.c85,Staff Badge,Disable,04/14/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C85,EEE00085,SR-EEE00001.c85,Server Room,Disable,04/14/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001-C86,EEE00086,EEE00001.c86,Active Directory,Disable,04/14/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C86,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C86,EEE00086,y.bangphlu@eee.com.c86,SSO,Disable,04/14/2026 2:45:00 PM,Success,IT-EEE-2026-00001-C86,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C86,EEE00086,y.bangphlu@eee.com.c86,Email,Disable,04/14/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C86,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C86,EEE00086,y.bangphlu.c86,Linux Server,Disable,04/14/2026 3:00:00 PM,Success,IT-EEE-2026-00001-C86,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C86,EEE00086,y.bangphlu.c86,VPN,Disable,04/14/2026 3:15:00 PM,Success,IT-EEE-2026-00001-C86,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C86,EEE00086,y.bangphlu@eee.com.c86,Azure,Disable,04/14/2026 3:25:00 PM,Success,IT-EEE-2026-00001-C86,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C86,EEE00086,FP-EEE00001.c86,Fingerprint,Disable,04/14/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C86,EEE00086,BADGE-04001.c86,Staff Badge,Disable,04/14/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C86,EEE00086,SR-EEE00001.c86,Server Room,Disable,04/14/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001-C87,EEE00087,EEE00001.c87,Active Directory,Disable,04/14/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C87,EEE90007,Samyot Saphankhwai
+,EEE00087,y.bangphlu@eee.com.c87,SSO,Disable,04/14/2026 2:45:00 PM,Success,IT-EEE-2026-00001-C87,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C87,EEE00087,y.bangphlu@eee.com.c87,Email,Disable,04/14/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C87,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C87,EEE00087,y.bangphlu.c87,Linux Server,Disable,04/14/2026 3:00:00 PM,Success,IT-EEE-2026-00001-C87,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C87,EEE00087,y.bangphlu.c87,VPN,Disable,04/14/2026 3:15:00 PM,Success,IT-EEE-2026-00001-C87,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C87,EEE00087,y.bangphlu@eee.com.c87,Azure,Disable,04/14/2026 3:25:00 PM,Success,IT-EEE-2026-00001-C87,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C87,EEE00087,FP-EEE00001.c87,Fingerprint,Disable,04/14/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C87,EEE00087,BADGE-04001.c87,Staff Badge,Disable,04/14/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C87,EEE00087,SR-EEE00001.c87,Server Room,Disable,04/14/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001-C88,EEE00088,EEE00001.c88,Active Directory,Disable,04/14/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C88,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C88,,y.bangphlu@eee.com.c88,SSO,Disable,04/14/2026 2:45:00 PM,Success,IT-EEE-2026-00001-C88,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C88,EEE00088,y.bangphlu@eee.com.c88,Email,Disable,04/14/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C88,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C88,EEE00088,y.bangphlu.c88,Linux Server,Disable,04/14/2026 3:00:00 PM,Success,IT-EEE-2026-00001-C88,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C88,EEE00088,y.bangphlu.c88,VPN,Disable,04/14/2026 3:15:00 PM,Success,IT-EEE-2026-00001-C88,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C88,EEE00088,y.bangphlu@eee.com.c88,Azure,Disable,04/14/2026 3:25:00 PM,Success,IT-EEE-2026-00001-C88,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C88,EEE00088,FP-EEE00001.c88,Fingerprint,Disable,04/14/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C88,EEE00088,BADGE-04001.c88,Staff Badge,Disable,04/14/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C88,EEE00088,SR-EEE00001.c88,Server Room,Disable,04/14/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001-C89,EEE00089,EEE00001.c89,Active Directory,Disable,04/14/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C89,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C89,EEE00089,,SSO,Disable,04/14/2026 2:45:00 PM,Success,IT-EEE-2026-00001-C89,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C89,EEE00089,y.bangphlu@eee.com.c89,Email,Disable,04/14/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C89,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C89,EEE00089,y.bangphlu.c89,Linux Server,Disable,04/14/2026 3:00:00 PM,Success,IT-EEE-2026-00001-C89,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C89,EEE00089,y.bangphlu.c89,VPN,Disable,04/14/2026 3:15:00 PM,Success,IT-EEE-2026-00001-C89,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C89,EEE00089,y.bangphlu@eee.com.c89,Azure,Disable,04/14/2026 3:25:00 PM,Success,IT-EEE-2026-00001-C89,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C89,EEE00089,FP-EEE00001.c89,Fingerprint,Disable,04/14/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C89,EEE00089,BADGE-04001.c89,Staff Badge,Disable,04/14/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C89,EEE00089,SR-EEE00001.c89,Server Room,Disable,04/14/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001-C90,EEE00090,EEE00001.c90,Active Directory,Disable,04/14/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C90,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C90,EEE00090,y.bangphlu@eee.com.c90,SSO,Disable,04/14/2026 2:45:00 PM,Success,IT-EEE-2026-00001-C90,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C90,EEE00090,y.bangphlu@eee.com.c90,Email,Disable,04/14/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C90,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C90,EEE00090,y.bangphlu.c90,Linux Server,Disable,04/14/2026 3:00:00 PM,Success,IT-EEE-2026-00001-C90,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C90,EEE00090,y.bangphlu.c90,VPN,Disable,04/14/2026 3:15:00 PM,Success,IT-EEE-2026-00001-C90,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C90,EEE00090,y.bangphlu@eee.com.c90,Azure,Disable,04/14/2026 3:25:00 PM,Success,IT-EEE-2026-00001-C90,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C90,EEE00090,FP-EEE00001.c90,Fingerprint,Disable,04/14/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C90,EEE00090,BADGE-04001.c90,Staff Badge,Disable,04/14/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C90,EEE00090,SR-EEE00001.c90,Server Room,Disable,04/14/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001-C91,EEE00091,EEE00001.c91,Active Directory,Disable,04/14/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C91,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C91,EEE00091,y.bangphlu@eee.com.c91,SSO,Disable,04/14/2026 2:45:00 PM,Success,IT-EEE-2026-00001-C91,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C91,EEE00091,y.bangphlu@eee.com.c91,Email,Disable,04/14/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C91,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C91,EEE00091,y.bangphlu.c91,Linux Server,Disable,04/14/2026 3:00:00 PM,Success,IT-EEE-2026-00001-C91,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C91,EEE00091,y.bangphlu.c91,VPN,Disable,04/14/2026 3:15:00 PM,Success,IT-EEE-2026-00001-C91,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C91,EEE00091,y.bangphlu@eee.com.c91,Azure,Disable,04/14/2026 3:25:00 PM,Success,IT-EEE-2026-00001-C91,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C91,EEE00091,FP-EEE00001.c91,Fingerprint,Disable,04/14/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C91,EEE00091,BADGE-04001.c91,Staff Badge,Disable,04/14/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C91,EEE00091,SR-EEE00001.c91,Server Room,Disable,04/14/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001-C92,EEE00092,EEE00001.c92,Active Directory,Disable,04/14/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C92,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C92,EEE00092,y.bangphlu@eee.com.c92,SSO,Disable,04/14/2026 2:45:00 PM,Success,IT-EEE-2026-00001-C92,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C92,EEE00092,y.bangphlu@eee.com.c92,Email,Disable,04/14/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C92,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C92,EEE00092,y.bangphlu.c92,Linux Server,Disable,04/14/2026 3:00:00 PM,Success,IT-EEE-2026-00001-C92,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C92,EEE00092,,VPN,Disable,04/14/2026 3:15:00 PM,Success,IT-EEE-2026-00001-C92,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C92,EEE00092,y.bangphlu@eee.com.c92,Azure,Disable,04/14/2026 3:25:00 PM,Success,IT-EEE-2026-00001-C92,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C92,EEE00092,FP-EEE00001.c92,Fingerprint,Disable,04/14/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C92,EEE00092,BADGE-04001.c92,Staff Badge,Disable,04/14/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C92,EEE00092,SR-EEE00001.c92,Server Room,Disable,04/14/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001-C93,EEE00093,EEE00001.c93,Active Directory,Disable,04/14/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C93,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C93,EEE00093,y.bangphlu@eee.com.c93,SSO,Disable,04/14/2026 2:45:00 PM,Success,IT-EEE-2026-00001-C93,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C93,EEE00093,y.bangphlu@eee.com.c93,Email,Disable,04/14/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C93,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C93,EEE00093,y.bangphlu.c93,Linux Server,Disable,04/14/2026 3:00:00 PM,Success,IT-EEE-2026-00001-C93,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C93,EEE00093,y.bangphlu.c93,VPN,Disable,04/14/2026 3:15:00 PM,Success,IT-EEE-2026-00001-C93,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C93,EEE00093,y.bangphlu@eee.com.c93,Azure,Disable,04/14/2026 3:25:00 PM,Success,IT-EEE-2026-00001-C93,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C93,EEE00093,FP-EEE00001.c93,Fingerprint,Disable,04/14/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C93,EEE00093,BADGE-04001.c93,Staff Badge,Disable,04/14/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C93,EEE00093,SR-EEE00001.c93,Server Room,Disable,04/14/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001-C94,EEE00094,EEE00001.c94,Active Directory,Disable,04/14/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C94,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C94,EEE00094,y.bangphlu@eee.com.c94,SSO,Disable,04/14/2026 2:45:00 PM,Success,IT-EEE-2026-00001-C94,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C94,EEE00094,y.bangphlu@eee.com.c94,Email,Disable,04/14/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C94,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C94,EEE00094,y.bangphlu.c94,Linux Server,Disable,04/14/2026 3:00:00 PM,Success,IT-EEE-2026-00001-C94,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C94,EEE00094,y.bangphlu.c94,VPN,Disable,04/14/2026 3:15:00 PM,Success,IT-EEE-2026-00001-C94,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C94,EEE00094,y.bangphlu@eee.com.c94,Azure,Disable,04/14/2026 3:25:00 PM,Success,IT-EEE-2026-00001-C94,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C94,EEE00094,FP-EEE00001.c94,Fingerprint,Disable,04/14/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C94,EEE00094,BADGE-04001.c94,Staff Badge,Disable,04/14/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C94,EEE00094,SR-EEE00001.c94,Server Room,Disable,04/14/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001-C95,EEE00095,EEE00001.c95,Active Directory,Disable,04/14/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C95,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C95,EEE00095,y.bangphlu@eee.com.c95,SSO,Disable,04/14/2026 2:45:00 PM,Success,IT-EEE-2026-00001-C95,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C95,EEE00095,y.bangphlu@eee.com.c95,Email,Disable,04/14/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C95,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C95,EEE00095,y.bangphlu.c95,Linux Server,Disable,04/14/2026 3:00:00 PM,Success,IT-EEE-2026-00001-C95,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C95,EEE00095,y.bangphlu.c95,VPN,Disable,04/14/2026 3:15:00 PM,Success,IT-EEE-2026-00001-C95,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C95,EEE00095,y.bangphlu@eee.com.c95,Azure,Disable,04/14/2026 3:25:00 PM,Success,IT-EEE-2026-00001-C95,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C95,EEE00095,FP-EEE00001.c95,Fingerprint,Disable,04/14/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C95,EEE00095,BADGE-04001.c95,Staff Badge,Disable,04/14/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C95,EEE00095,SR-EEE00001.c95,Server Room,Disable,04/14/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001-C96,EEE00096,EEE00001.c96,Active Directory,Disable,04/14/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C96,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C96,EEE00096,y.bangphlu@eee.com.c96,SSO,Disable,04/14/2026 2:45:00 PM,Success,IT-EEE-2026-00001-C96,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C96,EEE00096,y.bangphlu@eee.com.c96,Email,Disable,04/14/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C96,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C96,EEE00096,y.bangphlu.c96,Linux Server,Disable,04/14/2026 3:00:00 PM,Success,IT-EEE-2026-00001-C96,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C96,EEE00096,y.bangphlu.c96,VPN,Disable,04/14/2026 3:15:00 PM,Success,IT-EEE-2026-00001-C96,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C96,EEE00096,y.bangphlu@eee.com.c96,Azure,Disable,04/14/2026 3:25:00 PM,Success,IT-EEE-2026-00001-C96,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C96,EEE00096,FP-EEE00001.c96,Fingerprint,Disable,04/14/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C96,EEE00096,BADGE-04001.c96,Staff Badge,Disable,04/14/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C96,EEE00096,SR-EEE00001.c96,Server Room,Disable,04/14/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001-C97,EEE00097,EEE00001.c97,Active Directory,Disable,04/14/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C97,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C97,EEE00097,y.bangphlu@eee.com.c97,SSO,Disable,04/14/2026 2:45:00 PM,Success,IT-EEE-2026-00001-C97,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C97,EEE00097,y.bangphlu@eee.com.c97,Email,Disable,04/14/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C97,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C97,EEE00097,y.bangphlu.c97,Linux Server,Disable,04/14/2026 3:00:00 PM,Success,IT-EEE-2026-00001-C97,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C97,EEE00097,y.bangphlu.c97,VPN,Disable,04/14/2026 3:15:00 PM,Success,IT-EEE-2026-00001-C97,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C97,EEE00097,y.bangphlu@eee.com.c97,Azure,Disable,04/14/2026 3:25:00 PM,Success,IT-EEE-2026-00001-C97,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C97,EEE00097,FP-EEE00001.c97,Fingerprint,Disable,04/14/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C97,EEE00097,BADGE-04001.c97,Staff Badge,Disable,04/14/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C97,EEE00097,SR-EEE00001.c97,Server Room,Disable,04/14/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001-C98,EEE00098,EEE00001.c98,Active Directory,Disable,04/14/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C98,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C98,EEE00098,y.bangphlu@eee.com.c98,SSO,Disable,04/14/2026 2:45:00 PM,Success,IT-EEE-2026-00001-C98,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C98,EEE00098,y.bangphlu@eee.com.c98,Email,Disable,04/14/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C98,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C98,EEE00098,y.bangphlu.c98,Linux Server,Disable,04/14/2026 3:00:00 PM,Success,IT-EEE-2026-00001-C98,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C98,EEE00098,y.bangphlu.c98,VPN,Disable,04/14/2026 3:15:00 PM,Success,IT-EEE-2026-00001-C98,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C98,EEE00098,y.bangphlu@eee.com.c98,Azure,Disable,04/14/2026 3:25:00 PM,Success,IT-EEE-2026-00001-C98,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C98,EEE00098,FP-EEE00001.c98,Fingerprint,Disable,04/14/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C98,EEE00098,BADGE-04001.c98,Staff Badge,Disable,04/14/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C98,EEE00098,SR-EEE00001.c98,Server Room,Disable,04/14/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001-C99,EEE00099,EEE00001.c99,Active Directory,Disable,04/14/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C99,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C99,EEE00099,y.bangphlu@eee.com.c99,SSO,Disable,04/14/2026 2:45:00 PM,Success,IT-EEE-2026-00001-C99,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C99,EEE00099,y.bangphlu@eee.com.c99,Email,Disable,04/14/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C99,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C99,EEE00099,y.bangphlu.c99,Linux Server,Disable,04/14/2026 3:00:00 PM,Success,IT-EEE-2026-00001-C99,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C99,EEE00099,y.bangphlu.c99,VPN,Disable,04/14/2026 3:15:00 PM,Success,IT-EEE-2026-00001-C99,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C99,EEE00099,y.bangphlu@eee.com.c99,Azure,Disable,04/14/2026 3:25:00 PM,Success,IT-EEE-2026-00001-C99,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C99,EEE00099,FP-EEE00001.c99,Fingerprint,Disable,04/14/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C99,EEE00099,BADGE-04001.c99,Staff Badge,Disable,04/14/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C99,EEE00099,SR-EEE00001.c99,Server Room,Disable,04/14/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001-C100,EEE00100,EEE00001.c100,Active Directory,Disable,04/14/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C100,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C100,EEE00100,y.bangphlu@eee.com.c100,SSO,Disable,04/14/2026 2:45:00 PM,Success,IT-EEE-2026-00001-C100,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C100,EEE00100,y.bangphlu@eee.com.c100,Email,Disable,04/14/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C100,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C100,EEE00100,y.bangphlu.c100,Linux Server,Disable,04/14/2026 3:00:00 PM,Success,IT-EEE-2026-00001-C100,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C100,EEE00100,y.bangphlu.c100,VPN,Disable,04/14/2026 3:15:00 PM,Success,IT-EEE-2026-00001-C100,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C100,EEE00100,y.bangphlu@eee.com.c100,Azure,Disable,04/14/2026 3:25:00 PM,Success,IT-EEE-2026-00001-C100,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C100,EEE00100,FP-EEE00001.c100,Fingerprint,Disable,04/14/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C100,EEE00100,BADGE-04001.c100,Staff Badge,Disable,04/14/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C100,EEE00100,SR-EEE00001.c100,Server Room,Disable,04/14/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001-C101,EEE00101,EEE00001.c101,Active Directory,Disable,04/14/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C101,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C101,EEE00101,y.bangphlu@eee.com.c101,SSO,Disable,04/14/2026 2:45:00 PM,Success,IT-EEE-2026-00001-C101,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C101,EEE00101,y.bangphlu@eee.com.c101,Email,Disable,04/14/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C101,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C101,EEE00101,y.bangphlu.c101,Linux Server,Disable,04/14/2026 3:00:00 PM,Success,IT-EEE-2026-00001-C101,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C101,EEE00101,y.bangphlu.c101,VPN,Disable,04/14/2026 3:15:00 PM,Success,IT-EEE-2026-00001-C101,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C101,EEE00101,y.bangphlu@eee.com.c101,Azure,Disable,04/14/2026 3:25:00 PM,Success,IT-EEE-2026-00001-C101,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C101,EEE00101,FP-EEE00001.c101,Fingerprint,Disable,04/14/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C101,EEE00101,BADGE-04001.c101,Staff Badge,Disable,04/14/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C101,EEE00101,SR-EEE00001.c101,Server Room,Disable,04/14/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001-C102,EEE00102,EEE00001.c102,Active Directory,Disable,04/14/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C102,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C102,EEE00102,y.bangphlu@eee.com.c102,SSO,Disable,04/14/2026 2:45:00 PM,Success,IT-EEE-2026-00001-C102,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C102,EEE00102,y.bangphlu@eee.com.c102,Email,Disable,04/14/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C102,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C102,EEE00102,y.bangphlu.c102,Linux Server,Disable,04/14/2026 3:00:00 PM,Success,IT-EEE-2026-00001-C102,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C102,EEE00102,y.bangphlu.c102,VPN,Disable,04/14/2026 3:15:00 PM,Success,IT-EEE-2026-00001-C102,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C102,EEE00102,y.bangphlu@eee.com.c102,Azure,Disable,04/14/2026 3:25:00 PM,Success,IT-EEE-2026-00001-C102,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C102,EEE00102,FP-EEE00001.c102,Fingerprint,Disable,04/14/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C102,EEE00102,BADGE-04001.c102,Staff Badge,Disable,04/14/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C102,EEE00102,SR-EEE00001.c102,Server Room,Disable,04/14/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001-C103,EEE00103,EEE00001.c103,Active Directory,Disable,04/14/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C103,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C103,EEE00103,y.bangphlu@eee.com.c103,SSO,Disable,04/14/2026 2:45:00 PM,Success,IT-EEE-2026-00001-C103,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C103,EEE00103,y.bangphlu@eee.com.c103,Email,Disable,04/14/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C103,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C103,EEE00103,y.bangphlu.c103,Linux Server,Disable,04/14/2026 3:00:00 PM,Success,IT-EEE-2026-00001-C103,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C103,EEE00103,y.bangphlu.c103,VPN,Disable,04/14/2026 3:15:00 PM,Success,IT-EEE-2026-00001-C103,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C103,EEE00103,y.bangphlu@eee.com.c103,Azure,Disable,04/14/2026 3:25:00 PM,Success,IT-EEE-2026-00001-C103,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C103,EEE00103,FP-EEE00001.c103,Fingerprint,Disable,04/14/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C103,EEE00103,BADGE-04001.c103,Staff Badge,Disable,04/14/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C103,EEE00103,SR-EEE00001.c103,Server Room,Disable,04/14/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001-C104,EEE00104,EEE00001.c104,Active Directory,Disable,04/14/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C104,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C104,EEE00104,y.bangphlu@eee.com.c104,SSO,Disable,04/14/2026 2:45:00 PM,Success,IT-EEE-2026-00001-C104,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C104,EEE00104,y.bangphlu@eee.com.c104,Email,Disable,04/14/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C104,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C104,EEE00104,y.bangphlu.c104,Linux Server,Disable,04/14/2026 3:00:00 PM,Success,IT-EEE-2026-00001-C104,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C104,EEE00104,y.bangphlu.c104,VPN,Disable,04/14/2026 3:15:00 PM,Success,IT-EEE-2026-00001-C104,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C104,EEE00104,y.bangphlu@eee.com.c104,Azure,Disable,04/14/2026 3:25:00 PM,Success,IT-EEE-2026-00001-C104,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C104,EEE00104,FP-EEE00001.c104,Fingerprint,Disable,04/14/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C104,EEE00104,BADGE-04001.c104,Staff Badge,Disable,04/14/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C104,EEE00104,SR-EEE00001.c104,Server Room,Disable,04/14/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001-C105,EEE00105,EEE00001.c105,Active Directory,Disable,04/14/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C105,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C105,EEE00105,y.bangphlu@eee.com.c105,SSO,Disable,04/14/2026 2:45:00 PM,Success,IT-EEE-2026-00001-C105,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C105,EEE00105,y.bangphlu@eee.com.c105,Email,Disable,04/14/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C105,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C105,EEE00105,y.bangphlu.c105,Linux Server,Disable,04/14/2026 3:00:00 PM,Success,IT-EEE-2026-00001-C105,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C105,EEE00105,y.bangphlu.c105,VPN,Disable,04/14/2026 3:15:00 PM,Success,IT-EEE-2026-00001-C105,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C105,EEE00105,y.bangphlu@eee.com.c105,Azure,Disable,04/14/2026 3:25:00 PM,Success,IT-EEE-2026-00001-C105,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C105,EEE00105,FP-EEE00001.c105,Fingerprint,Disable,04/14/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C105,EEE00105,BADGE-04001.c105,Staff Badge,Disable,04/14/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C105,EEE00105,SR-EEE00001.c105,Server Room,Disable,04/14/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001-C106,EEE00106,EEE00001.c106,Active Directory,Disable,04/14/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C106,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C106,EEE00106,y.bangphlu@eee.com.c106,SSO,Disable,04/14/2026 2:45:00 PM,Success,IT-EEE-2026-00001-C106,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C106,EEE00106,y.bangphlu@eee.com.c106,Email,Disable,04/14/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C106,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C106,EEE00106,y.bangphlu.c106,Linux Server,Disable,04/14/2026 3:00:00 PM,Success,IT-EEE-2026-00001-C106,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C106,EEE00106,y.bangphlu.c106,VPN,Disable,04/14/2026 3:15:00 PM,Success,IT-EEE-2026-00001-C106,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C106,EEE00106,y.bangphlu@eee.com.c106,Azure,Disable,04/14/2026 3:25:00 PM,Success,IT-EEE-2026-00001-C106,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C106,EEE00106,FP-EEE00001.c106,Fingerprint,Disable,04/14/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C106,EEE00106,BADGE-04001.c106,Staff Badge,Disable,04/14/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C106,EEE00106,SR-EEE00001.c106,Server Room,Disable,04/14/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001-C107,EEE00107,EEE00001.c107,Active Directory,Disable,04/14/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C107,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C107,EEE00107,y.bangphlu@eee.com.c107,,Disable,04/14/2026 2:45:00 PM,Success,IT-EEE-2026-00001-C107,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C107,EEE00107,y.bangphlu@eee.com.c107,Email,Disable,04/14/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C107,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C107,EEE00107,y.bangphlu.c107,Linux Server,Disable,04/14/2026 3:00:00 PM,Success,IT-EEE-2026-00001-C107,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C107,EEE00107,y.bangphlu.c107,VPN,Disable,04/14/2026 3:15:00 PM,Success,IT-EEE-2026-00001-C107,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C107,EEE00107,y.bangphlu@eee.com.c107,Azure,Disable,04/14/2026 3:25:00 PM,Success,IT-EEE-2026-00001-C107,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C107,EEE00107,FP-EEE00001.c107,Fingerprint,Disable,04/14/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C107,EEE00107,BADGE-04001.c107,Staff Badge,Disable,04/14/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C107,EEE00107,SR-EEE00001.c107,Server Room,Disable,04/14/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001-C108,EEE00108,EEE00001.c108,Active Directory,Disable,04/14/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C108,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C108,EEE00108,y.bangphlu@eee.com.c108,SSO,,04/14/2026 2:45:00 PM,Success,IT-EEE-2026-00001-C108,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C108,EEE00108,y.bangphlu@eee.com.c108,Email,Disable,04/14/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C108,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C108,EEE00108,y.bangphlu.c108,Linux Server,Disable,04/14/2026 3:00:00 PM,Success,IT-EEE-2026-00001-C108,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C108,EEE00108,y.bangphlu.c108,VPN,Disable,04/14/2026 3:15:00 PM,Success,IT-EEE-2026-00001-C108,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C108,EEE00108,y.bangphlu@eee.com.c108,Azure,Disable,04/14/2026 3:25:00 PM,Success,IT-EEE-2026-00001-C108,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C108,EEE00108,FP-EEE00001.c108,Fingerprint,Disable,04/14/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C108,EEE00108,BADGE-04001.c108,Staff Badge,Disable,04/14/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C108,EEE00108,SR-EEE00001.c108,Server Room,Disable,04/14/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001-C109,EEE00109,EEE00001.c109,Active Directory,Disable,04/14/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C109,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C109,EEE00109,y.bangphlu@eee.com.c109,SSO,Disable,,Success,IT-EEE-2026-00001-C109,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C109,EEE00109,y.bangphlu@eee.com.c109,Email,Disable,04/14/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C109,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C109,EEE00109,y.bangphlu.c109,Linux Server,Disable,04/14/2026 3:00:00 PM,Success,IT-EEE-2026-00001-C109,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C109,EEE00109,y.bangphlu.c109,VPN,Disable,04/14/2026 3:15:00 PM,Success,IT-EEE-2026-00001-C109,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C109,EEE00109,y.bangphlu@eee.com.c109,Azure,Disable,04/14/2026 3:25:00 PM,Success,IT-EEE-2026-00001-C109,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C109,EEE00109,FP-EEE00001.c109,Fingerprint,Disable,04/14/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C109,EEE00109,BADGE-04001.c109,Staff Badge,Disable,04/14/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C109,EEE00109,SR-EEE00001.c109,Server Room,Disable,04/14/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001-C110,EEE00110,EEE00001.c110,Active Directory,Disable,04/14/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C110,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C110,EEE00110,y.bangphlu@eee.com.c110,SSO,Disable,04/14/2026 2:45:00 PM,,IT-EEE-2026-00001-C110,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C110,EEE00110,y.bangphlu@eee.com.c110,Email,Disable,04/14/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C110,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C110,EEE00110,y.bangphlu.c110,Linux Server,Disable,04/14/2026 3:00:00 PM,Success,IT-EEE-2026-00001-C110,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C110,EEE00110,y.bangphlu.c110,VPN,Disable,04/14/2026 3:15:00 PM,Success,IT-EEE-2026-00001-C110,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C110,EEE00110,y.bangphlu@eee.com.c110,Azure,Disable,04/14/2026 3:25:00 PM,Success,IT-EEE-2026-00001-C110,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C110,EEE00110,FP-EEE00001.c110,Fingerprint,Disable,04/14/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C110,EEE00110,BADGE-04001.c110,Staff Badge,Disable,04/14/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C110,EEE00110,SR-EEE00001.c110,Server Room,Disable,04/14/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001-C111,EEE00111,EEE00001.c111,Active Directory,Disable,04/14/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C111,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C111,EEE00111,y.bangphlu@eee.com.c111,SSO,Disable,04/14/2026 2:45:00 PM,Success,IT-EEE-2026-00001-C111,,Samyot Saphankhwai
+IAM-EEE-000002-C111,EEE00111,y.bangphlu@eee.com.c111,Email,Disable,04/14/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C111,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C111,EEE00111,y.bangphlu.c111,Linux Server,Disable,04/14/2026 3:00:00 PM,Success,IT-EEE-2026-00001-C111,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C111,EEE00111,y.bangphlu.c111,VPN,Disable,04/14/2026 3:15:00 PM,Success,IT-EEE-2026-00001-C111,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C111,EEE00111,y.bangphlu@eee.com.c111,Azure,Disable,04/14/2026 3:25:00 PM,Success,IT-EEE-2026-00001-C111,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C111,EEE00111,FP-EEE00001.c111,Fingerprint,Disable,04/14/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C111,EEE00111,BADGE-04001.c111,Staff Badge,Disable,04/14/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C111,EEE00111,SR-EEE00001.c111,Server Room,Disable,04/14/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001-C112,EEE00112,EEE00001.c112,Active Directory,Disable,04/14/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C112,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C112,EEE00112,y.bangphlu@eee.com.c112,SSO,Disable,04/14/2026 2:45:00 PM,Success,IT-EEE-2026-00001-C112,EEE90007,
+IAM-EEE-000002-C112,EEE00112,y.bangphlu@eee.com.c112,Email,Disable,04/14/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C112,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C112,EEE00112,y.bangphlu.c112,Linux Server,Disable,04/14/2026 3:00:00 PM,Success,IT-EEE-2026-00001-C112,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C112,EEE00112,y.bangphlu.c112,VPN,Disable,04/14/2026 3:15:00 PM,Success,IT-EEE-2026-00001-C112,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C112,EEE00112,y.bangphlu@eee.com.c112,Azure,Disable,04/14/2026 3:25:00 PM,Success,IT-EEE-2026-00001-C112,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C112,EEE00112,FP-EEE00001.c112,Fingerprint,Disable,04/14/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C112,EEE00112,BADGE-04001.c112,Staff Badge,Disable,04/14/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C112,EEE00112,SR-EEE00001.c112,Server Room,Disable,04/14/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001-C113,EEE00113,EEE00001.c113,Active Directory,Disable,04/14/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C113,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C113,EEE00113,y.bangphlu@eee.com.c113,SSO,Disable,04/14/2026 2:45:00 PM,Success,IT-EEE-2026-00001-C113,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C113,EEE00113,y.bangphlu@eee.com.c113,Email,Disable,04/14/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C113,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C113,EEE00113,y.bangphlu.c113,Linux Server,Disable,04/14/2026 3:00:00 PM,Success,IT-EEE-2026-00001-C113,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C113,EEE00113,y.bangphlu.c113,VPN,Disable,04/14/2026 3:15:00 PM,Success,IT-EEE-2026-00001-C113,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C113,EEE00113,y.bangphlu@eee.com.c113,Azure,Disable,04/14/2026 3:25:00 PM,Success,IT-EEE-2026-00001-C113,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C113,EEE00113,FP-EEE00001.c113,Fingerprint,Disable,04/14/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C113,EEE00113,BADGE-04001.c113,Staff Badge,Disable,04/14/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C113,EEE00113,SR-EEE00001.c113,Server Room,Disable,04/14/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001-C114,EEE00114,EEE00001.c114,Active Directory,Disable,04/14/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C114,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C114,EEE00114,y.bangphlu@eee.com.c114,SSO,Disable,04/14/2026 2:45:00 PM,Success,IT-EEE-2026-00001-C114,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C114,EEE00114,y.bangphlu@eee.com.c114,Email,Disable,04/14/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C114,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C114,EEE00114,y.bangphlu.c114,Linux Server,Disable,04/14/2026 3:00:00 PM,Success,IT-EEE-2026-00001-C114,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C114,EEE00114,y.bangphlu.c114,VPN,Disable,04/14/2026 3:15:00 PM,Success,IT-EEE-2026-00001-C114,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C114,EEE00114,y.bangphlu@eee.com.c114,Azure,Disable,04/14/2026 3:25:00 PM,Success,IT-EEE-2026-00001-C114,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C114,EEE00114,FP-EEE00001.c114,Fingerprint,Disable,04/14/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C114,EEE00114,BADGE-04001.c114,Staff Badge,Disable,04/14/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C114,EEE00114,SR-EEE00001.c114,Server Room,Disable,04/14/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001-C115,EEE00115,EEE00001.c115,Active Directory,Disable,04/14/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C115,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C115,EEE00115,y.bangphlu@eee.com.c115,SSO,Disable,04/14/2026 2:45:00 PM,Success,IT-EEE-2026-00001-C115,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C115,EEE00115,y.bangphlu@eee.com.c115,Email,Disable,04/14/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C115,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C115,EEE00115,y.bangphlu.c115,Linux Server,Disable,04/14/2026 3:00:00 PM,Success,IT-EEE-2026-00001-C115,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C115,EEE00115,y.bangphlu.c115,VPN,Disable,04/14/2026 3:15:00 PM,Success,IT-EEE-2026-00001-C115,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C115,EEE00115,y.bangphlu@eee.com.c115,Azure,Disable,04/14/2026 3:25:00 PM,Success,IT-EEE-2026-00001-C115,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C115,EEE00115,FP-EEE00001.c115,Fingerprint,Disable,04/14/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C115,EEE00115,BADGE-04001.c115,Staff Badge,Disable,04/14/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C115,EEE00115,SR-EEE00001.c115,Server Room,Disable,04/14/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001-C116,EEE00116,EEE00001.c116,Active Directory,Disable,04/14/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C116,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C116,EEE00116,y.bangphlu@eee.com.c116,SSO,Disable,04/14/2026 2:45:00 PM,Success,IT-EEE-2026-00001-C116,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C116,EEE00116,y.bangphlu@eee.com.c116,Email,Disable,04/14/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C116,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C116,EEE00116,y.bangphlu.c116,Linux Server,Disable,04/14/2026 3:00:00 PM,Success,IT-EEE-2026-00001-C116,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C116,EEE00116,y.bangphlu.c116,VPN,Disable,04/14/2026 3:15:00 PM,Success,IT-EEE-2026-00001-C116,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C116,EEE00116,y.bangphlu@eee.com.c116,Azure,Disable,04/14/2026 3:25:00 PM,Success,IT-EEE-2026-00001-C116,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C116,EEE00116,FP-EEE00001.c116,Fingerprint,Disable,04/14/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C116,EEE00116,BADGE-04001.c116,Staff Badge,Disable,04/14/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C116,EEE00116,SR-EEE00001.c116,Server Room,Disable,04/14/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001-C117,EEE00117,EEE00001.c117,Active Directory,Disable,04/14/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C117,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C117,EEE00117,y.bangphlu@eee.com.c117,SSO,Disable,04/14/2026 2:45:00 PM,Success,IT-EEE-2026-00001-C117,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C117,EEE00117,y.bangphlu@eee.com.c117,Email,Disable,04/14/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C117,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C117,EEE00117,y.bangphlu.c117,Linux Server,Disable,04/14/2026 3:00:00 PM,Success,IT-EEE-2026-00001-C117,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C117,EEE00117,y.bangphlu.c117,VPN,Disable,04/14/2026 3:15:00 PM,Success,IT-EEE-2026-00001-C117,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C117,EEE00117,y.bangphlu@eee.com.c117,Azure,Disable,04/14/2026 3:25:00 PM,Success,IT-EEE-2026-00001-C117,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C117,EEE00117,FP-EEE00001.c117,Fingerprint,Disable,04/14/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C117,EEE00117,BADGE-04001.c117,Staff Badge,Disable,04/14/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C117,EEE00117,SR-EEE00001.c117,Server Room,Disable,04/14/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001-C118,EEE00118,EEE00001.c118,Active Directory,Disable,04/14/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C118,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C118,EEE00118,y.bangphlu@eee.com.c118,SSO,Disable,04/14/2026 2:45:00 PM,Success,IT-EEE-2026-00001-C118,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C118,EEE00118,y.bangphlu@eee.com.c118,Email,Disable,04/14/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C118,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C118,EEE00118,y.bangphlu.c118,Linux Server,Disable,04/14/2026 3:00:00 PM,Success,IT-EEE-2026-00001-C118,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C118,EEE00118,y.bangphlu.c118,VPN,Disable,04/14/2026 3:15:00 PM,Success,IT-EEE-2026-00001-C118,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C118,EEE00118,y.bangphlu@eee.com.c118,Azure,Disable,04/14/2026 3:25:00 PM,Success,IT-EEE-2026-00001-C118,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C118,EEE00118,FP-EEE00001.c118,Fingerprint,Disable,04/14/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C118,EEE00118,BADGE-04001.c118,Staff Badge,Disable,04/14/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C118,EEE00118,SR-EEE00001.c118,Server Room,Disable,04/14/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001-C119,EEE00119,EEE00001.c119,Active Directory,Disable,04/14/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C119,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C119,EEE00119,y.bangphlu@eee.com.c119,SSO,Disable,04/14/2026 2:45:00 PM,Success,IT-EEE-2026-00001-C119,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C119,EEE00119,y.bangphlu@eee.com.c119,Email,Disable,04/14/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C119,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C119,EEE00119,y.bangphlu.c119,Linux Server,Disable,04/14/2026 3:00:00 PM,Success,IT-EEE-2026-00001-C119,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C119,EEE00119,y.bangphlu.c119,VPN,Disable,04/14/2026 3:15:00 PM,Success,IT-EEE-2026-00001-C119,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C119,EEE00119,y.bangphlu@eee.com.c119,Azure,Disable,04/14/2026 3:25:00 PM,Success,IT-EEE-2026-00001-C119,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C119,EEE00119,FP-EEE00001.c119,Fingerprint,Disable,04/14/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C119,EEE00119,BADGE-04001.c119,Staff Badge,Disable,04/14/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C119,EEE00119,SR-EEE00001.c119,Server Room,Disable,04/14/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001-C120,EEE00120,EEE00001.c120,Active Directory,Disable,04/14/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C120,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C120,EEE00120,y.bangphlu@eee.com.c120,SSO,Disable,04/14/2026 2:45:00 PM,Success,IT-EEE-2026-00001-C120,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C120,EEE00120,y.bangphlu@eee.com.c120,Email,Disable,04/14/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C120,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C120,EEE00120,y.bangphlu.c120,Linux Server,Disable,04/14/2026 3:00:00 PM,Success,IT-EEE-2026-00001-C120,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C120,EEE00120,y.bangphlu.c120,VPN,Disable,04/14/2026 3:15:00 PM,Success,IT-EEE-2026-00001-C120,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C120,EEE00120,y.bangphlu@eee.com.c120,Azure,Disable,04/14/2026 3:25:00 PM,Success,IT-EEE-2026-00001-C120,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C120,EEE00120,FP-EEE00001.c120,Fingerprint,Disable,04/14/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C120,EEE00120,BADGE-04001.c120,Staff Badge,Disable,04/14/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C120,EEE00120,SR-EEE00001.c120,Server Room,Disable,04/14/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001-C121,EEE00121,EEE00001.c121,Active Directory,Disable,04/14/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C121,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C121,EEE00121,y.bangphlu@eee.com.c121,SSO,Disable,04/14/2026 2:45:00 PM,Success,IT-EEE-2026-00001-C121,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C121,EEE00121,y.bangphlu@eee.com.c121,Email,Disable,04/14/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C121,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C121,EEE00121,y.bangphlu.c121,Linux Server,Disable,04/14/2026 3:00:00 PM,Success,IT-EEE-2026-00001-C121,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C121,EEE00121,y.bangphlu.c121,VPN,Disable,04/14/2026 3:15:00 PM,Success,IT-EEE-2026-00001-C121,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C121,EEE00121,y.bangphlu@eee.com.c121,Azure,Disable,04/14/2026 3:25:00 PM,Success,IT-EEE-2026-00001-C121,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C121,EEE00121,FP-EEE00001.c121,Fingerprint,Disable,04/14/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C121,EEE00121,BADGE-04001.c121,Staff Badge,Disable,04/14/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C121,EEE00121,SR-EEE00001.c121,Server Room,Disable,04/14/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000081-C122,EEE00122,EEE00012.c122,Active Directory,Disable,10/23/2026 1:15:00 PM,Success,IT-EEE-2026-00012-C122,EEE90005,Bangson Ratchayothin
+IAM-EEE-000083-C122,EEE00122,p.bangbua@eee.com.c122,SSO,Disable,10/23/2026 2:00:00 PM,Success,IT-EEE-2026-00012-C122,EEE90007,Samyot Saphankhwai
+IAM-EEE-000085-C122,EEE00122,p-bangbua.c122,GitHub,Password Reset,10/23/2026 3:15:00 PM,Success,IT-EEE-2026-00012-C122,EEE90008,Taopoon Itsaraphap
+IAM-EEE-000084-C122,EEE00122,p.bangbua.c122,VPN,Disable,10/23/2026 3:55:00 PM,Success,IT-EEE-2026-00012-C122,EEE90007,Samyot Saphankhwai
+IAM-EEE-000087-C122,EEE00122,p.bangbua@eee.com.c122,Azure,Disable,10/23/2026 4:25:00 PM,Success,IT-EEE-2026-00012-C122,EEE90006,Ari Khaelai
+IAM-EEE-000090-C122,EEE00122,BADGE-04012.c122,Staff Badge,Disable,10/23/2026 5:30:00 PM,Success,,EEE90016,Paknam Hualamphong
+IAM-EEE-000088-C122,EEE00122,p.bangbua.c122,SQL Server,Disable,10/23/2026 6:15:00 PM,Success,IT-EEE-2026-00012-C122,EEE90009,Samyot Phraeksa
+IAM-EEE-000089-C122,EEE00122,p.bangbua.c122,Jira,Disable,10/23/2026 6:20:00 PM,Success,IT-EEE-2026-00012-C122,EEE90005,Bangson Ratchayothin
+IAM-EEE-000091-C122,EEE00122,FP-EEE00012.c122,Fingerprint,Disable,10/23/2026 7:00:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000082-C122,EEE00122,p.bangbua@eee.com.c122,Email,Disable,10/23/2026 8:25:00 PM,Success,IT-EEE-2026-00012-C122,EEE90007,Samyot Saphankhwai
+IAM-EEE-000086-C122,EEE00122,p-bangbua.c122,GitHub,Disable,10/25/2026 10:50:00 AM,Success,IT-EEE-2026-00012-C122,EEE90008,Taopoon Itsaraphap
+IAM-EEE-000081-C123,EEE00123,EEE00012.c123,Active Directory,Disable,10/23/2026 1:15:00 PM,Success,IT-EEE-2026-00012-C123,EEE90005,Bangson Ratchayothin
+IAM-EEE-000083-C123,EEE00123,p.bangbua@eee.com.c123,SSO,Disable,10/23/2026 2:00:00 PM,Success,IT-EEE-2026-00012-C123,EEE90007,Samyot Saphankhwai
+IAM-EEE-000085-C123,EEE00123,p-bangbua.c123,GitHub,Password Reset,10/23/2026 3:15:00 PM,Success,IT-EEE-2026-00012-C123,EEE90008,Taopoon Itsaraphap
+IAM-EEE-000084-C123,EEE00123,p.bangbua.c123,VPN,Disable,10/23/2026 3:55:00 PM,Success,IT-EEE-2026-00012-C123,EEE90007,Samyot Saphankhwai
+IAM-EEE-000087-C123,EEE00123,p.bangbua@eee.com.c123,Azure,Disable,10/23/2026 4:25:00 PM,Success,IT-EEE-2026-00012-C123,EEE90006,Ari Khaelai
+IAM-EEE-000090-C123,EEE00123,BADGE-04012.c123,Staff Badge,Disable,10/23/2026 5:30:00 PM,Success,,EEE90016,Paknam Hualamphong
+IAM-EEE-000088-C123,EEE00123,p.bangbua.c123,SQL Server,Disable,10/23/2026 6:15:00 PM,Success,IT-EEE-2026-00012-C123,EEE90009,Samyot Phraeksa
+IAM-EEE-000089-C123,EEE00123,p.bangbua.c123,Jira,Disable,10/23/2026 6:20:00 PM,Success,IT-EEE-2026-00012-C123,EEE90005,Bangson Ratchayothin
+IAM-EEE-000091-C123,EEE00123,FP-EEE00012.c123,Fingerprint,Disable,10/23/2026 7:00:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000082-C123,EEE00123,p.bangbua@eee.com.c123,Email,Disable,10/23/2026 8:25:00 PM,Success,IT-EEE-2026-00012-C123,EEE90007,Samyot Saphankhwai
+IAM-EEE-000086-C123,EEE00123,p-bangbua.c123,GitHub,Disable,10/25/2026 10:50:00 AM,Success,IT-EEE-2026-00012-C123,EEE90008,Taopoon Itsaraphap
+IAM-EEE-000001-C124,EEE00124,EEE00001.c124,Active Directory,Disable,04/14/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C124,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C124,EEE00124,y.bangphlu@eee.com.c124,SSO,Disable,04/14/2026 2:45:00 PM,Success,IT-EEE-2026-00001-C124,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C124,EEE00124,y.bangphlu@eee.com.c124,Email,Disable,04/14/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C124,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C124,EEE00124,y.bangphlu.c124,Linux Server,Disable,04/14/2026 3:00:00 PM,Success,IT-EEE-2026-00001-C124,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C124,EEE00124,y.bangphlu.c124,VPN,Disable,04/14/2026 3:15:00 PM,Success,IT-EEE-2026-00001-C124,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C124,EEE00124,y.bangphlu@eee.com.c124,Azure,Disable,04/14/2026 3:25:00 PM,Success,IT-EEE-2026-00001-C124,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C124,EEE00124,FP-EEE00001.c124,Fingerprint,Disable,04/14/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C124,EEE00124,BADGE-04001.c124,Staff Badge,Disable,04/14/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C124,EEE00124,SR-EEE00001.c124,Server Room,Disable,04/14/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001-C125,EEE00125,EEE00001.c125,Active Directory,Disable,04/14/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C125,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C125,EEE00125,y.bangphlu@eee.com.c125,SSO,Disable,04/14/2026 2:45:00 PM,Success,IT-EEE-2026-00001-C125,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C125,EEE00125,y.bangphlu@eee.com.c125,Email,Disable,04/14/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C125,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C125,EEE00125,y.bangphlu.c125,Linux Server,Disable,04/14/2026 3:00:00 PM,Success,IT-EEE-2026-00001-C125,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C125,EEE00125,y.bangphlu.c125,VPN,Disable,04/14/2026 3:15:00 PM,Success,IT-EEE-2026-00001-C125,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C125,EEE00125,y.bangphlu@eee.com.c125,Azure,Disable,04/14/2026 3:25:00 PM,Success,IT-EEE-2026-00001-C125,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C125,EEE00125,FP-EEE00001.c125,Fingerprint,Disable,04/14/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C125,EEE00125,BADGE-04001.c125,Staff Badge,Disable,04/14/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C125,EEE00125,SR-EEE00001.c125,Server Room,Disable,04/14/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001-C126,EEE00126,EEE00001.c126,Active Directory,Disable,04/14/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C126,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C126,EEE00126,y.bangphlu@eee.com.c126,SSO,Disable,04/14/2026 2:45:00 PM,Success,IT-EEE-2026-00001-C126,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C126,EEE00126,y.bangphlu@eee.com.c126,Email,Disable,04/14/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C126,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C126,EEE00126,y.bangphlu.c126,Linux Server,Disable,04/14/2026 3:00:00 PM,Success,IT-EEE-2026-00001-C126,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C126,EEE00126,y.bangphlu.c126,VPN,Disable,2026-02-30 10:00,Success,IT-EEE-2026-00001-C126,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C126,EEE00126,y.bangphlu@eee.com.c126,Azure,Disable,04/14/2026 3:25:00 PM,Success,IT-EEE-2026-00001-C126,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C126,EEE00126,FP-EEE00001.c126,Fingerprint,Disable,04/14/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C126,EEE00126,BADGE-04001.c126,Staff Badge,Disable,04/14/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C126,EEE00126,SR-EEE00001.c126,Server Room,Disable,04/14/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001-C127,EEE00127,EEE00001.c127,Active Directory,Disable,04/14/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C127,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C127,EEE00127,y.bangphlu@eee.com.c127,SSO,Disable,04/14/2026 2:45:00 PM,Success,IT-EEE-2026-00001-C127,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C127,EEE00127,y.bangphlu@eee.com.c127,Email,Disable,04/14/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C127,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C127,EEE00127,y.bangphlu.c127,Linux Server,Disable,04/14/2026 3:00:00 PM,Success,IT-EEE-2026-00001-C127,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C127,EEE00127,y.bangphlu.c127,VPN,Disable,04/14/2026 3:15:00 PM,Success,IT-EEE-2026-00001-C127,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C127,EEE00127,y.bangphlu@eee.com.c127,Azure,Disable,04/14/2026 3:25:00 PM,Success,IT-EEE-2026-00001-C127,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C127,EEE00127,FP-EEE00001.c127,Fingerprint,Disable,04/14/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C127,EEE00127,BADGE-04001.c127,Staff Badge,Disable,04/14/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C127,EEE00127,SR-EEE00001.c127,Server Room,Disable,04/14/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001-C128,EEE00128,EEE00001.c128,Active Directory,Disable,04/14/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C128,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C128,EEE00128,y.bangphlu@eee.com.c128,SSO,Disable,04/14/2026 2:45:00 PM,Success,IT-EEE-2026-00001-C128,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C128,EEE00128,y.bangphlu@eee.com.c128,Email,Disable,04/14/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C128,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C128,EEE00128,y.bangphlu.c128,Linux Server,Disable,04/14/2026 3:00:00 PM,Success,IT-EEE-2026-00001-C128,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C128,EEE00128,y.bangphlu.c128,VPN,Disable,04/14/2026 3:15:00 PM,Success,IT-EEE-2026-00001-C128,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C128,EEE00128,y.bangphlu@eee.com.c128,Azure,Disable,04/14/2026 3:25:00 PM,Success,IT-EEE-2026-00001-C128,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C128,EEE00128,FP-EEE00001.c128,Fingerprint,Disable,04/14/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C128,EEE00128,BADGE-04001.c128,Staff Badge,Disable,04/14/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C128,EEE00128,SR-EEE00001.c128,Server Room,Disable,04/14/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001-C129,EEE00129,EEE00001.c129,Active Directory,Disable,04/14/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C129,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C129,EEE00129,y.bangphlu@eee.com.c129,SSO,Disable,2026-04-14 25:10,Success,IT-EEE-2026-00001-C129,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C129,EEE00129,y.bangphlu@eee.com.c129,Email,Disable,04/14/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C129,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C129,EEE00129,y.bangphlu.c129,Linux Server,Disable,04/14/2026 3:00:00 PM,Success,IT-EEE-2026-00001-C129,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C129,EEE00129,y.bangphlu.c129,VPN,Disable,04/14/2026 3:15:00 PM,Success,IT-EEE-2026-00001-C129,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C129,EEE00129,y.bangphlu@eee.com.c129,Azure,Disable,04/14/2026 3:25:00 PM,Success,IT-EEE-2026-00001-C129,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C129,EEE00129,FP-EEE00001.c129,Fingerprint,Disable,04/14/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C129,EEE00129,BADGE-04001.c129,Staff Badge,Disable,04/14/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C129,EEE00129,SR-EEE00001.c129,Server Room,Disable,04/14/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001-C130,EEE00130,EEE00001.c130,Active Directory,Disable,04/14/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C130,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C130,EEE00130,y.bangphlu@eee.com.c130,SSO,Disable,04/14/2026 2:45:00 PM,Success,IT-EEE-2026-00001-C130,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C130,EEE00130,y.bangphlu@eee.com.c130,Email,Disable,04/14/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C130,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C130,EEE00130,y.bangphlu.c130,Linux Server,Disable,04/14/2026 3:00:00 PM,Success,IT-EEE-2026-00001-C130,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C130,EEE00130,y.bangphlu.c130,VPN,Disable,04/14/2026 3:15:00 PM,Success,IT-EEE-2026-00001-C130,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C130,EEE00130,y.bangphlu@eee.com.c130,Azure,Disable,04/14/2026 3:25:00 PM,Success,IT-EEE-2026-00001-C130,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C130,EEE00130,FP-EEE00001.c130,Fingerprint,Disable,04/14/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C130,EEE00130,BADGE-04001.c130,Staff Badge,Disable,04/14/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C130,EEE00130,SR-EEE00001.c130,Server Room,Disable,04/14/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001-C131,EEE00131,EEE00001.c131,Active Directory,Disable,04/14/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C131,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C131,EEE00131,y.bangphlu@eee.com.c131,SSO,Disable,04/14/2026 2:45:00 PM,Success,IT-EEE-2026-00001-C131,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C131,EEE00131,y.bangphlu@eee.com.c131,Email,Disable,04/14/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C131,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C131,EEE00131,y.bangphlu.c131,Linux Server,Disable,04/14/2026 3:00:00 PM,Success,IT-EEE-2026-00001-C131,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C131,EEE00131,y.bangphlu.c131,VPN,Disable,04/14/2026 3:15:00 PM,Success,IT-EEE-2026-00001-C131,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C131,EEE00131,y.bangphlu@eee.com.c131,Azure,Disable,04/14/2026 3:25:00 PM,Success,IT-EEE-2026-00001-C131,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C131,EEE00131,FP-EEE00001.c131,Fingerprint,Disable,04/14/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C131,EEE00131,BADGE-04001.c131,Staff Badge,Disable,04/14/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C131,EEE00131,SR-EEE00001.c131,Server Room,Disable,04/14/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001-C131-PR,EEE00131,EEE00001.c131,Active Directory,Password Reset,04/14/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C131,EEE00131,Kheha Srinagarindra
+IAM-EEE-000001-C132,EEE00132,EEE00001.c132,Active Directory,Disable,04/14/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C132,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C132,EEE00132,y.bangphlu@eee.com.c132,SSO,Disable,04/14/2026 2:45:00 PM,Success,IT-EEE-2026-00001-C132,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C132,EEE00132,y.bangphlu@eee.com.c132,Email,Disable,04/14/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C132,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C132,EEE00132,y.bangphlu.c132,Linux Server,Disable,04/14/2026 3:00:00 PM,Success,IT-EEE-2026-00001-C132,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C132,EEE00132,y.bangphlu.c132,VPN,Disable,04/14/2026 3:15:00 PM,Success,IT-EEE-2026-00001-C132,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C132,EEE00132,y.bangphlu@eee.com.c132,Azure,Disable,04/14/2026 3:25:00 PM,Success,IT-EEE-2026-00001-C132,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C132,EEE00132,FP-EEE00001.c132,Fingerprint,Disable,04/14/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C132,EEE00132,SR-EEE00001.c132,Server Room,Disable,04/14/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001-C134,EEE00134,EEE00001.c134,Active Directory,Disable,04/14/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C134,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C134,EEE00134,y.bangphlu@eee.com.c134,SSO,Disable,04/14/2026 2:45:00 PM,Success,IT-EEE-2026-00001-C134,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C134,EEE00134,y.bangphlu@eee.com.c134,Email,Disable,04/14/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C134,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C134,EEE00134,y.bangphlu.c134,Linux Server,Disable,04/14/2026 3:00:00 PM,Success,IT-EEE-2026-00001-C134,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C134,EEE00134,y.bangphlu.c134,VPN,Disable,04/14/2026 3:15:00 PM,Success,IT-EEE-2026-00001-C134,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C134,EEE00134,y.bangphlu@eee.com.c134,Azure,Disable,04/14/2026 3:25:00 PM,Success,IT-EEE-2026-00001-C134,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C134,EEE00134,FP-EEE00001.c134,Fingerprint,Disable,04/14/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C134,EEE00134,BADGE-04001.c134,Staff Badge,Disable,04/14/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C134,EEE00134,SR-EEE00001.c134,Server Room,Disable,04/14/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001-C135,EEE00135,EEE00001.c135,Active Directory,Disable,04/14/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C135,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C135,EEE00135,y.bangphlu@eee.com.c135,SSO,Disable,04/14/2026 2:45:00 PM,Success,IT-EEE-2026-00001-C135,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C135,EEE00135,y.bangphlu@eee.com.c135,Email,Disable,04/14/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C135,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C135,EEE00135,y.bangphlu.c135,Linux Server,Disable,04/14/2026 3:00:00 PM,Success,IT-EEE-2026-00001-C135,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C135,EEE00135,y.bangphlu.c135,VPN,Disable,04/14/2026 3:15:00 PM,Success,IT-EEE-2026-00001-C135,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C135,EEE00135,y.bangphlu@eee.com.c135,Azure,Disable,04/14/2026 3:25:00 PM,Success,IT-EEE-2026-00001-C135,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C135,EEE00135,FP-EEE00001.c135,Fingerprint,Disable,04/14/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C135,EEE00135,BADGE-04001.c135,Staff Badge,Disable,04/14/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C135,EEE00135,SR-EEE00001.c135,Server Room,Disable,04/14/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000002-C135-PR,EEE00135,y.bangphlu@eee.com.c135,Email,Password Reset,04/14/2026 2:50:00 PM,Success,,EEE90007,Samyot Saphankhwai
+IAM-EEE-000001-C136,EEE00136,EEE00001.c136,Active Directory,Disable,04/14/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C136,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C136,EEE00136,y.bangphlu@eee.com.c136,SSO,Disable,04/14/2026 2:45:00 PM,Success,IT-EEE-2026-00001-C136,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C136,EEE00136,y.bangphlu@eee.com.c136,Email,Disable,04/14/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C136,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C136,EEE00136,y.bangphlu.c136,Linux Server,Disable,04/14/2026 3:00:00 PM,Success,IT-EEE-2026-00001-C136,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C136,EEE00136,y.bangphlu.c136,VPN,Disable,04/14/2026 3:15:00 PM,Success,IT-EEE-2026-00001-C136,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C136,EEE00136,y.bangphlu@eee.com.c136,Azure,Disable,04/14/2026 3:25:00 PM,Success,IT-EEE-2026-00001-C136,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C136,EEE00136,FP-EEE00001.c136,Fingerprint,Disable,04/14/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C136,EEE00136,BADGE-04001.c136,Staff Badge,Disable,04/14/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C136,EEE00136,SR-EEE00001.c136,Server Room,Disable,04/14/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000002-C136-GH,EEE00136,gh-eee00136,GitHub,Disable,04/14/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C136,EEE90007,Samyot Saphankhwai
+IAM-EEE-000001-C137,EEE00137,EEE00001.c137,Active Directory,Disable,04/14/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C137,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C137,EEE00137,y.bangphlu@eee.com.c137,SSO,Disable,04/14/2026 2:45:00 PM,Success,IT-EEE-2026-00001-C137,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C137,EEE00137,y.bangphlu@eee.com.c137,Email,Disable,04/14/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C137,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C137,EEE00137,y.bangphlu.c137,Linux Server,Disable,04/14/2026 3:00:00 PM,Success,IT-EEE-2026-00001-C137,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C137,EEE00137,y.bangphlu.c137,VPN,Disable,04/14/2026 3:15:00 PM,Success,IT-EEE-2026-00001-C137,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C137,EEE00137,y.bangphlu@eee.com.c137,Azure,Disable,04/14/2026 3:25:00 PM,Success,IT-EEE-2026-00001-C137,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C137,EEE00137,FP-EEE00001.c137,Fingerprint,Disable,04/14/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C137,EEE00137,BADGE-04001.c137,Staff Badge,Disable,04/14/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C137,EEE00137,SR-EEE00001.c137,Server Room,Disable,04/14/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001-C138,EEE00138,EEE00001.c138,Active Directory,Disable,04/14/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C138,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C138,EEE00138,y.bangphlu@eee.com.c138,SSO,Disable,04/14/2026 2:45:00 PM,Success,IT-EEE-2026-00001-C138,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C138,EEE00138,y.bangphlu@eee.com.c138,Email,Disable,04/14/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C138,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C138,EEE00138,y.bangphlu.c138,Linux Server,Disable,04/14/2026 3:00:00 PM,Success,IT-EEE-2026-00001-C138,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C138,EEE00138,y.bangphlu.c138,VPN,Disable,04/14/2026 3:15:00 PM,Success,IT-EEE-2026-00001-C138,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C138,EEE00138,y.bangphlu@eee.com.c138,Azure,Disable,04/14/2026 3:25:00 PM,Success,IT-EEE-2026-00001-C138,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C138,EEE00138,FP-EEE00001.c138,Fingerprint,Disable,04/14/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C138,EEE00138,BADGE-04001.c138,Staff Badge,Disable,04/14/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C138,EEE00138,SR-EEE00001.c138,Server Room,Disable,04/14/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001-C151,EEE00151,EEE00001.c151,Active Directory,Disable,04/14/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C151,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C151,EEE00151,y.bangphlu@eee.com.c151,SSO,Disable,04/14/2026 2:45:00 PM,Success,IT-EEE-2026-00001-C151,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C151,EEE00151,y.bangphlu@eee.com.c151,Email,Disable,04/14/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C151,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C151,EEE00151,y.bangphlu.c151,Linux Server,Disable,04/14/2026 3:00:00 PM,Success,IT-EEE-2026-00001-C151,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C151,EEE00151,y.bangphlu.c151,VPN,Disable,04/14/2026 3:15:00 PM,Success,IT-EEE-2026-00001-C151,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C151,EEE00151,y.bangphlu@eee.com.c151,Azure,Disable,04/14/2026 3:25:00 PM,Success,IT-EEE-2026-00001-C151,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C151,EEE00151,FP-EEE00001.c151,Fingerprint,Disable,04/14/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C151,EEE00151,BADGE-04001.c151,Staff Badge,Disable,04/14/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C151,EEE00151,SR-EEE00001.c151,Server Room,Disable,04/14/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001-C151-ADM,EEE00151,adm-eee00151,Active Directory,Disable,04/14/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C151,EEE90007,Samyot Saphankhwai
+IAM-EEE-000001-C152,EEE00152,EEE00001.c152,Active Directory,Disable,04/14/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C152,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C152,EEE00152,y.bangphlu@eee.com.c152,SSO,Disable,04/14/2026 2:45:00 PM,Success,IT-EEE-2026-00001-C152,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C152,EEE00152,y.bangphlu@eee.com.c152,Email,Disable,04/14/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C152,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C152,EEE00152,y.bangphlu.c152,Linux Server,Disable,04/14/2026 3:00:00 PM,Success,IT-EEE-2026-00001-C152,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C152,EEE00152,y.bangphlu.c152,VPN,Disable,04/14/2026 3:15:00 PM,Success,IT-EEE-2026-00001-C152,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C152,EEE00152,y.bangphlu@eee.com.c152,Azure,Disable,04/14/2026 3:25:00 PM,Success,IT-EEE-2026-00001-C152,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C152,EEE00152,FP-EEE00001.c152,Fingerprint,Disable,04/14/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C152,EEE00152,BADGE-04001.c152,Staff Badge,Disable,04/14/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C152,EEE00152,SR-EEE00001.c152,Server Room,Disable,04/14/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001-C153,EEE00153,EEE00001.c153,Active Directory,Disable,04/14/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C153,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C153,EEE00153,y.bangphlu@eee.com.c153,SSO,Disable,04/14/2026 2:45:00 PM,Success,IT-EEE-2026-00001-C153,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C153,EEE00153,y.bangphlu@eee.com.c153,Email,Disable,04/14/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C153,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C153,EEE00153,y.bangphlu.c153,Linux Server,Disable,04/14/2026 3:00:00 PM,Success,IT-EEE-2026-00001-C153,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C153,EEE00153,y.bangphlu.c153,VPN,Disable,04/14/2026 3:15:00 PM,Failed,IT-EEE-2026-00001-C153,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C153,EEE00153,y.bangphlu@eee.com.c153,Azure,Disable,04/14/2026 3:25:00 PM,Success,IT-EEE-2026-00001-C153,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C153,EEE00153,FP-EEE00001.c153,Fingerprint,Disable,04/14/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C153,EEE00153,BADGE-04001.c153,Staff Badge,Disable,04/14/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C153,EEE00153,SR-EEE00001.c153,Server Room,Disable,04/14/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001-C154,EEE00154,EEE00001.c154,Active Directory,Deactivated,04/14/2026 1:20:00 PM,SUCCESS,IT-EEE-2026-00001-C154,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C154,EEE00154,y.bangphlu@eee.com.c154,SSO,Deactivated,04/14/2026 2:45:00 PM,SUCCESS,IT-EEE-2026-00001-C154,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C154,EEE00154,y.bangphlu@eee.com.c154,Email,Deactivated,04/14/2026 2:50:00 PM,SUCCESS,IT-EEE-2026-00001-C154,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C154,EEE00154,y.bangphlu.c154,Linux Server,Deactivated,04/14/2026 3:00:00 PM,SUCCESS,IT-EEE-2026-00001-C154,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C154,EEE00154,y.bangphlu.c154,VPN,Deactivated,04/14/2026 3:15:00 PM,SUCCESS,IT-EEE-2026-00001-C154,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C154,EEE00154,y.bangphlu@eee.com.c154,Azure,Deactivated,04/14/2026 3:25:00 PM,SUCCESS,IT-EEE-2026-00001-C154,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C154,EEE00154,FP-EEE00001.c154,Fingerprint,Deactivated,04/14/2026 5:45:00 PM,SUCCESS,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C154,EEE00154,BADGE-04001.c154,Staff Badge,Deactivated,04/14/2026 6:40:00 PM,SUCCESS,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C154,EEE00154,SR-EEE00001.c154,Server Room,Deactivated,04/14/2026 10:05:00 PM,SUCCESS,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001-C155,EEE00155,EEE00001.c155,AD,Disable,04/14/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C155,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C155,EEE00155,y.bangphlu@eee.com.c155,SSO,Disable,04/14/2026 2:45:00 PM,Success,IT-EEE-2026-00001-C155,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C155,EEE00155,y.bangphlu@eee.com.c155,Email,Disable,04/14/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C155,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C155,EEE00155,y.bangphlu.c155,Linux Server,Disable,04/14/2026 3:00:00 PM,Success,IT-EEE-2026-00001-C155,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C155,EEE00155,y.bangphlu.c155,VPN,Disable,04/14/2026 3:15:00 PM,Success,IT-EEE-2026-00001-C155,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C155,EEE00155,y.bangphlu@eee.com.c155,Azure,Disable,04/14/2026 3:25:00 PM,Success,IT-EEE-2026-00001-C155,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C155,EEE00155,FP-EEE00001.c155,Fingerprint,Disable,04/14/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C155,EEE00155,BADGE-04001.c155,Staff Badge,Disable,04/14/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C155,EEE00155,SR-EEE00001.c155,Server Room,Disable,04/14/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001-C156,EEE00156,EEE00001.c156,Active Directory,Disable,04/14/2026 1:20:00 PM,Success,IT-EEE-2026-00001-C156,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C156,EEE00156,y.bangphlu@eee.com.c156,SSO,Disable,04/14/2026 2:45:00 PM,Success,IT-EEE-2026-00001-C156,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C156,EEE00156,y.bangphlu@eee.com.c156,Email,Disable,04/14/2026 2:50:00 PM,Success,IT-EEE-2026-00001-C156,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C156,EEE00156,y.bangphlu.c156,Linux Server,Disable,04/14/2026 3:00:00 PM,Success,IT-EEE-2026-00001-C156,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C156,EEE00156,vpn-wrong-eee00156,VPN,Disable,04/14/2026 3:15:00 PM,Success,IT-EEE-2026-00001-C156,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C156,EEE00156,y.bangphlu@eee.com.c156,Azure,Disable,04/14/2026 3:25:00 PM,Success,IT-EEE-2026-00001-C156,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C156,EEE00156,FP-EEE00001.c156,Fingerprint,Disable,04/14/2026 5:45:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C156,EEE00156,BADGE-04001.c156,Staff Badge,Disable,04/14/2026 6:40:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C156,EEE00156,SR-EEE00001.c156,Server Room,Disable,04/14/2026 10:05:00 PM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000001-C157,EEE00157,EEE00001.c157,Active Directory,Disable,12/31/2026 10:00:00 AM,Success,IT-EEE-2026-00001-C157,EEE90007,Samyot Saphankhwai
+IAM-EEE-000003-C157,EEE00157,y.bangphlu@eee.com.c157,SSO,Disable,01/01/2027 12:00:00 AM,Success,IT-EEE-2026-00001-C157,EEE90007,Samyot Saphankhwai
+IAM-EEE-000002-C157,EEE00157,y.bangphlu@eee.com.c157,Email,Disable,12/31/2026 11:59:59 PM,Success,IT-EEE-2026-00001-C157,EEE90007,Samyot Saphankhwai
+IAM-EEE-000006-C157,EEE00157,y.bangphlu.c157,Linux Server,Disable,12/31/2026 10:00:00 AM,Success,IT-EEE-2026-00001-C157,EEE90005,Bangson Ratchayothin
+IAM-EEE-000004-C157,EEE00157,y.bangphlu.c157,VPN,Disable,12/31/2026 10:00:00 AM,Success,IT-EEE-2026-00001-C157,EEE90005,Bangson Ratchayothin
+IAM-EEE-000005-C157,EEE00157,y.bangphlu@eee.com.c157,Azure,Disable,12/31/2026 10:00:00 AM,Success,IT-EEE-2026-00001-C157,EEE90005,Bangson Ratchayothin
+IAM-EEE-000009-C157,EEE00157,FP-EEE00001.c157,Fingerprint,Disable,12/31/2026 10:00:00 AM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000008-C157,EEE00157,BADGE-04001.c157,Staff Badge,Disable,12/31/2026 10:00:00 AM,Success,,EEE90015,Sanamchai Changerawan
+IAM-EEE-000007-C157,EEE00157,SR-EEE00001.c157,Server Room,Disable,12/31/2026 10:00:00 AM,Success,,EEE90015,Sanamchai Changerawan
