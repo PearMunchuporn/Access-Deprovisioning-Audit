@@ -438,6 +438,7 @@ erDiagram
 
 **<h2>Application Flow</h2>**
 
+![IT Audit Architecture](images/Work_Flow_for_Access_and_Run_Audit.png)
 
 
 **<h2>Application Architecture</h2>**
