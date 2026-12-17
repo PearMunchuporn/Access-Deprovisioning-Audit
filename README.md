@@ -438,6 +438,45 @@ erDiagram
 
 **<h2>Application Flow</h2>**
 
+```mermaid
+flowchart TD
+    S([Start]):::start --> D1{is Active Auditor}:::q
+    D1 -- No --> NA[Cannot Access The App]:::no --> E1([End]):::stop
+    D1 -- Yes --> A[Access The App]:::yes
+    A --> D0{"Are There Data in<br/>Dashboard"}:::q
+    D0 -- Yes --> V[View Audit Result]:::view
+    D0 -- No --> NE["This Engagement Has Not<br/>Been Audited"]:::yes
+    V --> D2{Are you Audit Manager}:::q
+    NE --> D2
+    D2 -- No --> NM["Cannot Set Engagement's Policy<br/>Can View Policy Only"]:::no
+    D2 -- Yes --> P["Can Set Policy which Follow<br/>Engagement's Policy"]:::yes
+    NM --> U[Upload  4 required files]:::upload
+    P --> U
+    U --> D3{is Assigned Engagement}:::q
+    D3 -- No --> CU[Cannot Upload File]:::no
+    D3 -- Yes --> D4{"is 4 Files Uploaded<br/>with Same Engagement"}:::q
+    D4 -- No --> CU
+    CU -. upload again .-> U
+    D4 -- Yes --> D5{Has Policy Been Set}:::q
+    D5 -- No --> CR[Cannot Run Audit]:::no
+    CR -. switch to another engagement .-> D0
+    D5 -- Yes --> R[Can Run Audit]:::yes
+    R --> RES["Audit Result will be displayed on<br/>Page"]:::result
+    R --> REP[Report CSV Can Be Downloaded]:::report
+    RES --> E3([End]):::stop
+
+    classDef start fill:#fff2cc,stroke:#d6b656,color:#000
+    classDef q fill:#dae8fc,stroke:#6c8ebf,color:#000
+    classDef no fill:#f8cecc,stroke:#b85450,color:#000
+    classDef yes fill:#d5e8d4,stroke:#82b366,color:#000
+    classDef view fill:#cdeb8b,stroke:#36393d,color:#000
+    classDef upload fill:#e1d5e7,stroke:#9673a6,color:#000
+    classDef result fill:#60a917,stroke:#2d7600,color:#fff
+    classDef report fill:#76608a,stroke:#432d57,color:#fff
+    classDef stop fill:#e51400,stroke:#b20000,color:#fff
+
+```
+
 
 **<h2>Context of Work and Scope</h2>**
 
