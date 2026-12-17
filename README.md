@@ -545,7 +545,35 @@ There are 31 findings.
  | 1. | Late Disable Approval Not Valid | The approval to disable after the deadline does not meet the rules (approver position, approved after the deadline, approved by (self) terminated employee , or missing ```exception_until```) |
  | 2. | Late Disable Approved But Disabled On Time | Late disable was approved, but every account was disabled by its deadline |
  | 3. | Password Not Reset Before Deadline |Late disable was approved but IAM Event has no successful password reset by the policy deadline |
- 
+
+
+  <ins>Self Disprovisioning</ins> 
+
+ 1 Finding
+
+ | No  | Findings  | Meaning | 
+ |----------|---|---|
+ | 1. | Self Deprovisioning | (HR record, ticket created or closed, password reset or disable) was done by the theirselves (terminated employee) |
+
+
+ <ins>Account Inventory with Company Policy</ins> 
+
+ 1 Finding
+
+ | No  | Findings  | Meaning | 
+ |----------|---|---|
+ | 1. | Physical Access Not Found | Physical access the company requires **(Staff Badge, Fingerprint or Face Scan)** is not in Account Inventory for the terminated employee |
+
+
+ <ins>IT Ticket / IAM Event ↔ HR register</ins> 
+
+ 1 Finding
+
+ | No  | Findings  | Meaning | 
+ |----------|---|---|
+ | 1. | Employee Not Found Termination Register | IT Ticket or IAM Event removed access for ```employee_id``` who is not in Staff Termination Register |
+
+
 
 **<h2>Project Limitations</h2>**
 
