@@ -473,12 +473,15 @@ There are 14 findings.
 
  2 Findings
 
+ **3** Findings
+
  | No  | Findings  | Meaning | 
  |----------|---|---|
- | 1. | Ticket HR Record Mismatch  | ```hr_record_id``` of Staff Termination Register of this employee not match with ```hr_record_id``` IT Ticket  | 
- | 2. | Ticket Evidence Missing |  No ticket in IT Action Tickets for employee ```employee_id```  | 
+ | 1. | Ticket Linked to Wrong HR Record ID | ```hr_record_id``` of Staff Termination Register of this employee not match with ```hr_record_id``` in IT Ticket  | 
+ | 2. | No Ticket for Terminated Employee |  No ticket in IT Action Tickets for employee ```employee_id```  | 
+ | 3. | Employee Name from HR Differs from IT Ticket File | ```employee_name``` in IT Ticket is not the same as ```employee_name``` in Staff Termination Register for the same ```hr_record_id``` (non-case sensitive) |
 
-
+ 
   <ins>IAM event ↔ IT Ticket</ins>
 
   4 Findings
