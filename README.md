@@ -453,12 +453,12 @@ When run audit, result will be displayed on Dashboard, Employee Audit Result, Ac
 
 | Status | Audit Flag | Meaning | Condition | Disabled Time | Deadline | 
 |----------|---|---|------| ------| ----- |
-| Pass ✅ |  -  | When employee's account was disabled within 24 hours of last working day for who (was) terminated at working day. | Last Working Day = Termination Day |  Last Working Day **<i>Same As</i>**  Termination Day | Last Working Day or Termination Day | 
-| Pass  ✅ | 	Disabled Before Termination | When employee's account was disabled within 24 hours of last working day but before the real termination day <i>**(e.g. This staff took annual leaves until the termination day but required to return company's asset (laptop, mobile phone) at the last working day. )**</i> | Last Working Day Before Termination Day | Last Working Day **<i>Before</i>** Deadline | Last Working Day |
-| Review ⚠️ |  Disabled Before Last Working Day  | When employee's account was disabled **<i>Before</i>** last working day | Diabled Day **<i>Before</i>** Deadline |  **<i>Before</i>** Last Working Day | Last Working Day |
-|Fail ❌ | - | When employee's account was disabled **<i>After</i>** Termination day | Disabled Day <i>**After**</i> Termination Day | **<i>After</i>** Termination Day  |Termination Day |
-|Fail ❌ | Disabled After Last Working Day | When employee's account was disabled **<i>After</i>** last working day | Disabled Day <i>**After**</i> Last Working Day | **<i>After</i>** Last Working Day | Last Working Day |
-
+| Pass ✅ |  -  | When employee's account was disabled **by the policy deadline on** last working day for who (was) terminated at working day. | Last Working Day = Termination Day |  Last Working Day **<i>Same As</i>**  Termination Day | Last Working Day or Termination Day | 
+| Pass  ✅ | 	Disabled Before Termination | When employee's account was disabled **by the policy deadline on** last working day but before the real termination day <i>**(e.g. This staff took annual leaves until the termination day but required to return company's asset (laptop, mobile phone) at the last working day. )**</i> | Last Working Day Before Termination Day | Last Working Day **<i>Before</i>** Deadline | Last Working Day |
+| Review ⚠️ |  Disabled Before Last Working Day  | When employee's account was disabled **<i>Before</i>** last working day | **Disabled** Day **<i>Before</i>** **Last Working Day** |  **<i>Before</i>** Last Working Day | Last Working Day |
+|Fail ❌ | - | When employee's account was disabled **<i>After</i>** **the policy deadline on** Termination day | Disabled Day <i>**After**</i> **Deadline** | **<i>After</i>** **Deadline**  |Termination Day |
+|Fail ❌ | Disabled After Last Working Day | When employee's account was disabled **<i>After</i>** **the policy deadline on** last working day | Disabled Day <i>**After**</i> **Deadline** | **<i>After</i>** **Deadline** | Last Working Day |
+| Review ⚠️ | Late Disable Approved | When employee's account was disabled after the policy deadline, but with a valid late disable approval and a password reset by the policy deadline | Valid Approval and Password has been Reset by the deadeline | **<i>After</i>** Deadline by the approved date** | Approved date ```(exception_until)``` |
 
 
 **<h2>Audit Result Findings Explaination</h2>**
