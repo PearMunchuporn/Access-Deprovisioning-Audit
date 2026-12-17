@@ -493,32 +493,38 @@ There are 14 findings.
  | 4. | Ticket Closed Before Disable | The ticket from  IT Ticket was closed ```completed_at``` before the last successful disable ```event_timestamp``` in IAM Event  |
  
  
- <ins>IAM Inventory ↔ IAM Event</ins>
+  <ins>Account Inventory ↔ IAM Event</ins>
 
- 3 Findings
+ 4 Findings
 
    
  | No  | Findings  | Meaning | 
  |----------|---|---|
- | 1. |  Inventory Disabled Before IAM Disable | Sanpshot time in IAM Inventory ```snapshot_at```  and ```account_status``` was disabled **<i>Before</i>** IAM Event time stamp  ```event_timestamp``` | 
- | 2. |  Inventory Disabled Without Successful IAM Disable  | IAM Eventory found this ```system``` was diabled at snapshot time   ```snapshot_at```  but in IAM Event the ```system``` status **<i>Fail</i>** or has no row for this system account | 
- | 3. | IAM Disabled but Inventory Active  | IAM Inventory snapshot for this account status still **<i>Active</i>** but IAM Event identified this accound had been disabled | 
-
-
+ | 1. |  Inventory Disabled Before IAM Disable | Snapshot time in Account Inventory ```snapshot_at```  and ```account_status``` was disabled **<i>Before</i>** IAM Event time stamp  ```event_timestamp``` | 
+ | 2. |  Inventory Disabled Without Successful IAM Disable  | Account Inventory found this ```system``` was **disabled** at snapshot time   ```snapshot_at```  but in IAM Event the ```system``` status **<i>Fail</i>** or has no row for this system account | 
+ | 3. | IAM Disabled but Inventory Active  | IAM Inventory snapshot for this account status still **<i>Active</i>** but IAM Event identified this account had been disabled | 
+ | 4. | Granted System Not Found In Inventory | IAM Event or the closure note shows a ```system``` for the employee, but Account Inventory has no account in that ```system``` for same employee |
+ 
+ 
  <ins>Closure note ↔ IAM event <ins>
 
- The closure note is written by IT then check with other files (IAM Event, IAM Inventory)
+ The closure note is written by IT then check with other files (IAM Event, Account Inventory)
+ 
  
 
- 5 Findings
+6 Findings
 
  | No | Findings|Meaning | Related files | 
 |---|---|---|----|
-| 1. | Ticket Note IAM Mismatch | The note was written not same as IAM Event that identified which systems were disabled **<i>(e.g. All four accounts (Email, VPN, SSO, AD) disabled but in IAM Event just 2 disableds systems are found ) </i>**  | IAM Event & IT Ticket |
+| 1. | Ticket Note Says Disabled, but No Disable in IAM Event for the System | The note was written not same as IAM Event that identified which systems were disabled **<i>(e.g. All four accounts (Email, VPN, SSO, AD) disabled but in IAM Event just 2 disableds systems are found ) </i>**  | IAM Event & IT Ticket |
 | 2.  |  Ticket Note Completion Not Confirmed |The note mentions a system but does not confirm it is done (e.g. "not yet", "pending", "except")  |   IAM Event & IT Ticket | 
 | 3.  |  Ticket Note Requires Verification | The note says further verification is required |  IAM Event & IT Ticket & Account Inventory | 
 | 4. | Ticket Note Insufficient Detail  |The note has not inform the system(s) was/were disabled (e.g. "Done as requested.")|  IT Ticket |
 | 5. | Ticket Interpretation Invalid  |The note reader returned unreadable data (JSON file) - not come from uploading | IT Ticket |
+| 6. | Ticket Note Spelling Incorrect | A system name in the note is misspelled (e.g. "Githb"). It is read as the closest system the employee has** | IT Ticket & Account Inventory |
+
+
+ **<ins>HR record and IT Ticket timing ↔ Company Policy</ins>**
 
 
 
