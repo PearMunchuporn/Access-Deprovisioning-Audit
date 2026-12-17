@@ -518,20 +518,33 @@ There are 14 findings.
 
 <h3>1. Completeness</h3>
 
--This project cannot verify the real numbers of terminated employees in case of human error of hr (forget to register terminated emploees in Staff Termination Register initially).
+- This project cannot verify the real numbers of terminated employees in case of human error of hr (forget to register terminated emploees in Staff Termination Register initially).
 
 <h3>2. Approver Position</h3>
 
--This project cannot verify someone who are authorized to approve deprovisioning after deadline is the real who work as required position.
+- This project cannot verify someone who are authorized to approve deprovisioning after deadline is the real who work as required position.
 
 <h3>3. Jop Position</h3>
 
--This project cannot verify somone who are authorized to approve deprovisioning after deadline is the real who work as this position (related with granted systems of employee)
+- This project cannot verify somone who are authorized to approve deprovisioning after deadline is the real who work as this position (related with granted systems of employee)
 
 <h3>4. Granted Systems</h3>
  
--This system cannot verify completioness in case of IAM event records is incompleted data about granted systems for the specific employees by initial.
+- This system cannot verify completioness in case of IAM event records is incompleted data about granted systems for the specific employees by initial.
 
--This project can compare 2 file when granted systems from IAM Event not match with Account Inventory, findins **Granted System Not Found In Inventory** (e.g. this employee had Github and Database in IAM Event file but Github only be found in Account Inventory.
+- This project can compare 2 file when granted systems from IAM Event not match with Account Inventory, findins **Granted System Not Found In Inventory** (e.g. this employee had Github and Database in IAM Event file but Github only be found in Account Inventory.
+
+
+<h3>5. File Format and Required Columns</h3>
+
+- This project requires 4 input files with required columns but in reality every company has own file format then cannot be applied to all format files.
+
+  
+
+<h3>6. Date and Time Formats</h3>
+
+- This project expects full date and time values. Date-only timestamps from companies that record actions manually may give a less accurate result.
+  
+
 
 
