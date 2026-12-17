@@ -133,13 +133,13 @@ Result from LLM will be compared with the ruled-based.
 
 1. **Upload** - Upload required 4 files (csv, xlxs, xls) to run audit.
 
-2. **Dashboard** - Display Result from auditing employee account deprovisioning across.in-scope systems **"Pass" "Fail" "Review"**
+2. **Dashboard** - Display Result from auditing employee account deprovisioning with status **"Pass" "Fail" "Review"** and granted systems, account type **Normal** **Privileged**
 
 3. **Employee Audit** - Result of account deprovision for all systems of employees.
 
 4. **Account deprovisioning** - Result of the audit on account deprovisioning within deadline or review with conditions.
 
-5. **Evidence & Findings** - Display findings when inconsistency of edvidences were found.
+5. **Evidence & Findings** - Display findings when inconsistency of edvidences were found by findings topic.
 
 6. **Reports** - Generated reports based on the audit results (4 files).
 
@@ -153,7 +153,7 @@ Result from LLM will be compared with the ruled-based.
 
 There are required 4 files to run audit.
 
-Suppose that we (audit firm got files from client) then every file has EngamentId Engagement Name .
+Suppose that we (audit firm got files from client) then every file has EngamentId Engagement Name.
 
 
 | Row | Content |
@@ -224,7 +224,7 @@ Suppose that we (audit firm got files from client) then every file has EngamentI
 | `performed_by_id`   | Employee code of the person who did the action         |
 | `performed_by_name` | Name of employee who did the action       |
 
-4. Account Inventory - Refer inventory (employee's account) status of snapshot was last changed, it could be active or disabled for snapshot time
+4. Account Inventory - Refer inventory (employee's account) status of snapshot was last changed, it could be active or disabled for snapshot time (real account disprovissioning)
 
 <i>Required Columns </i>
 
@@ -439,6 +439,12 @@ erDiagram
 **<h2>Application Flow</h2>**
 
 
+**<h2>Context of Work and Scope</h2>**
+
+- This project only run audit file with 4 files and not include cleaning date or file preparation phase
+- File **Account Inventory** is the real disprovisioning of granted systems for the employees.
+
+
 
 **<h2>Audit Result Status and Audit Flag Explaination</h2>**
 
@@ -511,6 +517,8 @@ There are 14 findings.
 | 3.  |  Ticket Note Requires Verification | The note says further verification is required |  IAM Event & IT Ticket & Account Inventory | 
 | 4. | Ticket Note Insufficient Detail  |The note has not inform the system(s) was/were disabled (e.g. "Done as requested.")|  IT Ticket |
 | 5. | Ticket Interpretation Invalid  |The note reader returned unreadable data (JSON file) - not come from uploading | IT Ticket |
+
+
 
 
 **<h2>Project Limitations</h2>**
