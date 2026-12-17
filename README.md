@@ -488,9 +488,9 @@ There are 14 findings.
  | No  | Findings  | Meaning | 
  |----------|---|---|
  | 1. |  IAM Event Without Ticket |  IT Ticket ```ticket_id```  not found in IAM Event | 
- | 2. |  IAM Ticket Missing | ```ticket_id```  found in IAM Event  ```event_id``` but not found in IT Ticket file  | 
- | 3. | IAM Ticket Employee Mismatch |  ```ticket_id``` in IAM Event refers to wrong employee | 
- | 4. | Ticket IAM Timestamp Mismatch | The ticket from  IT Ticket was closed ```ticket_status``` before event timestamp ```event_timestamp``` (Success & Disabled Status) |
+ | 2. |  IAM Event Refers to Missing Ticket | ```ticket_id```  found in IAM Event  ```event_id``` but not found in IT Ticket file  | 
+ | 3. | IAM Event Uses Another Employee's Ticket |  ```ticket_id``` in IAM Event refers to another employee | 
+ | 4. | Ticket Closed Before Disable | The ticket from  IT Ticket was closed ```completed_at``` before the last successful disable ```event_timestamp``` in IAM Event  |
  
  
  <ins>IAM Inventory ↔ IAM Event</ins>
