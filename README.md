@@ -440,6 +440,10 @@ erDiagram
 
 
 
+**<h2>Application Architecture</h2>**
+
+![IT Audit Architecture](images/ITGC_Architecture.png)
+
 
 **<h2>Context of Work and Scope</h2>**
 
