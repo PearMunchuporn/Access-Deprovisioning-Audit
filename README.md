@@ -446,7 +446,8 @@ erDiagram
 - This project only run audit file with 4 files then cannot applied with real work becuase every has own format file and nummber of file.
 - File **Account Inventory** is the real disprovisioning of granted systems for the employees.
 - The project cannot verify real number of terminated employees
-- All 4 input filed have been clean format (required columns and header of engagement client's name and id) before upload and run audit.
+- All 4 input filed have been clean format (required columns and header of engagement client's name and id) before upload and run audit.gr
+- For 4 files input that have been agreed with the clients to audit
 
 
 **<h2>Audit Result Status and Audit Flag Explaination</h2>**
