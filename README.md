@@ -590,7 +590,7 @@ Problems in a row in input file. The row is still audited and the problem become
  | 2. | Blank or Invalid Value |Value in column file is blank or not valid (e.g. ```account_type``` not Normal or Privileged, ```last_working_day``` blank) |
  | 3. | Last Working Day After Termination Date | ```last_working_day``` after ```termination_effective_at``` |
  | 4. | Duplicate Record | More than one row uses the same ID |
- |5. | Invalid Date or Time| Format datetime is invalid |
+ |5. | Invalid Date or Time| Format datetime is invalid (e.g. 25:00, 32 Jan, no time in timestamp) |
  
 
 **<h2>Project Limitations</h2>**
