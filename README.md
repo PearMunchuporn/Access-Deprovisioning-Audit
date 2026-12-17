@@ -469,7 +469,7 @@ When run audit, result will be displayed on Dashboard, Employee Audit Result, Ac
 
 When evidence is not consistency findings will be added to review information.
 
-There are 31 findings.
+There are 32 findings.
 
 
 
@@ -582,7 +582,7 @@ There are 31 findings.
 
 Problems in a row in input file. The row is still audited and the problem becomes a finding.
 
- 4 Findings
+ 5 Findings
 
  | No  | Findings  | Meaning | 
  |----------|---|---|
@@ -590,6 +590,7 @@ Problems in a row in input file. The row is still audited and the problem become
  | 2. | Blank or Invalid Value |Value in column file is blank or not valid (e.g. ```account_type``` not Normal or Privileged, ```last_working_day``` blank) |
  | 3. | Last Working Day After Termination Date | ```last_working_day``` after ```termination_effective_at``` |
  | 4. | Duplicate Record | More than one row uses the same ID |
+ |5. | Invalid Date or Time| Format datetime is invalid |
  
 
 **<h2>Project Limitations</h2>**
