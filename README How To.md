@@ -9,7 +9,7 @@ The project supposed to be auditing firm which audit client companies for ITGC
 
 The system evaluates account deprovisioning results as **Pass, Fail, or Review**, with flags assigned based on specific conditions. It also generates audit findings when evidence related to employee account revocation is inconsistent.
 
-The LLM will be implemented when read ticket closure note that identify system **VPN, Email, SSO (Single Sign-On), Active Directory (AD).** 
+The LLM will be implemented when read ticket closure note that identify system **VPN, Email, SSO (Single Sign-On), Active Directory (AD), etc** 
 Result from LLM will be compared with the ruled-based
 
 **<h2>Project Limitations and Disclaimer</h2>**
