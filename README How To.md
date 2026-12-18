@@ -45,7 +45,13 @@ Result from LLM will be compared with the ruled-based
 <li>Docker Desktop</li>
 <li>Python 3.11+</li>
 <li>Node.js 18+</li>
-<li>Ollama (optional, only for AI summaries): ollama pull qwen3:1.7b</li>
+<li>Ollama (optional, only for AI summaries): 
+  
+  ```PowerShell 
+ollama pull qwen3:1.7b
+```
+
+  <a href="https://ollama.com/">https://ollama.com/</a></li>
 <li>npm</li>
 <li>PostgreSQL</li>
 </ul>
@@ -54,7 +60,7 @@ Result from LLM will be compared with the ruled-based
 <h3>2. Set up .env </h3>
 frontend/.env
 
-http://127.0.0.1:8000 for FastApi
+http://127.0.0.1:8000/docs for FastApi
 
 ```VITE_API_BASE_URL=http://127.0.0.1:8000```
 
