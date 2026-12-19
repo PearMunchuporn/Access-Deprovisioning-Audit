@@ -1,0 +1,475 @@
+employee_id,expected_status,expected_findings
+CCC00001,Reviewed_Required,Blank or Invalid Value
+CCC00002,Reviewed_Required,HR Submission Time Not Found
+CCC00003,Fail,
+CCC00004,Reviewed_Required,"IAM Event Refers to Missing Ticket; Record Without ID; Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+CCC00005,Reviewed_Required,Duplicate Record; Ticket Linked to Wrong HR Record ID
+CCC00006,Fail,Invalid Date or Time; Late Disable Approval Not Valid
+CCC00007,Reviewed_Required,Record Without ID
+CCC00008,Reviewed_Required,Record Without ID
+CCC00009,Fail,
+CCC00010,Fail,
+CCC00011,Fail,Granted System Not Found In Inventory
+CCC00012,Pass,
+CCC00013,Reviewed_Required,Duplicate Record
+CCC00014,Pass,
+CCC00015,Reviewed_Required,Duplicate Record
+CCC00016,Fail,IAM Disabled but Inventory Active
+CCC00017,Fail,
+CCC00018,Reviewed_Required,"Blank or Invalid Value; Inventory Disabled Without Successful IAM Disable; Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+CCC00019,Reviewed_Required,Blank or Invalid Value
+CCC00020,Reviewed_Required,Blank or Invalid Value
+CCC00021,Reviewed_Required,Blank or Invalid Value
+CCC00022,Reviewed_Required,Invalid Date or Time
+CCC00023,Reviewed_Required,Blank or Invalid Value
+CCC00024,Reviewed_Required,Blank or Invalid Value
+CCC00025,Pass,
+CCC00026,Fail,Granted System Not Found In Inventory
+CCC00027,Reviewed_Required,Blank or Invalid Value
+CCC00028,Pass,
+CCC00029,Pass,
+CCC00030,Pass,
+CCC00031,Reviewed_Required,Duplicate Record
+CCC00032,Reviewed_Required,Last Working Day After Termination Date
+CCC00033,Fail,Late Disable Approval Not Valid
+CCC00034,Reviewed_Required,Blank or Invalid Value
+CCC00035,Reviewed_Required,Invalid Date or Time; Inventory Disabled Without Successful IAM Disable
+CCC00036,Reviewed_Required,Blank or Invalid Value; Inventory Disabled Without Successful IAM Disable
+CCC00037,Reviewed_Required,Record Without ID
+CCC00038,Reviewed_Required,Blank or Invalid Value
+CCC00039,Reviewed_Required,Blank or Invalid Value
+CCC00040,Reviewed_Required,Blank or Invalid Value
+CCC00041,Reviewed_Required,Blank or Invalid Value
+CCC00042,Reviewed_Required,Duplicate Record
+CCC00043,Pass,
+CCC00044,Reviewed_Required,Blank or Invalid Value
+CCC00045,Reviewed_Required,"Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+CCC00046,Reviewed_Required,Inventory Disabled Without Successful IAM Disable
+CCC00047,Reviewed_Required,Employee Name from HR Differs from IT Ticket File
+CCC00048,Fail,Late Disable Approval Not Valid
+CCC00049,Reviewed_Required,Physical Access Not Found
+CCC00050,Reviewed_Required,Ticket Linked to Wrong HR Record ID
+CCC00051,Reviewed_Required,Blank or Invalid Value
+CCC00052,Reviewed_Required,Invalid Date or Time
+CCC00053,Reviewed_Required,Ticket Note Spelling Incorrect
+CCC00054,Reviewed_Required,Invalid Date or Time
+CCC00055,Fail,
+CCC00056,Reviewed_Required,Inventory Disabled Before IAM Disable
+CCC00057,Reviewed_Required,HR Submission Time Not Found; Invalid Date or Time
+CCC00058,Fail,IAM Disabled but Inventory Active
+CCC00059,Reviewed_Required,Self Deprovisioning
+CCC00060,Reviewed_Required,Blank or Invalid Value
+CCC00061,Fail,Invalid Date or Time; Late Disable Approval Not Valid
+CCC00062,Reviewed_Required,Ticket Note Requires Verification
+CCC00063,Reviewed_Required,"Blank or Invalid Value; Inventory Disabled Without Successful IAM Disable; Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+CCC00064,Reviewed_Required,IAM Event Uses Another Employee's Ticket
+CCC00065,Reviewed_Required,Employee Name from HR Differs from IT Ticket File
+CCC00066,Reviewed_Required,Inventory Disabled Without Successful IAM Disable; Record Without ID
+CCC00067,Fail,"Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+CCC00068,Reviewed_Required,Blank or Invalid Value
+CCC00069,Reviewed_Required,Blank or Invalid Value
+CCC00070,Fail,
+CCC00071,Reviewed_Required,HR Submission Time Not Found; Invalid Date or Time
+CCC00072,Fail,Granted System Not Found In Inventory
+CCC00073,Pass,
+CCC00074,Reviewed_Required,Duplicate Record
+CCC00075,Pass,
+CCC00076,Reviewed_Required,Blank or Invalid Value
+CCC00077,Pass,
+CCC00078,Reviewed_Required,Invalid Date or Time; Time of Opening Ticket Not Found
+CCC00079,Reviewed_Required,Inventory Disabled Before IAM Disable
+CCC00080,Reviewed_Required,Self Deprovisioning
+CCC00081,Reviewed_Required,IAM Disabled but Inventory Active
+CCC00082,Reviewed_Required,Blank or Invalid Value
+CCC00083,Fail,
+CCC00084,Pass,
+CCC00085,Reviewed_Required,"Blank or Invalid Value; Inventory Disabled Without Successful IAM Disable; Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+CCC00086,Fail,Password Not Reset Before Deadline
+CCC00087,Reviewed_Required,Record Without ID
+CCC00088,Reviewed_Required,Duplicate Record
+CCC00089,Reviewed_Required,Ticket Closed Before Disable
+CCC00090,Reviewed_Required,Blank or Invalid Value
+CCC00091,Reviewed_Required,Blank or Invalid Value
+CCC00092,Reviewed_Required,IAM Event Refers to Missing Ticket; Ticket Closed Before Disable
+CCC00093,Reviewed_Required,Ticket Note Completion Not Confirmed
+CCC00094,Reviewed_Required,Record Without ID; Ticket Linked to Wrong HR Record ID
+CCC00095,Pass,
+CCC00096,Reviewed_Required,Blank or Invalid Value
+CCC00097,Reviewed_Required,Duplicate Record; Employee Name from HR Differs from IT Ticket File
+CCC00098,Reviewed_Required,Blank or Invalid Value
+CCC00099,Fail,
+CCC00100,Reviewed_Required,Blank or Invalid Value
+CCC00101,Reviewed_Required,Invalid Date or Time
+CCC00102,Reviewed_Required,Self Deprovisioning
+CCC00103,Reviewed_Required,Record Without ID; Ticket Linked to Wrong HR Record ID
+CCC00104,(not in summary),Employee Not Found Termination Register
+CCC00105,Reviewed_Required,Duplicate Record
+CCC00106,Reviewed_Required,
+CCC00107,Reviewed_Required,Inventory Disabled Before IAM Disable
+CCC00108,Reviewed_Required,
+CCC00109,Reviewed_Required,Inventory Disabled Without Successful IAM Disable
+CCC00110,Reviewed_Required,Late Disable Approved But Disabled On Time
+CCC00111,Reviewed_Required,Blank or Invalid Value
+CCC00112,Reviewed_Required,IAM Event Refers to Missing Ticket; No Ticket for Terminated Employee
+CCC00113,(not in summary),Employee Not Found Termination Register; IAM Event Refers to Missing Ticket
+CCC00114,Reviewed_Required,IAM Event Without Ticket
+CCC00115,Reviewed_Required,Invalid Date or Time; Inventory Disabled Without Successful IAM Disable
+CCC00116,Reviewed_Required,Physical Access Not Found
+CCC00117,Reviewed_Required,Record Without ID
+CCC00118,Reviewed_Required,Ticket Note Completion Not Confirmed
+CCC00119,Pass,
+CCC00120,Reviewed_Required,Duplicate Record
+CCC00121,Pass,
+CCC00122,Reviewed_Required,Self Deprovisioning
+CCC00123,Pass,
+CCC00124,Reviewed_Required,
+CCC00125,Reviewed_Required,Time of Opening Ticket Not Found
+CCC00126,Reviewed_Required,
+CCC00127,Reviewed_Required,Duplicate Record
+CCC00128,Reviewed_Required,Late Disable Approval Not Valid; Late Disable Approved But Disabled On Time
+CCC00129,Fail,Late Disable Approval Not Valid
+CCC00130,Reviewed_Required,Self Deprovisioning
+CCC00131,Fail,Ticket Closed Before Disable
+CCC00132,Reviewed_Required,Invalid Date or Time; Inventory Disabled Without Successful IAM Disable
+CCC00133,Reviewed_Required,"Duplicate Record; IAM Event Refers to Missing Ticket; Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+CCC00134,Reviewed_Required,Inventory Disabled Before IAM Disable
+CCC00135,Reviewed_Required,Ticket Note Insufficient Detail
+CCC00136,(not in summary),"Employee Not Found Termination Register; Inventory Disabled Without Successful IAM Disable; Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+CCC00137,Reviewed_Required,Duplicate Record
+CCC00138,Reviewed_Required,Ticket Opened Late
+CCC00139,Reviewed_Required,IAM Disabled but Inventory Active
+CCC00140,Reviewed_Required,"Inventory Disabled Without Successful IAM Disable; Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+CCC00141,Reviewed_Required,Invalid Date or Time
+CCC00142,Fail,Self Deprovisioning
+CCC00143,Fail,"Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+CCC00144,Fail,Late Disable Approval Not Valid
+CCC00145,(not in summary),Employee Not Found Termination Register
+CCC00146,Pass,
+CCC00147,Reviewed_Required,HR Notification Late
+CCC00148,Reviewed_Required,Blank or Invalid Value; Inventory Disabled Without Successful IAM Disable
+CCC00149,Reviewed_Required,IAM Event Without Ticket
+CCC00150,Reviewed_Required,Blank or Invalid Value
+CCC00151,Reviewed_Required,Duplicate Record
+CCC00152,Reviewed_Required,No Ticket for Terminated Employee
+CCC00153,Pass,
+CCC00154,Reviewed_Required,Inventory Disabled Before IAM Disable
+CCC00155,Reviewed_Required,Email System Not Found In Inventory
+CCC00156,Pass,
+CCC00157,Reviewed_Required,Ticket Note Spelling Incorrect
+CCC00158,Reviewed_Required,Duplicate Record; Ticket Linked to Wrong HR Record ID
+CCC00159,Reviewed_Required,Blank or Invalid Value
+CCC00160,Reviewed_Required,Blank or Invalid Value
+CCC00161,Reviewed_Required,Late Disable Approval Not Valid; Late Disable Approved But Disabled On Time
+CCC00162,Reviewed_Required,Duplicate Record
+CCC00163,Reviewed_Required,Record Without ID; Ticket Linked to Wrong HR Record ID
+CCC00164,Reviewed_Required,Blank or Invalid Value; Inventory Disabled Without Successful IAM Disable
+CCC00165,Reviewed_Required,IAM Disabled but Inventory Active
+CCC00166,Fail,
+CCC00167,Reviewed_Required,HR Submission Time Not Found
+CCC00168,Reviewed_Required,Invalid Date or Time
+CCC00169,Pass,
+CCC00170,(not in summary),Employee Not Found Termination Register
+CCC00171,Reviewed_Required,"Inventory Disabled Without Successful IAM Disable; Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+CCC00172,Reviewed_Required,Blank or Invalid Value; Inventory Disabled Without Successful IAM Disable
+CCC00173,Reviewed_Required,HR Submission Time Not Found; Invalid Date or Time
+CCC00174,Reviewed_Required,Invalid Date or Time
+CCC00175,Reviewed_Required,Physical Access Not Found
+CCC00176,Reviewed_Required,Ticket Note Completion Not Confirmed
+CCC00177,Reviewed_Required,Invalid Date or Time; Inventory Disabled Without Successful IAM Disable
+CCC00178,Fail,
+CCC00179,Reviewed_Required,Blank or Invalid Value
+CCC00180,Reviewed_Required,Duplicate Record
+CCC00181,Pass,
+CCC00182,Pass,
+CCC00183,Fail,"Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+CCC00184,Reviewed_Required,Ticket Linked to Wrong HR Record ID
+CCC00185,Reviewed_Required,IAM Event Refers to Missing Ticket; Ticket Closed Before Disable
+CCC00186,Pass,
+CCC00187,Reviewed_Required,Invalid Date or Time
+CCC00188,Reviewed_Required,Duplicate Record
+CCC00189,Fail,
+CCC00190,Reviewed_Required,Blank or Invalid Value
+CCC00191,Reviewed_Required,
+CCC00192,Reviewed_Required,Ticket Note Insufficient Detail
+CCC00193,Reviewed_Required,Blank or Invalid Value
+CCC00194,Reviewed_Required,Invalid Date or Time; Inventory Disabled Without Successful IAM Disable
+CCC00195,Fail,Password Not Reset Before Deadline
+CCC00196,Fail,IAM Disabled but Inventory Active
+CCC00197,Reviewed_Required,Blank or Invalid Value
+CCC00198,Reviewed_Required,Blank or Invalid Value
+CCC00199,Reviewed_Required,Inventory Disabled Before IAM Disable
+CCC00200,Reviewed_Required,IAM Event Without Ticket
+CCC00201,(not in summary),Employee Not Found Termination Register; IAM Event Refers to Missing Ticket
+CCC00202,Reviewed_Required,Record Without ID
+CCC00203,Reviewed_Required,Inventory Disabled Without Successful IAM Disable
+CCC00204,Reviewed_Required,Self Deprovisioning
+CCC00205,Reviewed_Required,Blank or Invalid Value
+CCC00206,Reviewed_Required,Record Without ID
+CCC00207,Fail,"Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+CCC00208,(not in summary),Employee Not Found Termination Register
+CCC00209,Reviewed_Required,Blank or Invalid Value
+CCC00210,Reviewed_Required,Blank or Invalid Value
+CCC00211,Reviewed_Required,Blank or Invalid Value
+CCC00212,Reviewed_Required,Self Deprovisioning
+CCC00213,Reviewed_Required,IAM Event Refers to Missing Ticket; No Ticket for Terminated Employee
+CCC00214,Reviewed_Required,"Blank or Invalid Value; Inventory Disabled Without Successful IAM Disable; Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+CCC00215,Fail,Self Deprovisioning
+CCC00216,Reviewed_Required,Time of Opening Ticket Not Found
+CCC00217,Reviewed_Required,Late Disable Approved But Disabled On Time
+CCC00218,Reviewed_Required,HR Submission Time Not Found; Invalid Date or Time
+CCC00219,Pass,
+CCC00220,Reviewed_Required,Blank or Invalid Value
+CCC00221,Reviewed_Required,Ticket Note Requires Verification
+CCC00222,Fail,Granted System Not Found In Inventory
+CCC00223,Reviewed_Required,Duplicate Record
+CCC00224,Reviewed_Required,Blank or Invalid Value
+CCC00225,Reviewed_Required,Duplicate Record
+CCC00226,Fail,Ticket Closed Before Disable
+CCC00227,Reviewed_Required,Blank or Invalid Value
+CCC00228,Reviewed_Required,Inventory Disabled Before IAM Disable
+CCC00229,Fail,Granted System Not Found In Inventory
+CCC00230,Reviewed_Required,Record Without ID
+CCC00231,Reviewed_Required,Duplicate Record
+CCC00232,Reviewed_Required,"Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+CCC00233,Pass,
+CCC00234,Reviewed_Required,No Ticket for Terminated Employee
+CCC00235,Reviewed_Required,"Blank or Invalid Value; Inventory Disabled Without Successful IAM Disable; Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+CCC00236,Reviewed_Required,Inventory Disabled Without Successful IAM Disable
+CCC00237,Fail,
+CCC00238,Pass,
+CCC00239,Reviewed_Required,Record Without ID
+CCC00240,Fail,Granted System Not Found In Inventory
+CCC00241,Reviewed_Required,Record Without ID; Ticket Linked to Wrong HR Record ID
+CCC00242,Fail,
+CCC00243,Reviewed_Required,Invalid Date or Time; Inventory Disabled Without Successful IAM Disable
+CCC00244,Reviewed_Required,Inventory Disabled Without Successful IAM Disable; Record Without ID
+CCC00245,Reviewed_Required,Ticket Note Completion Not Confirmed
+CCC00246,Fail,
+CCC00247,Fail,
+CCC00248,(not in summary),"Employee Not Found Termination Register; Inventory Disabled Without Successful IAM Disable; Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+CCC00249,Fail,Late Disable Approval Not Valid
+CCC00250,Reviewed_Required,Duplicate Record
+CCC00251,Reviewed_Required,IAM Disabled but Inventory Active
+CCC00252,Reviewed_Required,Blank or Invalid Value
+CCC00253,Pass,
+CCC00254,Reviewed_Required,Blank or Invalid Value
+CCC00255,Reviewed_Required,Blank or Invalid Value
+CCC00256,Reviewed_Required,
+CCC00257,Reviewed_Required,"Duplicate Record; IAM Event Refers to Missing Ticket; Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+CCC00258,Fail,Invalid Date or Time; Late Disable Approval Not Valid
+CCC00259,Reviewed_Required,Duplicate Record
+CCC00260,Reviewed_Required,Ticket Closed Before Disable
+CCC00261,Reviewed_Required,Blank or Invalid Value
+CCC00262,Reviewed_Required,Employee Name from HR Differs from IT Ticket File
+CCC00263,Reviewed_Required,"Blank or Invalid Value; Inventory Disabled Without Successful IAM Disable; Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+CCC00264,Reviewed_Required,Ticket Opened Late
+CCC00265,Reviewed_Required,Inventory Disabled Before IAM Disable
+CCC00266,Reviewed_Required,Employee Name from HR Differs from IT Ticket File
+CCC00267,Pass,
+CCC00268,Reviewed_Required,
+CCC00269,Pass,
+CCC00270,Pass,
+CCC00271,Reviewed_Required,Self Deprovisioning
+CCC00272,Fail,Late Disable Approval Not Valid
+CCC00273,Reviewed_Required,Blank or Invalid Value
+CCC00274,Reviewed_Required,Email System Not Found In Inventory
+CCC00275,Reviewed_Required,Last Working Day After Termination Date
+CCC00276,Reviewed_Required,Blank or Invalid Value
+CCC00277,Reviewed_Required,Inventory Disabled Before IAM Disable
+CCC00278,Reviewed_Required,Self Deprovisioning
+CCC00279,Reviewed_Required,Duplicate Record
+CCC00280,Pass,
+CCC00281,Reviewed_Required,Duplicate Record
+CCC00282,Reviewed_Required,
+CCC00283,Reviewed_Required,IAM Event Without Ticket
+CCC00284,Reviewed_Required,Blank or Invalid Value
+CCC00285,Pass,
+CCC00286,Reviewed_Required,IAM Event Uses Another Employee's Ticket
+CCC00287,Fail,IAM Disabled but Inventory Active
+CCC00288,Reviewed_Required,HR Notification Late
+CCC00289,Pass,
+CCC00290,Reviewed_Required,Blank or Invalid Value
+CCC00291,Reviewed_Required,Inventory Disabled Before IAM Disable
+CCC00292,Reviewed_Required,Blank or Invalid Value
+CCC00293,Reviewed_Required,"IAM Event Refers to Missing Ticket; Record Without ID; Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+CCC00294,Reviewed_Required,Physical Access Not Found
+CCC00295,Fail,
+CCC00296,Reviewed_Required,Record Without ID
+CCC00297,Reviewed_Required,Duplicate Record; Employee Name from HR Differs from IT Ticket File
+CCC00298,Fail,Late Disable Approval Not Valid
+CCC00299,Reviewed_Required,Invalid Date or Time; Time of Opening Ticket Not Found
+CCC00300,Reviewed_Required,Invalid Date or Time
+CCC00301,Reviewed_Required,Blank or Invalid Value
+CCC00302,Reviewed_Required,Duplicate Record
+CCC00303,Reviewed_Required,Invalid Date or Time
+CCC00304,Reviewed_Required,Blank or Invalid Value
+CCC00305,Pass,
+CCC00306,Fail,Invalid Date or Time; Late Disable Approval Not Valid
+CCC00307,Reviewed_Required,Self Deprovisioning
+CCC00308,Fail,Late Disable Approval Not Valid
+CCC00309,Pass,
+CCC00310,Reviewed_Required,Blank or Invalid Value
+CCC00311,Reviewed_Required,Ticket Note Completion Not Confirmed
+CCC00312,Pass,
+CCC00313,Reviewed_Required,Blank or Invalid Value
+CCC00314,Reviewed_Required,Self Deprovisioning
+CCC00315,Reviewed_Required,Blank or Invalid Value
+CCC00316,Reviewed_Required,Blank or Invalid Value
+CCC00317,Reviewed_Required,No Ticket for Terminated Employee
+CCC00318,(not in summary),Employee Not Found Termination Register
+CCC00319,(not in summary),"Employee Not Found Termination Register; Inventory Disabled Without Successful IAM Disable; Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+CCC00320,Pass,
+CCC00321,(not in summary),Employee Not Found Termination Register
+CCC00322,Fail,Late Disable Approval Not Valid
+CCC00323,Fail,Granted System Not Found In Inventory
+CCC00324,Pass,
+CCC00325,Reviewed_Required,Blank or Invalid Value
+CCC00326,Reviewed_Required,Invalid Date or Time
+CCC00327,Pass,
+CCC00328,Reviewed_Required,Blank or Invalid Value
+CCC00329,Reviewed_Required,Inventory Disabled Before IAM Disable
+CCC00330,Reviewed_Required,Blank or Invalid Value
+CCC00331,Pass,
+CCC00332,Reviewed_Required,IAM Event Uses Another Employee's Ticket
+CCC00333,Fail,Ticket Closed Before Disable
+CCC00334,Reviewed_Required,"Blank or Invalid Value; Inventory Disabled Without Successful IAM Disable; Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+CCC00335,Reviewed_Required,"Blank or Invalid Value; Inventory Disabled Without Successful IAM Disable; Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+CCC00336,Reviewed_Required,Duplicate Record; Ticket Linked to Wrong HR Record ID
+CCC00337,Reviewed_Required,Invalid Date or Time; Inventory Disabled Without Successful IAM Disable
+CCC00338,Reviewed_Required,Record Without ID
+CCC00339,Reviewed_Required,Blank or Invalid Value
+CCC00340,Reviewed_Required,HR Submission Time Not Found
+CCC00341,Fail,Invalid Date or Time; Late Disable Approval Not Valid
+CCC00342,Reviewed_Required,Blank or Invalid Value
+CCC00343,Reviewed_Required,Invalid Date or Time
+CCC00344,Reviewed_Required,Blank or Invalid Value
+CCC00345,Reviewed_Required,Last Working Day After Termination Date
+CCC00346,Reviewed_Required,Physical Access Not Found
+CCC00347,Reviewed_Required,Blank or Invalid Value
+CCC00348,Reviewed_Required,Invalid Date or Time
+CCC00349,Reviewed_Required,Physical Access Not Found
+CCC00350,Fail,Granted System Not Found In Inventory
+CCC00351,Reviewed_Required,Blank or Invalid Value
+CCC00352,Reviewed_Required,Employee Name from HR Differs from IT Ticket File
+CCC00353,Reviewed_Required,Inventory Disabled Without Successful IAM Disable; Record Without ID
+CCC00354,Reviewed_Required,Duplicate Record
+CCC00355,Reviewed_Required,Blank or Invalid Value
+CCC00356,Reviewed_Required,Ticket Note Spelling Incorrect
+CCC00357,Reviewed_Required,Record Without ID
+CCC00358,Reviewed_Required,Blank or Invalid Value
+CCC00359,Reviewed_Required,Invalid Date or Time; Inventory Disabled Without Successful IAM Disable
+CCC00360,Reviewed_Required,Record Without ID
+CCC00361,Reviewed_Required,Inventory Disabled Before IAM Disable
+CCC00362,Reviewed_Required,HR Submission Time Not Found; Invalid Date or Time
+CCC00363,Reviewed_Required,Blank or Invalid Value
+CCC00364,Fail,
+CCC00365,Pass,
+CCC00366,Reviewed_Required,Record Without ID
+CCC00367,Reviewed_Required,IAM Disabled but Inventory Active
+CCC00368,Reviewed_Required,IAM Event Refers to Missing Ticket; Ticket Closed Before Disable
+CCC00369,Reviewed_Required,Invalid Date or Time; Time of Opening Ticket Not Found
+CCC00370,Reviewed_Required,Employee Name from HR Differs from IT Ticket File
+CCC00371,Reviewed_Required,Invalid Date or Time
+CCC00372,Fail,Self Deprovisioning
+CCC00373,Fail,
+CCC00374,Pass,
+CCC00375,Reviewed_Required,Record Without ID; Ticket Linked to Wrong HR Record ID
+CCC00376,Reviewed_Required,IAM Event Without Ticket
+CCC00377,Fail,Granted System Not Found In Inventory
+CCC00378,Reviewed_Required,IAM Event Without Ticket
+CCC00379,Reviewed_Required,Ticket Opened Late
+CCC00380,Reviewed_Required,Blank or Invalid Value
+CCC00381,Reviewed_Required,Blank or Invalid Value
+CCC00382,Reviewed_Required,Late Disable Approval Not Valid; Late Disable Approved But Disabled On Time
+CCC00383,Fail,
+CCC00384,Fail,IAM Disabled but Inventory Active
+CCC00385,Fail,"Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+CCC00386,Reviewed_Required,Invalid Date or Time
+CCC00387,Pass,
+CCC00388,(not in summary),Employee Not Found Termination Register; IAM Event Refers to Missing Ticket
+CCC00389,Reviewed_Required,Email System Not Found In Inventory
+CCC00390,Fail,IAM Disabled but Inventory Active
+CCC00391,Reviewed_Required,Record Without ID
+CCC00392,Reviewed_Required,Inventory Disabled Before IAM Disable
+CCC00393,Reviewed_Required,Blank or Invalid Value
+CCC00394,Reviewed_Required,Inventory Disabled Before IAM Disable
+CCC00395,Reviewed_Required,HR Submission Time Not Found; Invalid Date or Time
+CCC00396,Reviewed_Required,IAM Event Refers to Missing Ticket; No Ticket for Terminated Employee
+CCC00397,Fail,Late Disable Approval Not Valid
+CCC00398,Fail,
+CCC00399,Reviewed_Required,Duplicate Record
+CCC00400,Reviewed_Required,Blank or Invalid Value; Inventory Disabled Without Successful IAM Disable
+CCC00401,Pass,
+CCC00402,Reviewed_Required,Duplicate Record
+CCC00403,Reviewed_Required,"IAM Event Refers to Missing Ticket; Record Without ID; Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+CCC00404,Reviewed_Required,
+CCC00405,Fail,Late Disable Approval Not Valid
+CCC00406,Reviewed_Required,
+CCC00407,Reviewed_Required,Inventory Disabled Before IAM Disable
+CCC00408,Reviewed_Required,Blank or Invalid Value
+CCC00409,Reviewed_Required,"Duplicate Record; IAM Event Refers to Missing Ticket; Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+CCC00410,Reviewed_Required,Self Deprovisioning
+CCC00411,Fail,
+CCC00412,Reviewed_Required,Ticket Note Requires Verification
+CCC00413,Reviewed_Required,Invalid Date or Time; Inventory Disabled Without Successful IAM Disable
+CCC00414,Reviewed_Required,Inventory Disabled Without Successful IAM Disable
+CCC00415,Reviewed_Required,Duplicate Record
+CCC00416,Reviewed_Required,Blank or Invalid Value
+CCC00417,Pass,
+CCC00418,Pass,
+CCC00419,Reviewed_Required,Duplicate Record; Employee Name from HR Differs from IT Ticket File
+CCC00420,Reviewed_Required,Duplicate Record
+CCC00421,Reviewed_Required,Duplicate Record
+CCC00422,Reviewed_Required,
+CCC00423,Reviewed_Required,Self Deprovisioning
+CCC00424,Reviewed_Required,HR Notification Late
+CCC00425,Reviewed_Required,Duplicate Record
+CCC00426,Pass,
+CCC00427,Reviewed_Required,Self Deprovisioning
+CCC00428,Reviewed_Required,"Inventory Disabled Without Successful IAM Disable; Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+CCC00429,Fail,"Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+CCC00430,Reviewed_Required,"Blank or Invalid Value; Inventory Disabled Without Successful IAM Disable; Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+CCC00431,Pass,
+CCC00432,Reviewed_Required,Late Disable Approved But Disabled On Time
+CCC00433,Fail,
+CCC00434,Reviewed_Required,Duplicate Record
+CCC00435,Reviewed_Required,Duplicate Record
+CCC00436,Reviewed_Required,"Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+CCC00437,Reviewed_Required,Blank or Invalid Value
+CCC00438,Fail,Invalid Date or Time; Late Disable Approval Not Valid
+CCC00439,Reviewed_Required,Inventory Disabled Without Successful IAM Disable
+CCC00440,Reviewed_Required,Ticket Note Completion Not Confirmed
+CCC00441,Reviewed_Required,Time of Opening Ticket Not Found
+CCC00442,Reviewed_Required,Blank or Invalid Value
+CCC00443,Fail,
+CCC00444,Reviewed_Required,Self Deprovisioning
+CCC00445,Pass,
+CCC00446,Reviewed_Required,Ticket Linked to Wrong HR Record ID
+CCC00447,Reviewed_Required,IAM Disabled but Inventory Active
+CCC00448,Reviewed_Required,Blank or Invalid Value
+CCC00449,Reviewed_Required,Duplicate Record
+CCC00450,Reviewed_Required,Blank or Invalid Value; Inventory Disabled Without Successful IAM Disable
+CCC00451,Pass,
+CCC00452,Fail,Password Not Reset Before Deadline
+CCC00453,Pass,
+CCC00454,Fail,
+CCC00455,Reviewed_Required,
+CCC00456,Reviewed_Required,Blank or Invalid Value
+CCC00457,Reviewed_Required,Blank or Invalid Value
+CCC00458,Reviewed_Required,Duplicate Record
+CCC00459,Fail,Late Disable Approval Not Valid
+CCC00460,Reviewed_Required,Record Without ID; Ticket Linked to Wrong HR Record ID
+CCC00461,Reviewed_Required,Ticket Closed Before Disable
+CCC00462,Pass,
+CCC00463,Reviewed_Required,Ticket Note Insufficient Detail
+CCC00464,Reviewed_Required,Blank or Invalid Value
+CCC00465,Reviewed_Required,Blank or Invalid Value
+IAM Events row 2131,(not in summary),Record Without ID
+IAM Events row 3494,(not in summary),Record Without ID
+IAM Events row 768,(not in summary),Record Without ID
+IT Tickets row 217,(not in summary),Record Without ID
+IT Tickets row 376,(not in summary),Record Without ID
+IT Tickets row 58,(not in summary),Record Without ID
+Staff Termination Register row 246,(not in summary),Record Without ID
+Staff Termination Register row 402,(not in summary),Record Without ID
+Staff Termination Register row 90,(not in summary),Record Without ID

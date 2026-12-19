@@ -28,3 +28,5 @@ Create `.env` from `.env.example`
 7. Audit History - History of audit runs that displayed only auditor accessing page
 
 8. Engagement Result - List of engagements with audit results that display engagement belongs to auditor
+
+9. Company Policy - Audit Manager can set deprovisioning policy for each engagement

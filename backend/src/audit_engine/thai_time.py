@@ -231,7 +231,6 @@ def standardize_dates(frame):
 
 
 def local_day_start(value):
-    """Return 00:00 (Thai time) of the given date, or NaT if it is not a date."""
     timestamp = pd.to_datetime(value, errors="coerce")
 
     if pd.isna(timestamp):

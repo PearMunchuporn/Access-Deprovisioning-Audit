@@ -4,9 +4,9 @@
 2. Approval not valid                   -> Fail, Late Disable Approval Not Valid
 3. Valid approval + reset, by until     -> Review, flag Late Disable Approved
 4. Valid approval + reset, after until  -> Fail
-5. Valid approval, no reset, by until   -> Review, Password Not Reset Before Deadline
+5. Valid approval, no reset, by until   -> Fail, Password Not Reset Before Deadline
 6. Valid approval, no reset, after until-> Fail, Password Not Reset Before Deadline
-7. Valid, no reset, Active before until -> Review, Password Not Reset Before Deadline
+7. Valid, no reset, Active before until -> Fail, Password Not Reset Before Deadline
 8. Valid, no reset, Active after until  -> Fail, Password Not Reset Before Deadline
 
 The reset must be done by the policy deadline (from 00:00 of the last
@@ -55,10 +55,11 @@ def set_register(data, column, value):
     data["staff_termination_register"] = hr
 
 
-def test_5_valid_approval_no_reset_disabled_by_until_is_review_with_finding():
+def test_5_valid_approval_no_reset_disabled_by_until_is_fail_with_finding():
     findings, details = run(load_sample())
     row = account(details)
-    assert row["status"] == "Reviewed_Required"
+    assert row["status"] == "Fail"
+    assert "password NOT reset" in row["assessment_basis"]
     assert pd.isna(row["audit_flag"]) or row["audit_flag"] != "Late Disable Approved"
     assert (row["late_disable_approved"], row["password_reset"]) == ("Yes", "No")
     assert set(findings["employee_id"]) == {EMPLOYEE}
@@ -82,11 +83,11 @@ def make_active(data, snapshot):
     data["iam_events"] = events[~((events["employee_id"] == EMPLOYEE) & (events["system"] == SYSTEM))]
 
 
-def test_7_valid_approval_no_reset_active_before_until_is_review_with_finding():
+def test_7_valid_approval_no_reset_active_before_until_is_fail_with_finding():
     data = load_sample()
     make_active(data, "2026-02-08T08:00:00+07:00")
     findings, details = run(data)
-    assert account(details)["status"] == "Reviewed_Required"
+    assert account(details)["status"] == "Fail"
     assert "still Active" in findings.loc[findings["employee_id"] == EMPLOYEE, "evidence_reference"].iloc[0]
 
 

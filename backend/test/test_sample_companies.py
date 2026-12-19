@@ -9,7 +9,7 @@ from test_eee_expected import FILES, POLICY, SAMPLE_FOLDERS, SAMPLE_TYPES
 
 EXPECTED = Path(__file__).resolve().parent / "expected_results"
 ENGAGEMENTS = sorted(path.stem for path in EXPECTED.glob("ENG*.csv"))
-FINDINGS_FROM_FILES = 31
+FINDINGS_FROM_FILES = 32
 
 
 def engagement_files(engagement):

@@ -83,6 +83,12 @@ def test_missing_required_account_needs_review_but_optional_systems_do_not():
     assert rows["Email"]["evidence"] == "Inventory record missing"
 
 
+def test_active_directory_is_not_a_required_system():
+    rows = case([("Email", "Normal", "Logical", "Disabled", f"{LWD} 15:00")])
+    assert set(rows) == {"Email"}
+    assert rows["Email"]["status"] == "Pass"
+
+
 def test_active_after_privileged_deadline_fails():
     rows = case(BASE + [("Azure", "Privileged", "Logical", "Active", None)],
                 snapshot=f"{LWD} 21:00")

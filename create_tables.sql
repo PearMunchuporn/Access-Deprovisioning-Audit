@@ -9,7 +9,6 @@ CREATE TABLE "Auditors" (
 );
 
 -- 2. Engagements
--- 2. Engagements
 CREATE TABLE "Engagements" (
     "EngagementID" VARCHAR(20) PRIMARY KEY,
     "EngagementName" VARCHAR(200) NOT NULL,

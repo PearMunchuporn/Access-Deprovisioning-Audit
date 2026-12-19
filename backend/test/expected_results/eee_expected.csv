@@ -1,0 +1,475 @@
+employee_id,expected_status,expected_findings
+FFF00001,Pass,
+FFF00002,Reviewed_Required,IAM Event Refers to Missing Ticket; No Ticket for Terminated Employee
+FFF00003,Reviewed_Required,Blank or Invalid Value
+FFF00004,Reviewed_Required,Blank or Invalid Value
+FFF00005,Pass,
+FFF00006,Fail,
+FFF00007,(not in summary),"Employee Not Found Termination Register; Inventory Disabled Without Successful IAM Disable; Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+FFF00008,Fail,
+FFF00009,Reviewed_Required,Ticket Note Spelling Incorrect
+FFF00010,Fail,Late Disable Approval Not Valid
+FFF00011,Reviewed_Required,Ticket Linked to Wrong HR Record ID
+FFF00012,Fail,Invalid Date or Time; Late Disable Approval Not Valid
+FFF00013,Reviewed_Required,Ticket Opened Late
+FFF00014,Reviewed_Required,Self Deprovisioning
+FFF00015,Reviewed_Required,"Inventory Disabled Without Successful IAM Disable; Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+FFF00016,Reviewed_Required,"Blank or Invalid Value; Inventory Disabled Without Successful IAM Disable; Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+FFF00017,Reviewed_Required,
+FFF00018,Reviewed_Required,Duplicate Record
+FFF00019,Fail,Invalid Date or Time; Late Disable Approval Not Valid
+FFF00020,Reviewed_Required,IAM Event Without Ticket
+FFF00021,Reviewed_Required,Blank or Invalid Value
+FFF00022,Reviewed_Required,Blank or Invalid Value
+FFF00023,Reviewed_Required,Self Deprovisioning
+FFF00024,Pass,
+FFF00025,Fail,Late Disable Approval Not Valid
+FFF00026,Fail,Self Deprovisioning
+FFF00027,Reviewed_Required,Blank or Invalid Value
+FFF00028,Fail,Granted System Not Found In Inventory
+FFF00029,Reviewed_Required,Ticket Note Insufficient Detail
+FFF00030,Reviewed_Required,Invalid Date or Time
+FFF00031,Reviewed_Required,Invalid Date or Time; Time of Opening Ticket Not Found
+FFF00032,Pass,
+FFF00033,Reviewed_Required,
+FFF00034,Reviewed_Required,"Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+FFF00035,Reviewed_Required,Physical Access Not Found
+FFF00036,Reviewed_Required,Record Without ID
+FFF00037,Pass,
+FFF00038,Reviewed_Required,"IAM Event Refers to Missing Ticket; Record Without ID; Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+FFF00039,Reviewed_Required,IAM Event Uses Another Employee's Ticket
+FFF00040,Reviewed_Required,Blank or Invalid Value
+FFF00041,Reviewed_Required,Blank or Invalid Value
+FFF00042,Fail,Granted System Not Found In Inventory
+FFF00043,Reviewed_Required,No Ticket for Terminated Employee
+FFF00044,Pass,
+FFF00045,Reviewed_Required,Invalid Date or Time; Inventory Disabled Without Successful IAM Disable
+FFF00046,Reviewed_Required,Blank or Invalid Value
+FFF00047,Reviewed_Required,Blank or Invalid Value
+FFF00048,Reviewed_Required,Late Disable Approval Not Valid; Late Disable Approved But Disabled On Time
+FFF00049,Reviewed_Required,Blank or Invalid Value
+FFF00050,Reviewed_Required,Inventory Disabled Before IAM Disable
+FFF00051,(not in summary),Employee Not Found Termination Register
+FFF00052,Fail,Late Disable Approval Not Valid
+FFF00053,Reviewed_Required,Ticket Note Requires Verification
+FFF00054,Reviewed_Required,Duplicate Record; Employee Name from HR Differs from IT Ticket File
+FFF00055,Fail,Late Disable Approval Not Valid
+FFF00056,Fail,"Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+FFF00057,Pass,
+FFF00058,Reviewed_Required,Duplicate Record
+FFF00059,Reviewed_Required,Record Without ID; Ticket Linked to Wrong HR Record ID
+FFF00060,Reviewed_Required,Blank or Invalid Value
+FFF00061,Reviewed_Required,Late Disable Approved But Disabled On Time
+FFF00062,Fail,
+FFF00063,Fail,Ticket Closed Before Disable
+FFF00064,Reviewed_Required,Inventory Disabled Without Successful IAM Disable
+FFF00065,Reviewed_Required,Invalid Date or Time; Inventory Disabled Without Successful IAM Disable
+FFF00066,Reviewed_Required,Duplicate Record
+FFF00067,Reviewed_Required,Invalid Date or Time
+FFF00068,Reviewed_Required,Blank or Invalid Value
+FFF00069,Reviewed_Required,Inventory Disabled Before IAM Disable
+FFF00070,Fail,Password Not Reset Before Deadline
+FFF00071,Reviewed_Required,
+FFF00072,Reviewed_Required,Record Without ID
+FFF00073,Pass,
+FFF00074,Pass,
+FFF00075,Reviewed_Required,Duplicate Record
+FFF00076,Reviewed_Required,"Blank or Invalid Value; Inventory Disabled Without Successful IAM Disable; Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+FFF00077,Pass,
+FFF00078,Reviewed_Required,Blank or Invalid Value
+FFF00079,Reviewed_Required,Blank or Invalid Value
+FFF00080,Reviewed_Required,Duplicate Record; Ticket Linked to Wrong HR Record ID
+FFF00081,Pass,
+FFF00082,Reviewed_Required,IAM Event Without Ticket
+FFF00083,Fail,"Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+FFF00084,Reviewed_Required,Self Deprovisioning
+FFF00085,Reviewed_Required,Inventory Disabled Without Successful IAM Disable
+FFF00086,Reviewed_Required,HR Submission Time Not Found
+FFF00087,Pass,
+FFF00088,Reviewed_Required,Self Deprovisioning
+FFF00089,Reviewed_Required,IAM Event Refers to Missing Ticket; Ticket Closed Before Disable
+FFF00090,Reviewed_Required,Blank or Invalid Value
+FFF00091,Reviewed_Required,Blank or Invalid Value
+FFF00092,Fail,
+FFF00093,Reviewed_Required,Blank or Invalid Value
+FFF00094,Reviewed_Required,Duplicate Record
+FFF00095,Reviewed_Required,Last Working Day After Termination Date
+FFF00096,Pass,
+FFF00097,Reviewed_Required,Ticket Closed Before Disable
+FFF00098,Reviewed_Required,HR Submission Time Not Found; Invalid Date or Time
+FFF00099,Reviewed_Required,HR Notification Late
+FFF00100,Reviewed_Required,
+FFF00101,Reviewed_Required,IAM Disabled but Inventory Active
+FFF00102,Reviewed_Required,Blank or Invalid Value
+FFF00103,Reviewed_Required,Self Deprovisioning
+FFF00104,Reviewed_Required,Invalid Date or Time
+FFF00105,Reviewed_Required,Inventory Disabled Before IAM Disable
+FFF00106,Reviewed_Required,Invalid Date or Time
+FFF00107,(not in summary),Employee Not Found Termination Register
+FFF00108,Reviewed_Required,Record Without ID
+FFF00109,Reviewed_Required,Blank or Invalid Value
+FFF00110,Fail,
+FFF00111,Reviewed_Required,Duplicate Record
+FFF00112,(not in summary),Employee Not Found Termination Register; IAM Event Refers to Missing Ticket
+FFF00113,Reviewed_Required,Duplicate Record
+FFF00114,Reviewed_Required,Invalid Date or Time; Inventory Disabled Without Successful IAM Disable
+FFF00115,Fail,
+FFF00116,Reviewed_Required,Blank or Invalid Value
+FFF00117,Reviewed_Required,Physical Access Not Found
+FFF00118,Reviewed_Required,Employee Name from HR Differs from IT Ticket File
+FFF00119,Reviewed_Required,IAM Disabled but Inventory Active
+FFF00120,Reviewed_Required,Record Without ID
+FFF00121,Reviewed_Required,Blank or Invalid Value
+FFF00122,Fail,
+FFF00123,Pass,
+FFF00124,Reviewed_Required,Blank or Invalid Value
+FFF00125,Reviewed_Required,Employee Name from HR Differs from IT Ticket File
+FFF00126,Pass,
+FFF00127,Fail,Granted System Not Found In Inventory
+FFF00128,Pass,
+FFF00129,Reviewed_Required,Record Without ID
+FFF00130,Reviewed_Required,Ticket Note Completion Not Confirmed
+FFF00131,Reviewed_Required,Inventory Disabled Without Successful IAM Disable; Record Without ID
+FFF00132,Pass,
+FFF00133,Reviewed_Required,Time of Opening Ticket Not Found
+FFF00134,Reviewed_Required,Inventory Disabled Before IAM Disable
+FFF00135,Reviewed_Required,Duplicate Record
+FFF00136,Fail,IAM Disabled but Inventory Active
+FFF00137,Reviewed_Required,Duplicate Record
+FFF00138,Reviewed_Required,Blank or Invalid Value
+FFF00139,Reviewed_Required,Email System Not Found In Inventory
+FFF00140,Reviewed_Required,Inventory Disabled Before IAM Disable
+FFF00141,Reviewed_Required,Blank or Invalid Value; Inventory Disabled Without Successful IAM Disable
+FFF00142,Reviewed_Required,Ticket Note Completion Not Confirmed
+FFF00143,Pass,
+FFF00144,Reviewed_Required,Blank or Invalid Value
+FFF00145,Reviewed_Required,Duplicate Record
+FFF00146,Reviewed_Required,Duplicate Record
+FFF00147,Reviewed_Required,Record Without ID; Ticket Linked to Wrong HR Record ID
+FFF00148,Reviewed_Required,"Blank or Invalid Value; Inventory Disabled Without Successful IAM Disable; Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+FFF00149,Fail,
+FFF00150,Reviewed_Required,Invalid Date or Time
+FFF00151,Reviewed_Required,Blank or Invalid Value
+FFF00152,Reviewed_Required,Blank or Invalid Value; Inventory Disabled Without Successful IAM Disable
+FFF00153,Reviewed_Required,"Duplicate Record; IAM Event Refers to Missing Ticket; Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+FFF00154,Reviewed_Required,Blank or Invalid Value
+FFF00155,Fail,IAM Disabled but Inventory Active
+FFF00156,Reviewed_Required,Email System Not Found In Inventory
+FFF00157,Reviewed_Required,Blank or Invalid Value
+FFF00158,Reviewed_Required,HR Notification Late
+FFF00159,Fail,
+FFF00160,Fail,Password Not Reset Before Deadline
+FFF00161,Fail,
+FFF00162,Fail,
+FFF00163,Reviewed_Required,Blank or Invalid Value
+FFF00164,Pass,
+FFF00165,Reviewed_Required,Invalid Date or Time; Inventory Disabled Without Successful IAM Disable
+FFF00166,Reviewed_Required,Physical Access Not Found
+FFF00167,Reviewed_Required,Record Without ID
+FFF00168,Reviewed_Required,Invalid Date or Time; Time of Opening Ticket Not Found
+FFF00169,Reviewed_Required,Inventory Disabled Before IAM Disable
+FFF00170,Reviewed_Required,"Blank or Invalid Value; Inventory Disabled Without Successful IAM Disable; Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+FFF00171,Reviewed_Required,Invalid Date or Time
+FFF00172,Reviewed_Required,"Inventory Disabled Without Successful IAM Disable; Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+FFF00173,Reviewed_Required,Duplicate Record
+FFF00174,Reviewed_Required,Ticket Closed Before Disable
+FFF00175,Reviewed_Required,Blank or Invalid Value
+FFF00176,Reviewed_Required,Duplicate Record
+FFF00177,Pass,
+FFF00178,Reviewed_Required,Blank or Invalid Value
+FFF00179,Reviewed_Required,HR Submission Time Not Found; Invalid Date or Time
+FFF00180,Fail,Self Deprovisioning
+FFF00181,Pass,
+FFF00182,Reviewed_Required,Blank or Invalid Value
+FFF00183,Reviewed_Required,Record Without ID; Ticket Linked to Wrong HR Record ID
+FFF00184,Reviewed_Required,Self Deprovisioning
+FFF00185,Reviewed_Required,Blank or Invalid Value
+FFF00186,Reviewed_Required,Duplicate Record
+FFF00187,Reviewed_Required,Invalid Date or Time
+FFF00188,Pass,
+FFF00189,Reviewed_Required,IAM Event Refers to Missing Ticket; No Ticket for Terminated Employee
+FFF00190,Reviewed_Required,Blank or Invalid Value
+FFF00191,Reviewed_Required,Ticket Note Requires Verification
+FFF00192,Reviewed_Required,Duplicate Record
+FFF00193,Reviewed_Required,Duplicate Record; Employee Name from HR Differs from IT Ticket File
+FFF00194,Reviewed_Required,Inventory Disabled Before IAM Disable
+FFF00195,Reviewed_Required,Invalid Date or Time; Inventory Disabled Without Successful IAM Disable
+FFF00196,Fail,Late Disable Approval Not Valid
+FFF00197,Reviewed_Required,Blank or Invalid Value
+FFF00198,Reviewed_Required,Blank or Invalid Value
+FFF00199,Fail,Late Disable Approval Not Valid
+FFF00200,Fail,Granted System Not Found In Inventory
+FFF00201,Reviewed_Required,Duplicate Record
+FFF00202,Reviewed_Required,Employee Name from HR Differs from IT Ticket File
+FFF00203,Pass,
+FFF00204,Reviewed_Required,Duplicate Record
+FFF00205,Reviewed_Required,Self Deprovisioning
+FFF00206,Reviewed_Required,Blank or Invalid Value
+FFF00207,Reviewed_Required,"Blank or Invalid Value; Inventory Disabled Without Successful IAM Disable; Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+FFF00208,Pass,
+FFF00209,Reviewed_Required,Record Without ID
+FFF00210,Reviewed_Required,Blank or Invalid Value
+FFF00211,Reviewed_Required,Blank or Invalid Value
+FFF00212,Reviewed_Required,Ticket Note Completion Not Confirmed
+FFF00213,Reviewed_Required,Self Deprovisioning
+FFF00214,Reviewed_Required,"IAM Event Refers to Missing Ticket; Record Without ID; Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+FFF00215,Pass,
+FFF00216,Pass,
+FFF00217,(not in summary),Employee Not Found Termination Register; IAM Event Refers to Missing Ticket
+FFF00218,Fail,Ticket Closed Before Disable
+FFF00219,Reviewed_Required,
+FFF00220,Reviewed_Required,HR Submission Time Not Found
+FFF00221,Reviewed_Required,IAM Event Without Ticket
+FFF00222,Reviewed_Required,Blank or Invalid Value
+FFF00223,Pass,
+FFF00224,Pass,
+FFF00225,Reviewed_Required,Self Deprovisioning
+FFF00226,Fail,"Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+FFF00227,Pass,
+FFF00228,Reviewed_Required,Blank or Invalid Value
+FFF00229,Fail,Late Disable Approval Not Valid
+FFF00230,Reviewed_Required,Ticket Note Completion Not Confirmed
+FFF00231,Reviewed_Required,Invalid Date or Time
+FFF00232,Reviewed_Required,Ticket Linked to Wrong HR Record ID
+FFF00233,Reviewed_Required,Blank or Invalid Value
+FFF00234,Reviewed_Required,Late Disable Approved But Disabled On Time
+FFF00235,Reviewed_Required,Duplicate Record
+FFF00236,Pass,
+FFF00237,Reviewed_Required,Blank or Invalid Value
+FFF00238,Reviewed_Required,No Ticket for Terminated Employee
+FFF00239,Reviewed_Required,Duplicate Record
+FFF00240,Pass,
+FFF00241,Reviewed_Required,
+FFF00242,Reviewed_Required,Physical Access Not Found
+FFF00243,(not in summary),Employee Not Found Termination Register
+FFF00244,Reviewed_Required,"Blank or Invalid Value; Inventory Disabled Without Successful IAM Disable; Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+FFF00245,Reviewed_Required,Time of Opening Ticket Not Found
+FFF00246,Reviewed_Required,IAM Event Refers to Missing Ticket; Ticket Closed Before Disable
+FFF00247,(not in summary),Employee Not Found Termination Register
+FFF00248,Reviewed_Required,Record Without ID
+FFF00249,Fail,
+FFF00250,Reviewed_Required,Duplicate Record; Ticket Linked to Wrong HR Record ID
+FFF00251,Reviewed_Required,Inventory Disabled Without Successful IAM Disable
+FFF00252,Reviewed_Required,Record Without ID
+FFF00253,Reviewed_Required,Inventory Disabled Without Successful IAM Disable; Record Without ID
+FFF00254,Reviewed_Required,Blank or Invalid Value
+FFF00255,Reviewed_Required,Record Without ID; Ticket Linked to Wrong HR Record ID
+FFF00256,Reviewed_Required,Blank or Invalid Value; Inventory Disabled Without Successful IAM Disable
+FFF00257,Pass,
+FFF00258,Reviewed_Required,Ticket Opened Late
+FFF00259,Reviewed_Required,Blank or Invalid Value
+FFF00260,Reviewed_Required,
+FFF00261,Reviewed_Required,Record Without ID
+FFF00262,Reviewed_Required,Blank or Invalid Value
+FFF00263,(not in summary),"Employee Not Found Termination Register; Inventory Disabled Without Successful IAM Disable; Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+FFF00264,Reviewed_Required,Ticket Note Insufficient Detail
+FFF00265,Reviewed_Required,Blank or Invalid Value
+FFF00266,Reviewed_Required,IAM Event Uses Another Employee's Ticket
+FFF00267,Reviewed_Required,Ticket Note Spelling Incorrect
+FFF00268,Reviewed_Required,Duplicate Record
+FFF00269,Reviewed_Required,Self Deprovisioning
+FFF00270,Reviewed_Required,Blank or Invalid Value
+FFF00271,Reviewed_Required,IAM Event Without Ticket
+FFF00272,Reviewed_Required,Inventory Disabled Without Successful IAM Disable
+FFF00273,Reviewed_Required,Blank or Invalid Value
+FFF00274,Pass,
+FFF00275,Fail,Invalid Date or Time; Late Disable Approval Not Valid
+FFF00276,Reviewed_Required,Employee Name from HR Differs from IT Ticket File
+FFF00277,Reviewed_Required,"Duplicate Record; IAM Event Refers to Missing Ticket; Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+FFF00278,Reviewed_Required,Invalid Date or Time
+FFF00279,Reviewed_Required,Invalid Date or Time
+FFF00280,Reviewed_Required,Duplicate Record
+FFF00281,Reviewed_Required,Blank or Invalid Value
+FFF00282,Reviewed_Required,Invalid Date or Time; Inventory Disabled Without Successful IAM Disable
+FFF00283,Reviewed_Required,Inventory Disabled Before IAM Disable
+FFF00284,Fail,
+FFF00285,Reviewed_Required,Blank or Invalid Value
+FFF00286,Reviewed_Required,Blank or Invalid Value
+FFF00287,Pass,
+FFF00288,Fail,IAM Disabled but Inventory Active
+FFF00289,Fail,IAM Disabled but Inventory Active
+FFF00290,Reviewed_Required,"Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+FFF00291,Reviewed_Required,
+FFF00292,Fail,
+FFF00293,Reviewed_Required,Inventory Disabled Before IAM Disable
+FFF00294,Pass,
+FFF00295,Fail,Invalid Date or Time; Late Disable Approval Not Valid
+FFF00296,Fail,Granted System Not Found In Inventory
+FFF00297,Reviewed_Required,IAM Disabled but Inventory Active
+FFF00298,Reviewed_Required,Inventory Disabled Before IAM Disable
+FFF00299,Fail,
+FFF00300,Reviewed_Required,Late Disable Approval Not Valid; Late Disable Approved But Disabled On Time
+FFF00301,Pass,
+FFF00302,Reviewed_Required,Blank or Invalid Value; Inventory Disabled Without Successful IAM Disable
+FFF00303,Fail,Granted System Not Found In Inventory
+FFF00304,Fail,Late Disable Approval Not Valid
+FFF00305,Reviewed_Required,Duplicate Record
+FFF00306,Fail,"Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+FFF00307,Reviewed_Required,Blank or Invalid Value
+FFF00308,Fail,
+FFF00309,Reviewed_Required,IAM Disabled but Inventory Active
+FFF00310,Reviewed_Required,Last Working Day After Termination Date
+FFF00311,Reviewed_Required,IAM Disabled but Inventory Active
+FFF00312,Reviewed_Required,Blank or Invalid Value
+FFF00313,Reviewed_Required,Physical Access Not Found
+FFF00314,Fail,"Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+FFF00315,Reviewed_Required,Blank or Invalid Value
+FFF00316,Reviewed_Required,Inventory Disabled Before IAM Disable
+FFF00317,Fail,Password Not Reset Before Deadline
+FFF00318,Reviewed_Required,Time of Opening Ticket Not Found
+FFF00319,Pass,
+FFF00320,Reviewed_Required,"Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+FFF00321,Reviewed_Required,Record Without ID; Ticket Linked to Wrong HR Record ID
+FFF00322,Reviewed_Required,Record Without ID
+FFF00323,Reviewed_Required,Invalid Date or Time
+FFF00324,Pass,
+FFF00325,Reviewed_Required,Inventory Disabled Before IAM Disable
+FFF00326,Reviewed_Required,Blank or Invalid Value
+FFF00327,Reviewed_Required,Inventory Disabled Before IAM Disable
+FFF00328,Fail,
+FFF00329,Reviewed_Required,Blank or Invalid Value
+FFF00330,Reviewed_Required,Ticket Opened Late
+FFF00331,Pass,
+FFF00332,Reviewed_Required,Blank or Invalid Value
+FFF00333,Fail,IAM Disabled but Inventory Active
+FFF00334,Fail,Late Disable Approval Not Valid
+FFF00335,Fail,
+FFF00336,Reviewed_Required,Duplicate Record
+FFF00337,Reviewed_Required,Self Deprovisioning
+FFF00338,Pass,
+FFF00339,Reviewed_Required,Employee Name from HR Differs from IT Ticket File
+FFF00340,Reviewed_Required,Blank or Invalid Value
+FFF00341,Reviewed_Required,Self Deprovisioning
+FFF00342,Reviewed_Required,Invalid Date or Time; Inventory Disabled Without Successful IAM Disable
+FFF00343,Reviewed_Required,Invalid Date or Time
+FFF00344,Reviewed_Required,Self Deprovisioning
+FFF00345,Fail,Late Disable Approval Not Valid
+FFF00346,Pass,
+FFF00347,Reviewed_Required,Inventory Disabled Before IAM Disable
+FFF00348,Reviewed_Required,Duplicate Record; Employee Name from HR Differs from IT Ticket File
+FFF00349,Reviewed_Required,Inventory Disabled Without Successful IAM Disable
+FFF00350,Reviewed_Required,Ticket Closed Before Disable
+FFF00351,Fail,Late Disable Approval Not Valid
+FFF00352,Fail,
+FFF00353,(not in summary),Employee Not Found Termination Register
+FFF00354,Reviewed_Required,Late Disable Approval Not Valid; Late Disable Approved But Disabled On Time
+FFF00355,Fail,
+FFF00356,Reviewed_Required,Duplicate Record
+FFF00357,Reviewed_Required,Record Without ID
+FFF00358,Fail,Self Deprovisioning
+FFF00359,Reviewed_Required,Duplicate Record
+FFF00360,Reviewed_Required,Duplicate Record
+FFF00361,Fail,
+FFF00362,Reviewed_Required,IAM Event Without Ticket
+FFF00363,Reviewed_Required,IAM Event Without Ticket
+FFF00364,Pass,
+FFF00365,Reviewed_Required,Inventory Disabled Without Successful IAM Disable
+FFF00366,Reviewed_Required,"Duplicate Record; IAM Event Refers to Missing Ticket; Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+FFF00367,Reviewed_Required,"Inventory Disabled Without Successful IAM Disable; Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+FFF00368,Pass,
+FFF00369,Reviewed_Required,
+FFF00370,Fail,IAM Disabled but Inventory Active
+FFF00371,Reviewed_Required,Employee Name from HR Differs from IT Ticket File
+FFF00372,Reviewed_Required,
+FFF00373,Fail,
+FFF00374,(not in summary),Employee Not Found Termination Register
+FFF00375,Fail,Late Disable Approval Not Valid
+FFF00376,Reviewed_Required,IAM Disabled but Inventory Active
+FFF00377,Fail,Granted System Not Found In Inventory
+FFF00378,Reviewed_Required,Blank or Invalid Value; Inventory Disabled Without Successful IAM Disable
+FFF00379,Reviewed_Required,
+FFF00380,Reviewed_Required,Duplicate Record
+FFF00381,Reviewed_Required,Ticket Linked to Wrong HR Record ID
+FFF00382,Reviewed_Required,Blank or Invalid Value
+FFF00383,Reviewed_Required,Duplicate Record
+FFF00384,Reviewed_Required,Record Without ID
+FFF00385,Pass,
+FFF00386,Reviewed_Required,Invalid Date or Time
+FFF00387,Reviewed_Required,Late Disable Approved But Disabled On Time
+FFF00388,Reviewed_Required,HR Notification Late
+FFF00389,Pass,
+FFF00390,Reviewed_Required,Blank or Invalid Value
+FFF00391,Reviewed_Required,IAM Event Refers to Missing Ticket; Ticket Closed Before Disable
+FFF00392,Reviewed_Required,Ticket Note Completion Not Confirmed
+FFF00393,Reviewed_Required,Blank or Invalid Value
+FFF00394,Reviewed_Required,Duplicate Record; Ticket Linked to Wrong HR Record ID
+FFF00395,Reviewed_Required,Duplicate Record
+FFF00396,Reviewed_Required,Blank or Invalid Value
+FFF00397,Fail,Invalid Date or Time; Late Disable Approval Not Valid
+FFF00398,Reviewed_Required,Blank or Invalid Value
+FFF00399,Fail,
+FFF00400,Reviewed_Required,Physical Access Not Found
+FFF00401,Reviewed_Required,No Ticket for Terminated Employee
+FFF00402,Reviewed_Required,Invalid Date or Time; Time of Opening Ticket Not Found
+FFF00403,Reviewed_Required,Duplicate Record
+FFF00404,Reviewed_Required,HR Submission Time Not Found; Invalid Date or Time
+FFF00405,Reviewed_Required,"IAM Event Refers to Missing Ticket; Record Without ID; Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+FFF00406,Fail,Granted System Not Found In Inventory
+FFF00407,Reviewed_Required,Duplicate Record
+FFF00408,Reviewed_Required,Blank or Invalid Value
+FFF00409,Reviewed_Required,Blank or Invalid Value
+FFF00410,Reviewed_Required,Blank or Invalid Value
+FFF00411,Reviewed_Required,Ticket Note Insufficient Detail
+FFF00412,Pass,
+FFF00413,Fail,Invalid Date or Time; Late Disable Approval Not Valid
+FFF00414,Reviewed_Required,Ticket Note Requires Verification
+FFF00415,Reviewed_Required,Blank or Invalid Value
+FFF00416,Fail,"Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+FFF00417,Reviewed_Required,Self Deprovisioning
+FFF00418,Reviewed_Required,IAM Event Uses Another Employee's Ticket
+FFF00419,Reviewed_Required,Duplicate Record
+FFF00420,Pass,
+FFF00421,Fail,
+FFF00422,Reviewed_Required,Blank or Invalid Value
+FFF00423,Reviewed_Required,Last Working Day After Termination Date
+FFF00424,Reviewed_Required,"Blank or Invalid Value; Inventory Disabled Without Successful IAM Disable; Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+FFF00425,Reviewed_Required,Blank or Invalid Value
+FFF00426,Reviewed_Required,Blank or Invalid Value
+FFF00427,Reviewed_Required,Duplicate Record
+FFF00428,Reviewed_Required,IAM Event Refers to Missing Ticket; No Ticket for Terminated Employee
+FFF00429,Reviewed_Required,Ticket Note Spelling Incorrect
+FFF00430,Pass,
+FFF00431,Reviewed_Required,Invalid Date or Time; Inventory Disabled Without Successful IAM Disable
+FFF00432,Reviewed_Required,Record Without ID
+FFF00433,Reviewed_Required,Ticket Note Completion Not Confirmed
+FFF00434,Reviewed_Required,Blank or Invalid Value; Inventory Disabled Without Successful IAM Disable
+FFF00435,Reviewed_Required,Blank or Invalid Value
+FFF00436,Reviewed_Required,Blank or Invalid Value
+FFF00437,Reviewed_Required,
+FFF00438,Reviewed_Required,Blank or Invalid Value
+FFF00439,Reviewed_Required,"Blank or Invalid Value; Inventory Disabled Without Successful IAM Disable; Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+FFF00440,Reviewed_Required,HR Submission Time Not Found
+FFF00441,Reviewed_Required,"Blank or Invalid Value; Inventory Disabled Without Successful IAM Disable; Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+FFF00442,Pass,
+FFF00443,(not in summary),Employee Not Found Termination Register; IAM Event Refers to Missing Ticket
+FFF00444,Pass,
+FFF00445,Pass,
+FFF00446,Fail,Ticket Closed Before Disable
+FFF00447,Reviewed_Required,Record Without ID
+FFF00448,Reviewed_Required,Blank or Invalid Value
+FFF00449,Pass,
+FFF00450,(not in summary),"Employee Not Found Termination Register; Inventory Disabled Without Successful IAM Disable; Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+FFF00451,Reviewed_Required,Email System Not Found In Inventory
+FFF00452,Reviewed_Required,Invalid Date or Time; Inventory Disabled Without Successful IAM Disable
+FFF00453,Reviewed_Required,Inventory Disabled Before IAM Disable
+FFF00454,Fail,Granted System Not Found In Inventory
+FFF00455,Reviewed_Required,Self Deprovisioning
+FFF00456,Pass,
+FFF00457,Reviewed_Required,Blank or Invalid Value
+FFF00458,Reviewed_Required,Invalid Date or Time
+FFF00459,Reviewed_Required,Blank or Invalid Value
+FFF00460,Reviewed_Required,Record Without ID; Ticket Linked to Wrong HR Record ID
+FFF00461,Reviewed_Required,Blank or Invalid Value
+FFF00462,Reviewed_Required,Blank or Invalid Value
+FFF00463,Reviewed_Required,Inventory Disabled Without Successful IAM Disable; Record Without ID
+FFF00464,Pass,
+FFF00465,Reviewed_Required,Invalid Date or Time
+IAM Events row 2131,(not in summary),Record Without ID
+IAM Events row 3494,(not in summary),Record Without ID
+IAM Events row 768,(not in summary),Record Without ID
+IT Tickets row 217,(not in summary),Record Without ID
+IT Tickets row 376,(not in summary),Record Without ID
+IT Tickets row 58,(not in summary),Record Without ID
+Staff Termination Register row 246,(not in summary),Record Without ID
+Staff Termination Register row 402,(not in summary),Record Without ID
+Staff Termination Register row 90,(not in summary),Record Without ID

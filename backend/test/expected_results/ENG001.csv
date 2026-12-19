@@ -1,0 +1,159 @@
+employee_id,expected_status,expected_findings
+AAA00001,Reviewed_Required,Blank or Invalid Value
+AAA00002,Reviewed_Required,Physical Access Not Found
+AAA00003,Reviewed_Required,Blank or Invalid Value
+AAA00004,Reviewed_Required,"Inventory Disabled Without Successful IAM Disable; Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+AAA00005,Reviewed_Required,Inventory Disabled Before IAM Disable
+AAA00006,Reviewed_Required,Blank or Invalid Value
+AAA00007,Fail,"Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+AAA00008,Reviewed_Required,Invalid Date or Time; Inventory Disabled Without Successful IAM Disable
+AAA00009,Reviewed_Required,HR Submission Time Not Found; Invalid Date or Time
+AAA00010,Fail,Password Not Reset Before Deadline
+AAA00011,Fail,Granted System Not Found In Inventory
+AAA00012,Reviewed_Required,
+AAA00013,Fail,IAM Disabled but Inventory Active
+AAA00014,Reviewed_Required,Ticket Note Requires Verification
+AAA00015,Fail,Invalid Date or Time; Late Disable Approval Not Valid
+AAA00016,Pass,
+AAA00017,Pass,
+AAA00018,Reviewed_Required,
+AAA00019,Reviewed_Required,Record Without ID
+AAA00020,Reviewed_Required,Blank or Invalid Value
+AAA00021,Fail,IAM Disabled but Inventory Active
+AAA00022,Fail,
+AAA00023,Reviewed_Required,Self Deprovisioning
+AAA00024,Fail,Late Disable Approval Not Valid
+AAA00025,Fail,
+AAA00026,Fail,
+AAA00027,Reviewed_Required,Invalid Date or Time; Time of Opening Ticket Not Found
+AAA00028,Reviewed_Required,Self Deprovisioning
+AAA00029,Reviewed_Required,Ticket Note Completion Not Confirmed
+AAA00030,Reviewed_Required,
+AAA00031,Fail,
+AAA00032,Reviewed_Required,Invalid Date or Time
+AAA00033,Pass,
+AAA00034,Reviewed_Required,Inventory Disabled Before IAM Disable
+AAA00035,Reviewed_Required,Blank or Invalid Value
+AAA00036,Reviewed_Required,IAM Event Without Ticket
+AAA00037,Pass,
+AAA00038,Fail,
+AAA00039,Reviewed_Required,Blank or Invalid Value
+AAA00040,Reviewed_Required,Blank or Invalid Value; Inventory Disabled Without Successful IAM Disable
+AAA00041,Reviewed_Required,Self Deprovisioning
+AAA00042,Reviewed_Required,Blank or Invalid Value; Inventory Disabled Without Successful IAM Disable
+AAA00043,Reviewed_Required,IAM Event Uses Another Employee's Ticket
+AAA00044,Reviewed_Required,Blank or Invalid Value
+AAA00045,Reviewed_Required,IAM Event Refers to Missing Ticket; No Ticket for Terminated Employee
+AAA00046,Reviewed_Required,Blank or Invalid Value
+AAA00047,Reviewed_Required,Late Disable Approved But Disabled On Time
+AAA00048,Reviewed_Required,Inventory Disabled Without Successful IAM Disable; Record Without ID
+AAA00049,Pass,
+AAA00050,Reviewed_Required,Inventory Disabled Before IAM Disable
+AAA00051,Pass,
+AAA00052,Reviewed_Required,"Blank or Invalid Value; Inventory Disabled Without Successful IAM Disable; Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+AAA00053,Reviewed_Required,Blank or Invalid Value
+AAA00054,Reviewed_Required,Blank or Invalid Value
+AAA00055,Reviewed_Required,Blank or Invalid Value
+AAA00056,Pass,
+AAA00057,Reviewed_Required,No Ticket for Terminated Employee
+AAA00058,(not in summary),Employee Not Found Termination Register
+AAA00059,Reviewed_Required,Late Disable Approval Not Valid; Late Disable Approved But Disabled On Time
+AAA00060,Reviewed_Required,Ticket Opened Late
+AAA00061,Reviewed_Required,Ticket Linked to Wrong HR Record ID
+AAA00062,Reviewed_Required,Inventory Disabled Before IAM Disable
+AAA00063,Reviewed_Required,Blank or Invalid Value
+AAA00064,Reviewed_Required,Physical Access Not Found
+AAA00065,Reviewed_Required,Email System Not Found In Inventory
+AAA00066,Reviewed_Required,Record Without ID
+AAA00067,Fail,Granted System Not Found In Inventory
+AAA00068,Reviewed_Required,"Blank or Invalid Value; Inventory Disabled Without Successful IAM Disable; Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+AAA00069,Reviewed_Required,IAM Event Without Ticket
+AAA00070,Pass,
+AAA00071,Reviewed_Required,Blank or Invalid Value
+AAA00072,Reviewed_Required,Invalid Date or Time
+AAA00073,Reviewed_Required,Invalid Date or Time
+AAA00074,Reviewed_Required,Blank or Invalid Value
+AAA00075,Reviewed_Required,"Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+AAA00076,Reviewed_Required,Ticket Note Completion Not Confirmed
+AAA00077,Reviewed_Required,Duplicate Record; Ticket Linked to Wrong HR Record ID
+AAA00078,Reviewed_Required,Blank or Invalid Value
+AAA00079,Reviewed_Required,Duplicate Record
+AAA00080,Reviewed_Required,HR Submission Time Not Found; Invalid Date or Time
+AAA00081,Fail,Late Disable Approval Not Valid
+AAA00082,Fail,
+AAA00083,Reviewed_Required,Record Without ID; Ticket Linked to Wrong HR Record ID
+AAA00084,Reviewed_Required,Duplicate Record
+AAA00085,Reviewed_Required,Blank or Invalid Value
+AAA00086,(not in summary),Employee Not Found Termination Register; IAM Event Refers to Missing Ticket
+AAA00087,Reviewed_Required,Inventory Disabled Before IAM Disable
+AAA00088,Reviewed_Required,Duplicate Record
+AAA00089,Reviewed_Required,IAM Disabled but Inventory Active
+AAA00090,Reviewed_Required,Ticket Closed Before Disable
+AAA00091,Pass,
+AAA00092,Reviewed_Required,"Duplicate Record; IAM Event Refers to Missing Ticket; Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+AAA00093,Reviewed_Required,HR Notification Late
+AAA00094,Reviewed_Required,HR Submission Time Not Found
+AAA00095,Reviewed_Required,Employee Name from HR Differs from IT Ticket File
+AAA00096,Reviewed_Required,Time of Opening Ticket Not Found
+AAA00097,Pass,
+AAA00098,Reviewed_Required,Invalid Date or Time; Inventory Disabled Without Successful IAM Disable
+AAA00099,Reviewed_Required,Duplicate Record
+AAA00100,Reviewed_Required,Record Without ID
+AAA00101,Reviewed_Required,Blank or Invalid Value
+AAA00102,Fail,Self Deprovisioning
+AAA00103,Pass,
+AAA00104,Reviewed_Required,Invalid Date or Time
+AAA00105,Reviewed_Required,Inventory Disabled Without Successful IAM Disable
+AAA00106,Pass,
+AAA00107,Fail,
+AAA00108,Reviewed_Required,Blank or Invalid Value
+AAA00109,Reviewed_Required,Duplicate Record
+AAA00110,Fail,Ticket Closed Before Disable
+AAA00111,Pass,
+AAA00112,Reviewed_Required,
+AAA00113,Reviewed_Required,Record Without ID; Ticket Linked to Wrong HR Record ID
+AAA00114,Pass,
+AAA00115,Reviewed_Required,Duplicate Record
+AAA00116,Reviewed_Required,Blank or Invalid Value
+AAA00117,Reviewed_Required,Duplicate Record
+AAA00118,Reviewed_Required,Blank or Invalid Value
+AAA00119,Reviewed_Required,Record Without ID
+AAA00120,Reviewed_Required,Duplicate Record; Employee Name from HR Differs from IT Ticket File
+AAA00121,Reviewed_Required,Blank or Invalid Value
+AAA00122,Reviewed_Required,IAM Event Refers to Missing Ticket; Ticket Closed Before Disable
+AAA00123,Reviewed_Required,Ticket Note Spelling Incorrect
+AAA00124,Reviewed_Required,Inventory Disabled Without Successful IAM Disable
+AAA00125,Reviewed_Required,Invalid Date or Time; Inventory Disabled Without Successful IAM Disable
+AAA00126,Fail,"Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+AAA00127,Reviewed_Required,Blank or Invalid Value
+AAA00128,Reviewed_Required,Duplicate Record
+AAA00129,Pass,
+AAA00130,Fail,Invalid Date or Time; Late Disable Approval Not Valid
+AAA00131,Fail,Late Disable Approval Not Valid
+AAA00132,Reviewed_Required,Blank or Invalid Value
+AAA00133,Reviewed_Required,Duplicate Record
+AAA00134,Fail,Granted System Not Found In Inventory
+AAA00135,(not in summary),"Employee Not Found Termination Register; Inventory Disabled Without Successful IAM Disable; Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+AAA00136,Reviewed_Required,Record Without ID
+AAA00137,(not in summary),Employee Not Found Termination Register
+AAA00138,Reviewed_Required,Last Working Day After Termination Date
+AAA00139,Reviewed_Required,Ticket Note Insufficient Detail
+AAA00140,Reviewed_Required,Employee Name from HR Differs from IT Ticket File
+AAA00141,Pass,
+AAA00142,Reviewed_Required,Duplicate Record
+AAA00143,Reviewed_Required,Self Deprovisioning
+AAA00144,Fail,Late Disable Approval Not Valid
+AAA00145,Reviewed_Required,Blank or Invalid Value
+AAA00146,Reviewed_Required,Blank or Invalid Value
+AAA00147,Reviewed_Required,"IAM Event Refers to Missing Ticket; Record Without ID; Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+AAA00148,Reviewed_Required,Blank or Invalid Value
+AAA00149,Reviewed_Required,Duplicate Record
+AAA00150,Reviewed_Required,Invalid Date or Time
+AAA00151,Reviewed_Required,IAM Disabled but Inventory Active
+AAA00152,Pass,
+AAA00153,Reviewed_Required,"Blank or Invalid Value; Inventory Disabled Without Successful IAM Disable; Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+AAA00154,Fail,
+AAA00155,Reviewed_Required,Self Deprovisioning
+IAM Events row 768,(not in summary),Record Without ID
+IT Tickets row 58,(not in summary),Record Without ID
+Staff Termination Register row 90,(not in summary),Record Without ID

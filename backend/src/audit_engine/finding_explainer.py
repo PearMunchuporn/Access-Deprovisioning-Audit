@@ -101,11 +101,14 @@ EXPLANATION_RULES = {
     "Inventory Disabled Before IAM Disable": {
         "audit_explanation": (
             "The inventory snapshot shows the account as Disabled, but IAM "
-            "only disabled it after the snapshot time."
+            "only disabled it after the snapshot time. When the snapshot is "
+            "before the last working day, this finding is also raised if IAM "
+            "has no successful disable at all."
         ),
         "potential_impact": (
             "The inventory or the IAM log may have the wrong time, so the "
-            "real disable time cannot be confirmed."
+            "real disable time cannot be confirmed. A disable before the last "
+            "working day was done while the employee was still working."
         ),
         "recommended_follow_up": (
             "Check the snapshot time and the IAM Event time with the "
@@ -400,6 +403,23 @@ EXPLANATION_RULES = {
             "Ask the client whether the leaver has an account in that "
             "system, obtain a complete inventory, and confirm the account "
             "was removed by the deadline."
+        )
+    },
+
+    "Email System Not Found In Inventory": {
+        "audit_explanation": (
+            "Every leaver is expected to have an Email account, but the "
+            "Account Inventory has no Email account for the leaver, and "
+            "IAM Events and the ticket notes do not show one either."
+        ),
+        "potential_impact": (
+            "The Email account was not audited. The inventory may be "
+            "incomplete, and the mailbox may still be active."
+        ),
+        "recommended_follow_up": (
+            "Ask the client whether the leaver had an Email account. If yes, "
+            "obtain it in a complete inventory and confirm it was removed by "
+            "the deadline."
         )
     },
 

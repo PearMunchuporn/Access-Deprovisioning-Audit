@@ -71,6 +71,7 @@ FINDING_SUMMARIES = {
     "Employee Not Found Termination Register": "Access was removed for someone who isn't in the Termination Register.",
     "Physical Access Not Found": "A physical access the company requires isn't in the inventory.",
     "Granted System Not Found In Inventory": "IAM or a ticket note shows a system that isn't in the employee's inventory.",
+    "Email System Not Found In Inventory": "Every leaver is expected to have an Email account, but none is in the inventory.",
     "Password Not Reset Before Deadline": "A late disable was approved, but the password was not reset by the deadline.",
     "Record Without ID": "A row has a blank ID.",
     "Blank or Invalid Value": "A value the audit needs is blank or not valid.",
@@ -468,6 +469,20 @@ def reconcile_evidence(
         times = enables["event_timestamp"]
         return bool(((times > disabled_at) & (times <= snapshot_at)).any())
 
+    early_disabled = {}
+    if deprovisioning is not None and "inventory_status" in deprovisioning:
+        for _, row in deprovisioning.iterrows():
+            snapshot = pd.to_datetime(row.get("snapshot_at"), errors="coerce", utc=True)
+            last_day = row.get("last_working_day")
+            if (
+                row.get("audit_flag") == "Disabled Before Last Working Day"
+                and row.get("inventory_status") == "Disabled"
+                and not pd.isna(snapshot)
+                and isinstance(last_day, str)
+                and snapshot.tz_convert(LOCAL_TIMEZONE).date().isoformat() < last_day
+            ):
+                early_disabled[(row["employee_id"], row["system"], row["account_id"])] = last_day
+
     for _, account in inventory.iterrows():
 
         employee_id = account["employee_id"]
@@ -548,6 +563,8 @@ def reconcile_evidence(
             first_later_event = events_after_snapshot.loc[
                 events_after_snapshot["event_timestamp"].idxmin()
             ]
+            last_day = early_disabled.get((employee_id, system, account_id))
+            early_rows = [("Last working day", [_cell(last_day), _cell("")])] if last_day else []
 
             add_finding(
                 employee_id,
@@ -562,9 +579,44 @@ def reconcile_evidence(
                     ["Account Inventory", "IAM Events"],
                     [
                         (system, [_cell(f"{account_status} · snapshot {snapshot_text}", "bad"), _cell("")]),
+                        *early_rows,
                         ("First disable", [_cell(""), _cell(event_text(first_later_event), "bad")]),
                     ],
-                    "Was the inventory export taken after the disable, or is a timestamp wrong?",
+                    (
+                        f"Why does the inventory show {first_name_of(employee_id)}'s {system} "
+                        f"account Disabled before the last working day ({last_day})? "
+                        "Was a timestamp wrong?"
+                        if last_day else
+                        "Was the inventory export taken after the disable, or is a timestamp wrong?"
+                    ),
+                ),
+            )
+
+        elif (
+            account_status == "Disabled"
+            and events_before_snapshot.empty
+            and (employee_id, system, account_id) in early_disabled
+        ):
+
+            last_day = early_disabled[(employee_id, system, account_id)]
+            add_finding(
+                employee_id,
+                "Inventory Disabled Before IAM Disable",
+                f"{system} account {account_id} shows Disabled in the "
+                f"inventory snapshot ({snapshot_text}), before the last "
+                f"working day ({last_day}), and IAM has no successful "
+                "disable for this account.",
+                f"{inventory_reference} | "
+                "IAM Event: No successful disable found",
+                _evidence_view(
+                    ["Account Inventory", "IAM Events"],
+                    [
+                        (system, [_cell(f"{account_status} · snapshot {snapshot_text}", "bad"), _cell("")]),
+                        ("Last working day", [_cell(last_day), _cell("")]),
+                        ("IAM", [_cell(""), _cell(failed_attempts_text(employee_id, system, account_id), "bad")]),
+                    ],
+                    f"Why was {first_name_of(employee_id)}'s {system} account disabled "
+                    "while the employee was still working, and who disabled it outside IAM?",
                 ),
             )
 
@@ -821,7 +873,8 @@ def reconcile_evidence(
             "insufficient_detail", False
         )
 
-        if str(insufficient_detail).strip().lower() in ("true", "1"):
+        note_is_blank = "closure_note" in interpretation.index and note_text == "(blank)"
+        if str(insufficient_detail).strip().lower() in ("true", "1") and not note_is_blank:
             add_finding(
                 employee_id,
                 "Ticket Note Insufficient Detail",
@@ -1181,6 +1234,25 @@ def reconcile_evidence(
                     found = entry(system)
                     if ticket["ticket_id"] not in found["tickets"]:
                         found["tickets"].append(ticket["ticket_id"])
+
+        if "email" not in own_keys and "email" not in missing:
+            add_finding(
+                employee_id,
+                "Email System Not Found In Inventory",
+                f"Account Inventory has no Email account for {person(employee_id)}, "
+                "although every leaver is expected to have one.",
+                "Inventory: Email not found | IAM: None | Tickets: Not mentioned",
+                _evidence_view(
+                    ["Account Inventory", "IAM Events", "IT Tickets"],
+                    [("Email", [
+                        _cell("Not found", "bad"),
+                        _cell("No event"),
+                        _cell("Not mentioned"),
+                    ])],
+                    f"Does {first_name_of(employee_id)} have an Email account? If yes, "
+                    "why is it missing from the Account Inventory, and was it removed?",
+                ),
+            )
 
         for item in missing.values():
             system = item["system"]

@@ -29,7 +29,7 @@ BLANK_CHECKED = {
         "hr_submitted_by_id", "hr_submitted_by_name",
     ],
     "it_action_tickets": [
-        "employee_name", "ticket_type", "ticket_status", "completed_at",
+        "employee_name", "ticket_type", "ticket_status", "completed_at", "closure_note",
         "created_by_id", "created_by_name", "closed_by_id", "closed_by_name",
     ],
     "iam_events": [

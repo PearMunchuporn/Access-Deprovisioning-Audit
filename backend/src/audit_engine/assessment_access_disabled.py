@@ -31,7 +31,6 @@ def parse_each_utc(series):
 
 
 REQUIRED_SYSTEMS = [
-    "Active Directory",
     "Email",
 ]
 
@@ -805,8 +804,13 @@ def _assess_details(hr, inventory, events, policy=None):
                     )
                     if reset_done:
                         audit_flag = "Late Disable Approved"
- 
-                    deadline = until
+                        deadline = until
+                    else:
+                        status = "Fail"
+                        fail_reason = (
+                            "disabled late with a valid approval; "
+                            f"password not reset by {deadline_text}"
+                        )
 
                 else:
                     fail_reason = f"not disabled by the approved date ({thai_text(until)})"
@@ -821,6 +825,23 @@ def _assess_details(hr, inventory, events, policy=None):
                 else:
                     fail_reason = evidence
 
+
+            inventory_disabled_early = (
+                reenabled_at is None
+                and account_status == "Disabled"
+                and not pd.isna(snapshot_at)
+                and last_working_day is not None
+                and pd.Timestamp(snapshot_at).tz_convert(LOCAL_TIMEZONE).date()
+                < last_working_day
+            )
+            if inventory_disabled_early:
+                audit_flag = "Disabled Before Last Working Day"
+                status = "Reviewed_Required"
+                fail_reason = None
+                evidence = (
+                    f"Inventory shows Disabled at the snapshot {thai_text(snapshot_at)}; "
+                    + evidence
+                )
 
             if not pd.isna(deadline) and not pd.isna(last_working_date):
                 deadline_hours = round(

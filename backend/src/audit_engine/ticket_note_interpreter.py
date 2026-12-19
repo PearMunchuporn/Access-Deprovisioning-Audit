@@ -621,12 +621,15 @@ def ai_rule_check(interpretation):
     The rule-based reading is the one the audit uses. The AI reading is
     shown only to compare; a disagreement never changes a result.
     """
-    completed = interpretation.get("completed_systems") or []
-    verification = interpretation.get("verification_systems") or []
-    ai_completed = interpretation.get("ai_completed_systems")
+    def as_list(value):
+        return list(value) if isinstance(value, (list, tuple, set)) else None
+
+    completed = as_list(interpretation.get("completed_systems")) or []
+    verification = as_list(interpretation.get("verification_systems")) or []
+    ai_completed = as_list(interpretation.get("ai_completed_systems"))
 
     rows = []
-    for system in interpretation.get("mentioned_systems") or []:
+    for system in as_list(interpretation.get("mentioned_systems")) or []:
         if system in completed:
             rule = "Completed"
         elif system in verification:
@@ -652,7 +655,10 @@ def ticket_notes_for_display(ticket_interpretation):
 
     notes = {}
     for _, ticket in ticket_interpretation.iterrows():
-        record = ticket.to_dict()
+        record = {
+            key: None if not isinstance(value, (list, tuple, set, dict)) and pd.isna(value) else value
+            for key, value in ticket.to_dict().items()
+        }
         closure_note = record.get("closure_note")
         ai_used = bool(record.get("ai_used"))
         ai_summary_valid = bool(record.get("ai_summary_valid"))

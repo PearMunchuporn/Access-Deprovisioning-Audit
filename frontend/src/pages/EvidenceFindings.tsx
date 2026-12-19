@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { AlertTriangle, ChevronDown, ChevronRight, Search, User } from 'lucide-react'
+import { AlertTriangle, ChevronDown, ChevronRight, Flag, Search, User } from 'lucide-react'
 import StatusBadge from '../components/common/StatusBadge'
 import type { AuditPageProps, AuditRow, TicketNote } from '../types/audit'
 import { displayStatus } from '../types/audit'
@@ -56,6 +56,7 @@ const FINDING_TOPICS: [string, string][] = [
   ['Inventory Disabled Without Successful IAM Disable', 'Inventory ↔ IAM'],
   ['IAM Disabled but Inventory Active', 'IAM ↔ Inventory'],
   ['Granted System Not Found In Inventory', 'IAM/Note ↔ Inventory'],
+  ['Email System Not Found In Inventory', 'Inventory'],
   ['HR Notification Late', 'HR ↔ Policy'],
   ['HR Submission Time Not Found', 'HR'],
   ['Ticket Opened Late', 'Ticket ↔ HR'],
@@ -75,6 +76,25 @@ const FINDING_TOPICS: [string, string][] = [
 ]
 
 const FIRST_SHOWN = 3
+
+const EARLY_FLAG = 'Disabled Before Last Working Day'
+
+function shortTime(value: unknown) {
+  const text = String(value ?? '').trim()
+  if (!text || text === 'null' || text === 'NaN' || text === 'NaT') return ''
+  return text.replace('T', ' ').slice(0, 16)
+}
+
+function earlyDisableText(row: AuditRow) {
+  const lastDay = String(row.last_working_day ?? '')
+  const iam = shortTime(row.disabled_at)
+  const snapshot = shortTime(row.snapshot_at)
+  const inventoryEarly = String(row.inventory_status) === 'Disabled' && snapshot !== '' && snapshot.slice(0, 10) < lastDay
+  const iamEarly = iam !== '' && iam.slice(0, 10) < lastDay
+  if (inventoryEarly && (!iamEarly || snapshot < iam)) return `${snapshot} · Inventory snapshot`
+  if (iamEarly) return `${iam} · IAM`
+  return '—'
+}
 
 type EvidenceCell = { text: string; tone: string }
 type EvidenceView = {
@@ -131,6 +151,13 @@ export default function EvidenceFindings({ auditResult }: AuditPageProps) {
     return `${row.employee_name ?? ''} ${row.employee_id ?? ''} ${row.issue ?? ''} ${row.summary ?? ''} ${cells}`.toLowerCase()
   }
 
+  const earlyRows = (auditResult?.consolidated_report ?? []).filter(row => row.audit_flag === EARLY_FLAG)
+  const earlyByEmployee = new Map<string, AuditRow[]>()
+  earlyRows.forEach(row => {
+    const key = String(row.employee_id)
+    earlyByEmployee.set(key, [...(earlyByEmployee.get(key) ?? []), row])
+  })
+
   const query = search.trim().toLowerCase()
   const visible = findings
     .map((row, index) => ({ row, index }))
@@ -149,6 +176,17 @@ export default function EvidenceFindings({ auditResult }: AuditPageProps) {
       items: visible.filter(({ row }) => row.issue === name),
     }))
     .filter(group => group.items.length > 0)
+
+  const earlyEmployees = [...earlyByEmployee.entries()]
+    .filter(() => !topicFilter || topicFilter === EARLY_FLAG)
+    .filter(([, rows]) => {
+      if (!query) return true
+      const text = rows
+        .map(row => `${row.employee_name ?? ''} ${row.employee_id ?? ''} ${row.system ?? ''} ${EARLY_FLAG}`)
+        .join(' ')
+        .toLowerCase()
+      return text.includes(query)
+    })
 
   const topicsInResult = [...knownTopics, ...otherTopics].filter(name =>
     findings.some(row => row.issue === name)
@@ -190,15 +228,104 @@ export default function EvidenceFindings({ auditResult }: AuditPageProps) {
             {topicsInResult.map(name => (
               <option key={name} value={name}>{name}</option>
             ))}
+            {earlyByEmployee.size > 0 && <option value={EARLY_FLAG}>{EARLY_FLAG} (flag)</option>}
           </select>
           {(query || topicFilter) && (
-            <span className="finding-toolbar-count">{visible.length} of {findings.length} findings</span>
+            <span className="finding-toolbar-count">
+              {topicFilter === EARLY_FLAG
+                ? `${earlyEmployees.length} flagged employee${earlyEmployees.length === 1 ? '' : 's'}`
+                : `${visible.length} of ${findings.length} findings`}
+            </span>
           )}
         </div>
 
-        {groups.length === 0 && (
+        {groups.length === 0 && earlyEmployees.length === 0 && (
           <p className="empty-table">{findings.length ? 'No matching findings' : 'No findings'}</p>
         )}
+
+        {earlyEmployees.length > 0 && (() => {
+          const isOpen = !closedTopics.has(EARLY_FLAG)
+          const showAll = expandedTopics.has(EARLY_FLAG) || query !== ''
+          const shown = showAll ? earlyEmployees : earlyEmployees.slice(0, FIRST_SHOWN)
+          const hidden = earlyEmployees.length - shown.length
+
+          return (
+            <div className="finding-group">
+              <button
+                type="button"
+                className="finding-group-header"
+                onClick={() => toggle(closedTopics, EARLY_FLAG, setClosedTopics)}
+                aria-expanded={isOpen}
+              >
+                {isOpen ? <ChevronDown size={16} /> : <ChevronRight size={16} />}
+                <Flag size={16} className="finding-group-icon" />
+                <span className="finding-group-name">{EARLY_FLAG}</span>
+                <span className="finding-chip">Flag</span>
+                <span className="finding-group-count">
+                  {earlyEmployees.length} employee{earlyEmployees.length === 1 ? '' : 's'}
+                </span>
+              </button>
+              <p className="finding-group-summary">
+                Accounts disabled while the employee was still working. Confirm why.
+              </p>
+
+              {isOpen && (
+                <>
+                  {shown.map(([employeeId, rows]) => {
+                    const status = statusByEmployee.get(employeeId)
+                    return (
+                      <div className="finding-item" key={employeeId}>
+                        <p className="finding-employee">
+                          <User size={14} />
+                          <strong>{String(rows[0].employee_name ?? '-')}</strong>
+                          <span className="finding-employee-id">({employeeId})</span>
+                          {status !== undefined && <StatusBadge status={displayStatus(status)} />}
+                        </p>
+                        <table className="evidence-table">
+                          <thead>
+                            <tr>
+                              <td>System</td>
+                              <td>Last working day</td>
+                              <td>Disabled at</td>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            {rows.map((row, rowIndex) => (
+                              <tr key={rowIndex}>
+                                <td className="evidence-label">{String(row.system ?? '-')}</td>
+                                <td>{String(row.last_working_day ?? '—')}</td>
+                                <td className="evidence-bad">{earlyDisableText(row)}</td>
+                              </tr>
+                            ))}
+                          </tbody>
+                        </table>
+                      </div>
+                    )
+                  })}
+
+                  {hidden > 0 && (
+                    <button
+                      type="button"
+                      className="finding-show-more"
+                      onClick={() => toggle(expandedTopics, EARLY_FLAG, setExpandedTopics)}
+                    >
+                      Show {hidden} more
+                    </button>
+                  )}
+                  {showAll && !query && earlyEmployees.length > FIRST_SHOWN && (
+                    <button
+                      type="button"
+                      className="finding-show-more"
+                      onClick={() => toggle(expandedTopics, EARLY_FLAG, setExpandedTopics)}
+                    >
+                      Show less
+                    </button>
+                  )}
+                </>
+              )}
+            </div>
+          )
+        })()}
 
         {groups.map(group => {
           const isOpen = !closedTopics.has(group.name)

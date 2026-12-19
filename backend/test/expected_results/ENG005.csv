@@ -1,0 +1,159 @@
+employee_id,expected_status,expected_findings
+EEE00001,Pass,
+EEE00002,Reviewed_Required,HR Notification Late
+EEE00003,Reviewed_Required,Ticket Opened Late
+EEE00004,Reviewed_Required,Self Deprovisioning
+EEE00005,Fail,
+EEE00006,Fail,
+EEE00007,Fail,
+EEE00008,Fail,IAM Disabled but Inventory Active
+EEE00009,Reviewed_Required,Email System Not Found In Inventory
+EEE00010,Reviewed_Required,Self Deprovisioning
+EEE00011,Fail,Self Deprovisioning
+EEE00012,Reviewed_Required,
+EEE00013,Fail,Password Not Reset Before Deadline
+EEE00014,Fail,
+EEE00015,Fail,Late Disable Approval Not Valid
+EEE00016,Fail,Late Disable Approval Not Valid
+EEE00017,Fail,
+EEE00018,Reviewed_Required,
+EEE00019,Fail,"Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+EEE00020,Pass,
+EEE00021,Reviewed_Required,Physical Access Not Found
+EEE00022,Fail,
+EEE00023,Pass,
+EEE00024,Fail,
+EEE00025,Reviewed_Required,Ticket Note Spelling Incorrect
+EEE00026,Pass,
+EEE00027,Reviewed_Required,Ticket Note Completion Not Confirmed
+EEE00028,Pass,
+EEE00029,Reviewed_Required,No Ticket for Terminated Employee
+EEE00030,Reviewed_Required,IAM Event Without Ticket
+EEE00031,Reviewed_Required,IAM Event Refers to Missing Ticket; Ticket Closed Before Disable
+EEE00032,Reviewed_Required,IAM Event Uses Another Employee's Ticket
+EEE00033,Reviewed_Required,Ticket Linked to Wrong HR Record ID
+EEE00034,Reviewed_Required,Ticket Closed Before Disable
+EEE00035,Reviewed_Required,Inventory Disabled Before IAM Disable
+EEE00036,Reviewed_Required,Inventory Disabled Without Successful IAM Disable
+EEE00037,Reviewed_Required,Ticket Note Completion Not Confirmed
+EEE00038,Reviewed_Required,Ticket Note Requires Verification
+EEE00039,Reviewed_Required,Ticket Note Insufficient Detail
+EEE00040,Reviewed_Required,"Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+EEE00041,Pass,
+EEE00042,Reviewed_Required,
+EEE00043,Pass,
+EEE00044,Fail,Late Disable Approval Not Valid
+EEE00045,Fail,Late Disable Approval Not Valid
+EEE00046,Reviewed_Required,HR Submission Time Not Found
+EEE00047,Reviewed_Required,Time of Opening Ticket Not Found
+EEE00048,Reviewed_Required,Late Disable Approved But Disabled On Time
+EEE00049,Reviewed_Required,Late Disable Approval Not Valid; Late Disable Approved But Disabled On Time
+EEE00050,Reviewed_Required,Self Deprovisioning
+EEE00051,Reviewed_Required,Self Deprovisioning
+EEE00052,Pass,
+EEE00053,Reviewed_Required,Record Without ID; Ticket Linked to Wrong HR Record ID
+EEE00054,Reviewed_Required,Record Without ID
+EEE00055,Reviewed_Required,IAM Event Refers to Missing Ticket; No Ticket for Terminated Employee
+EEE00056,Reviewed_Required,Blank or Invalid Value
+EEE00057,Reviewed_Required,Blank or Invalid Value
+EEE00058,Reviewed_Required,Blank or Invalid Value
+EEE00059,Reviewed_Required,Last Working Day After Termination Date
+EEE00060,Reviewed_Required,Duplicate Record
+EEE00061,Reviewed_Required,Employee Name from HR Differs from IT Ticket File
+EEE00062,Fail,Granted System Not Found In Inventory
+EEE00063,Pass,
+EEE00064,Pass,
+EEE00065,Pass,
+EEE00066,Pass,
+EEE00067,Pass,
+EEE00068,Reviewed_Required,Invalid Date or Time; Inventory Disabled Without Successful IAM Disable
+EEE00069,Reviewed_Required,Invalid Date or Time
+EEE00070,Fail,Ticket Closed Before Disable
+EEE00071,Reviewed_Required,Duplicate Record
+EEE00072,Reviewed_Required,Duplicate Record
+EEE00073,Reviewed_Required,Duplicate Record
+EEE00074,Reviewed_Required,Duplicate Record
+EEE00075,Reviewed_Required,Duplicate Record; Employee Name from HR Differs from IT Ticket File
+EEE00076,Reviewed_Required,Duplicate Record; Ticket Linked to Wrong HR Record ID
+EEE00077,Reviewed_Required,Duplicate Record
+EEE00078,Reviewed_Required,Duplicate Record
+EEE00079,Reviewed_Required,Duplicate Record
+EEE00080,Reviewed_Required,Duplicate Record
+EEE00081,Reviewed_Required,Duplicate Record
+EEE00082,Reviewed_Required,"Duplicate Record; IAM Event Refers to Missing Ticket; Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+EEE00083,Reviewed_Required,Duplicate Record
+EEE00084,(not in summary),Employee Not Found Termination Register
+EEE00085,Reviewed_Required,"IAM Event Refers to Missing Ticket; Record Without ID; Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+EEE00086,Reviewed_Required,Record Without ID; Ticket Linked to Wrong HR Record ID
+EEE00087,Reviewed_Required,Record Without ID
+EEE00088,Reviewed_Required,"Inventory Disabled Without Successful IAM Disable; Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+EEE00089,Reviewed_Required,Record Without ID
+EEE00090,Reviewed_Required,Record Without ID
+EEE00091,Reviewed_Required,Record Without ID
+EEE00092,Reviewed_Required,Inventory Disabled Without Successful IAM Disable; Record Without ID
+EEE00093,Reviewed_Required,Blank or Invalid Value
+EEE00094,Reviewed_Required,Blank or Invalid Value
+EEE00095,Reviewed_Required,Blank or Invalid Value
+EEE00096,Reviewed_Required,Blank or Invalid Value
+EEE00097,Reviewed_Required,Blank or Invalid Value
+EEE00098,Reviewed_Required,Blank or Invalid Value
+EEE00099,Reviewed_Required,Blank or Invalid Value
+EEE00100,Reviewed_Required,Blank or Invalid Value
+EEE00101,Reviewed_Required,Blank or Invalid Value
+EEE00102,Reviewed_Required,Blank or Invalid Value
+EEE00103,Reviewed_Required,Blank or Invalid Value
+EEE00104,Reviewed_Required,Blank or Invalid Value
+EEE00105,Reviewed_Required,Blank or Invalid Value
+EEE00106,Reviewed_Required,Blank or Invalid Value
+EEE00107,Reviewed_Required,Blank or Invalid Value
+EEE00108,Reviewed_Required,"Blank or Invalid Value; Inventory Disabled Without Successful IAM Disable; Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+EEE00109,Reviewed_Required,"Blank or Invalid Value; Inventory Disabled Without Successful IAM Disable; Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+EEE00110,Reviewed_Required,Blank or Invalid Value; Inventory Disabled Without Successful IAM Disable
+EEE00111,Reviewed_Required,"Blank or Invalid Value; Inventory Disabled Without Successful IAM Disable; Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+EEE00112,Reviewed_Required,Blank or Invalid Value
+EEE00113,Reviewed_Required,Blank or Invalid Value
+EEE00114,Reviewed_Required,Blank or Invalid Value
+EEE00115,Reviewed_Required,Blank or Invalid Value; Inventory Disabled Without Successful IAM Disable
+EEE00116,Reviewed_Required,Blank or Invalid Value
+EEE00117,Reviewed_Required,Blank or Invalid Value
+EEE00118,Reviewed_Required,Blank or Invalid Value
+EEE00119,Reviewed_Required,Blank or Invalid Value
+EEE00120,Reviewed_Required,Blank or Invalid Value
+EEE00121,Reviewed_Required,Invalid Date or Time
+EEE00122,Reviewed_Required,HR Submission Time Not Found; Invalid Date or Time
+EEE00123,Fail,Invalid Date or Time; Late Disable Approval Not Valid
+EEE00124,Fail,Invalid Date or Time; Late Disable Approval Not Valid
+EEE00125,Reviewed_Required,Invalid Date or Time; Time of Opening Ticket Not Found
+EEE00126,Reviewed_Required,Invalid Date or Time
+EEE00127,Reviewed_Required,Invalid Date or Time; Inventory Disabled Without Successful IAM Disable
+EEE00128,Reviewed_Required,Invalid Date or Time
+EEE00129,Reviewed_Required,Invalid Date or Time
+EEE00130,Reviewed_Required,Invalid Date or Time; Inventory Disabled Without Successful IAM Disable
+EEE00131,Pass,
+EEE00132,Reviewed_Required,Self Deprovisioning
+EEE00133,Reviewed_Required,Physical Access Not Found
+EEE00134,(not in summary),"Employee Not Found Termination Register; Inventory Disabled Without Successful IAM Disable; Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+EEE00135,(not in summary),Employee Not Found Termination Register; IAM Event Refers to Missing Ticket
+EEE00136,Reviewed_Required,IAM Event Without Ticket
+EEE00137,Fail,Granted System Not Found In Inventory
+EEE00138,Fail,Granted System Not Found In Inventory
+EEE00139,Reviewed_Required,Employee Name from HR Differs from IT Ticket File
+EEE00151,Pass,
+EEE00152,Reviewed_Required,
+EEE00153,Fail,"Ticket Note Says Disabled, but No Disable in IAM Event for the System"
+EEE00154,Pass,
+EEE00155,Pass,
+EEE00156,Reviewed_Required,Inventory Disabled Without Successful IAM Disable
+EEE00157,Fail,
+EEE00161,(not in summary),Employee Not Found Termination Register
+EEE00170,Reviewed_Required,IAM Disabled but Inventory Active
+EEE00171,Fail,IAM Disabled but Inventory Active
+EEE00172,Reviewed_Required,IAM Disabled but Inventory Active
+EEE00173,Reviewed_Required,Inventory Disabled Before IAM Disable
+EEE00174,Reviewed_Required,Inventory Disabled Before IAM Disable
+EEE00175,Reviewed_Required,Inventory Disabled Before IAM Disable
+EEE00176,Reviewed_Required,Inventory Disabled Before IAM Disable
+EEE00177,Pass,
+IAM Events row 768,(not in summary),Record Without ID
+IT Tickets row 58,(not in summary),Record Without ID
+Staff Termination Register row 90,(not in summary),Record Without ID
