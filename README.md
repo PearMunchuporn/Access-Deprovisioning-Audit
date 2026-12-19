@@ -233,7 +233,7 @@ Suppose that we (audit firm got files from client) then every file has EngamentI
 | `inventory_id` | Identifies the inventory row |
 | `employee_id` |  Employee's account name |
 | `employee_name` | Employee name |
-| `system` | System of employee which used to be accessed and authorized defualt by `Email`, `SSO`, `Active Directory` and `VPN` and depends on employee's job position **<i>(e.g. If work as programmer, can access `Github` and  `SQL Server ` '</i>** |
+| `system` | System of employee which used to be accessed and authorized defualt by `Email`, `SSO`, `Active Directory` and `VPN` and depends on employee's job position **<i>(e.g. If work as programmer, can access `Github` and  `SQL Server ` </i>** |
 | `account_id` |  Employee's account name  |
 | `account_status` | `Active` or `Disabled` at the time of the snapshot |
 | `last_updated_at` | Date and time the account was last changed |
@@ -241,6 +241,8 @@ Suppose that we (audit firm got files from client) then every file has EngamentI
 | `account_type`    |  Type of employee account **Normal** (normal account can be disabled by normal deadline), **Privileged** (account for specific ,required to be disabled within specific time)  |
 | `access_type`     | **Logical** (IT system granted) or **Physical** (door, specific room) |
 
+
+**Columns** `account_type` come from prepared and clean data to use wording **Normal** & **Privileged**
 
 **<h2>Databases Design</h2>**
 
