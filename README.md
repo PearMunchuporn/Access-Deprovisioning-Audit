@@ -267,7 +267,7 @@ spefi
 | EngagementID | VARCHAR(20) | PK | Client identification Code |
 | EngagementName | VARCHAR(200) | NOT NULL | Client name |
 | isActive | BOOLEAN | NOT NULL, default TRUE | This company still hire this firm, If inactive means company does not hire this firm anymore |
-| `ManagerID`      | VARCHAR(20)  | NOT NULL, FK → Auditors         | Engagement manager, the only auditor who can edit the policy   |
+| `ManagerID`      | VARCHAR(20)  | NOT NULL, FK 🡲 Auditors         | Engagement manager, the only auditor who can edit the policy   |
 
 <br>
 
@@ -276,8 +276,8 @@ spefi
 | Column | Type | Constraints | Description |
 |---|---|---|---|
 | AuditorEngagementID | INTEGER | PK, identity | Row ID |
-| AuditorID | VARCHAR(20) | NOT NULL, FK → Auditors | Assigned auditor |
-| EngagementID | VARCHAR(20) | NOT NULL, FK → Engagements | Assigned engagement |
+| AuditorID | VARCHAR(20) | NOT NULL, FK 🡲 Auditors | Assigned auditor |
+| EngagementID | VARCHAR(20) | NOT NULL, FK 🡲 Engagements | Assigned engagement |
 
 UNIQUE (AuditorID, EngagementID)
 <br>
@@ -287,14 +287,14 @@ UNIQUE (AuditorID, EngagementID)
 | Column | Type | Constraints | Description |
 |---|---|---|---|
 | AuditRunID | INTEGER | PK, identity | Run ID |
-| AuditorID | VARCHAR(20) | NOT NULL, FK → Auditors | Auditor who ran it |
-| EngagementID | VARCHAR(20) | NOT NULL, FK → Engagements | Which engagement has been ran |
+| AuditorID | VARCHAR(20) | NOT NULL, FK 🡲 Auditors | Auditor who ran it |
+| EngagementID | VARCHAR(20) | NOT NULL, FK 🡲 Engagements | Which engagement has been ran |
 | StartedAt | TIMESTAMPTZ | NOT NULL, default now | Start time |
 | CompletedAt | TIMESTAMPTZ | NULL | Empty while running |
 | Status | VARCHAR(20) | NOT NULL, default 'Running' | Running \| Completed \| Failed |
 
 
-FK (AuditorID, EngagementID) → AuditorEngagements: an auditor can only audit assigned engagements.
+FK (AuditorID, EngagementID) 🡲 AuditorEngagements: an auditor can only audit assigned engagements.
 
 <br>
 
@@ -304,7 +304,7 @@ FK (AuditorID, EngagementID) → AuditorEngagements: an auditor can only audit a
 | Column | Type | Constraints | Description |
 |---|---|---|---|
 | HistoryID | INTEGER | PK, identity | Row ID |
-| AuditRunID | INTEGER | NOT NULL, FK → AuditRuns | Related run |
+| AuditRunID | INTEGER | NOT NULL, FK 🡲 AuditRuns | Related run |
 | EventType | VARCHAR(50) | NOT NULL | RunStarted \| RunCompleted \| RunFailed |
 | Description | TEXT | NOT NULL | Display result of auditing |
 | CreatedAt | TIMESTAMPTZ | NOT NULL, default now | When it happened |
@@ -316,8 +316,8 @@ FK (AuditorID, EngagementID) → AuditorEngagements: an auditor can only audit a
 | Column | Type | Constraints | Description |
 |---|---|---|---|
 | AccessLogID | INTEGER | PK, identity | Row ID |
-| AuditorID | VARCHAR(20) | NOT NULL, FK → Auditors | Auditor access this web app |
-| EventType | VARCHAR(50) | NOT NULL | Refer acion of auditor → ViewEngagement \| UploadValidated \| AccessDenied |
+| AuditorID | VARCHAR(20) | NOT NULL, FK 🡲 Auditors | Auditor access this web app |
+| EventType | VARCHAR(50) | NOT NULL | Refer acion of auditor 🡲 ViewEngagement \| UploadValidated \| AccessDenied |
 | AccessedAt | TIMESTAMPTZ | NOT NULL, default now | When |
 | Details | TEXT | NULL | Extra information |
 
@@ -328,8 +328,8 @@ FK (AuditorID, EngagementID) → AuditorEngagements: an auditor can only audit a
 | Column | Type | Constraints | Description |
 |---|---|---|---|
 | AuditResultID | INTEGER | PK, identity | Row ID |
-| AuditRunID | INTEGER | NOT NULL, UNIQUE, FK → AuditRuns | One result per run |
-| EngagementID | VARCHAR(20) | NOT NULL, FK → Engagements | Engagement has been ran |
+| AuditRunID | INTEGER | NOT NULL, UNIQUE, FK 🡲 AuditRuns | One result per run |
+| EngagementID | VARCHAR(20) | NOT NULL, FK 🡲 Engagements | Engagement has been ran |
 | ResultJson | JSONB | NOT NULL | Full audit result shown in the browser |
 | CreatedAt | TIMESTAMPTZ | NOT NULL, default now | When it was saved | 
 <br>
@@ -338,7 +338,7 @@ FK (AuditorID, EngagementID) → AuditorEngagements: an auditor can only audit a
 
 | Column                | Type        | Constraints                         | Description                                                    |
 |-----------------------|-------------|-------------------------------------|----------------------------------------------------------------|
-| `EngagementID`        | VARCHAR(20) | PK, FK → Engagements                | Engagement Identification                                     |
+| `EngagementID`        | VARCHAR(20) | PK, FK 🡲 Engagements                | Engagement Identification                                     |
 | `HrRecordDeadline`    | TIME        | NOT NULL                            | HR must record the who (were) terminated by this time on the last working day |
 | `TicketOpenHours`     | SMALLINT    | NOT NULL, 1–8                       | Hours after the HR record to open the IT ticket                |
 | `PrivilegedDeadline`  | TIME        | NOT NULL, ≤ `NormalDeadline`        | Privileged accounts must be disabled by this time                      |
@@ -346,7 +346,7 @@ FK (AuditorID, EngagementID) → AuditorEngagements: an auditor can only audit a
 | `StaffBadgeRequired`  | BOOLEAN     | NOT NULL, default FALSE             | Check if company requirs staff badge to access the gate of the office   |
 | `FingerprintRequired` | BOOLEAN     | NOT NULL, default FALSE             | Check if fingerprint is required to access the gate of the office        |
 | `FaceScanRequired`    | BOOLEAN     | NOT NULL, default FALSE             | Check if company required a Face Scan access the gate of the office            |
-| `UpdatedBy`           | VARCHAR(20) | NOT NULL, FK → Auditors             | Manager who last saved the policy      |
+| `UpdatedBy`           | VARCHAR(20) | NOT NULL, FK 🡲 Auditors             | Manager who last saved the policy      |
 | `UpdatedAt`           | TIMESTAMPTZ | NOT NULL, default CURRENT_TIMESTAMP | When the policy was last saved    |
 
 
@@ -480,7 +480,7 @@ There are 32 findings.
 
 
 
- <ins>Ticket ↔ HR register</ins>
+ <ins>Ticket ↔️ HR register</ins>
 
 
 3 Findings
@@ -504,7 +504,7 @@ There are 32 findings.
  | 4. | Ticket Closed Before Disable | The ticket from  IT Ticket was closed ```completed_at``` before the last successful disable ```event_timestamp``` in IAM Event  |
  
  
-  <ins>Account Inventory ↔ IAM Event</ins>
+  <ins>Account Inventory ↔️ IAM Event</ins>
 
  4 Findings
 
@@ -517,7 +517,7 @@ There are 32 findings.
  | 4. | Granted System Not Found In Inventory | IAM Event or the closure note shows a ```system``` for the employee, but Account Inventory has no account in that ```system``` for same employee |
  
  
- <ins>Closure note ↔ IAM event <ins>
+ <ins>Closure note ↔️ IAM event <ins>
 
  The closure note is written by IT then check with other files (IAM Event, Account Inventory)
  
