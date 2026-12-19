@@ -242,6 +242,7 @@ Suppose that we (audit firm got files from client) then every file has EngamentI
 | `access_type`     | **Logical** (system granted e.g. email (required), SSO, Database) or **Physical** (door e.g. staff badge, face scan, fingerprint , specific room) |
 
 
+***Suppose this file Account Inventory is the real verification disabled accounts, and systems.** <br>
 
 **Columns** `account_type` come from prepared and clean data to use wording **Logical** & **Physical** <br>
 **Columns** `account_type` come from prepared and clean data to use wording **Normal** & **Privileged**
