@@ -243,7 +243,7 @@ Suppose that we (audit firm got files from client) then every file has EngamentI
 
 
 
-**Columns** `account_type` come from prepared and clean data to use wording **Logical** & **Physical**
+**Columns** `account_type` come from prepared and clean data to use wording **Logical** & **Physical** <br>
 **Columns** `account_type` come from prepared and clean data to use wording **Normal** & **Privileged**
 
 **<h2>Databases Design</h2>**
