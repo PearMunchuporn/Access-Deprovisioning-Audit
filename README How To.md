@@ -182,3 +182,5 @@ When run fronted successfully you will see auditor name on top-right page this i
 
 from path file Project_Name/Sample_Data
 
+<h4>If you have inquiries please contact me via email <a href="munchuporn.munchukool@gmail.com" target="_blank">Email</a> or LinkedId <a href="https://www.linkedin.com/in/munchuporn-munchukool/" target="_blank">LinkedIn</a></h4>
+
