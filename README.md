@@ -633,7 +633,9 @@ Problems in a row in input file. The row is still audited and the problem become
 <h3>6. Date and Time Formats</h3>
 
 - This project expects full date and time values. Date-only timestamps from companies that record actions manually may give a less accurate result.
-  
-
+- Times without a time zone are read as Thai time (UTC+07:00).
+- Day/month order is decided per file. If one file mixes day/month and month/day, values that could be either (e.g. `05/06/2026`) cannot be read and are reported as Invalid Date or Time.
+- Two-digit years are read only for 20–45 (20xx) and 60–90 (Buddhist Era). Other two-digit years are reported as invalid.
+- Timestamp columns need a time. A date without a time in a timestamp column (e.g. `event_timestamp`) is reported as invalid.
 
 
