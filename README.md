@@ -19,7 +19,7 @@ Result from LLM will be compared with the ruled-based.
 <li>This project aim for creating profolio only not implemented on the real production.</li>
 <br>
 
-<li>This project can run audit when upload specified format files with artificial data only</li>
+<li>This project can run audit when upload specified format files with <b>artificial data only</b></li>
 
 <br>
 
