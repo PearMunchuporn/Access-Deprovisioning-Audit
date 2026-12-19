@@ -239,9 +239,11 @@ Suppose that we (audit firm got files from client) then every file has EngamentI
 | `last_updated_at` | Date and time the account was last changed |
 | `snapshot_at` | Date and time the inventory was exported by IT or HR |
 | `account_type`    |  Type of employee account **Normal** (normal account can be disabled by normal deadline), **Privileged** (account for specific ,required to be disabled within specific time)  |
-| `access_type`     | **Logical** (IT system granted) or **Physical** (door, specific room) |
+| `access_type`     | **Logical** (system granted e.g. email (required), SSO, Database) or **Physical** (door e.g. staff badge, face scan, fingerprint , specific room) |
 
 
+
+**Columns** `account_type` come from prepared and clean data to use wording **Logical** & **Physical**
 **Columns** `account_type` come from prepared and clean data to use wording **Normal** & **Privileged**
 
 **<h2>Databases Design</h2>**
