@@ -10,6 +10,9 @@ The project supposed to be auditing firm which audit client companies for ITGC
 The system evaluates account deprovisioning results as **Pass, Fail, or Review**, with flags assigned based on specific conditions. It also generates audit findings when evidence related to employee account revocation is inconsistent.
 
 The LLM will be implemented when read ticket closure note that identify the granted system 
+
+The LLM will be implemented when read ticket closure note that identify system **VPN, Email, SSO (Single Sign-On), Active Directory (AD), etc** 
+
 Result from LLM will be compared with the ruled-based
 
 **<h2>Project Limitations and Disclaimer</h2>**
@@ -45,7 +48,13 @@ Result from LLM will be compared with the ruled-based
 <li>Docker Desktop</li>
 <li>Python 3.11+</li>
 <li>Node.js 18+</li>
-<li>Ollama (optional, only for AI summaries): ollama pull qwen3:1.7b</li>
+<li>Ollama (optional, only for AI summaries): 
+  
+  ```PowerShell 
+ollama pull qwen3:1.7b
+```
+
+  <a href="https://ollama.com/">https://ollama.com/</a></li>
 <li>npm</li>
 <li>PostgreSQL</li>
 </ul>
@@ -54,7 +63,7 @@ Result from LLM will be compared with the ruled-based
 <h3>2. Set up .env </h3>
 frontend/.env
 
-http://127.0.0.1:8000 for FastApi
+http://127.0.0.1:8000/docs for FastApi
 
 ```VITE_API_BASE_URL=http://127.0.0.1:8000```
 
@@ -172,7 +181,4 @@ When run fronted successfully you will see auditor name on top-right page this i
 <h3>8. Test Input File</h3>
 
 from path file Project_Name/Sample_Data
-
-<h4>If you have inquiries please contact me via email <a href="munchuporn.munchukool@gmail.com" target="_blank">Email</a> or LinkedId <a href="https://www.linkedin.com/in/munchuporn-munchukool/" target="_blank">LinkedIn</a></h4>
-
 
